@@ -338,12 +338,12 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 
 These four investigations concern representation, verification and operational leverage and appear in the adjacent strip below the inverted triangle.
 
-| Point | Source | Relevance | Adjacent research |
-| --- | --- | --- | --- |
-| <a id="behavioral-i04"></a>[I04](#i04) | AgMark Prompt Performance | Representation comparison: accuracy, exact-result agreement, token consumption and timing. | [Adjacent investigation](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#study-agmark-prompt-performance) |
-| <a id="behavioral-i07"></a>[I07](#i07) | Construction Checks and Verification | Methodological study of prescribed checks, execution evidence and acceptance. | [Adjacent investigation](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Construction_Checks_and_Verification.md#paper-construction-verification) |
-| <a id="behavioral-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational specification compression and downstream tool activity. | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) |
-| <a id="behavioral-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational workstream comparison and external benchmark of tool activity. | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) |
+| Point | Source | Relevance |
+| --- | --- | --- |
+| <a id="behavioral-i04"></a>[I04](#i04) | AgMark Prompt Performance | [Representation comparison](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#study-agmark-prompt-performance): accuracy, exact-result agreement, token consumption and timing. |
+| <a id="behavioral-i07"></a>[I07](#i07) | Construction Checks and Verification | [Methodological study](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Construction_Checks_and_Verification.md#paper-construction-verification) of prescribed checks, execution evidence and acceptance. |
+| <a id="behavioral-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational [specification compression](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) and downstream tool activity. |
+| <a id="behavioral-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational [workstream comparison](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) and external benchmark of tool activity. |
 
 ### Adjacent External Research
 
