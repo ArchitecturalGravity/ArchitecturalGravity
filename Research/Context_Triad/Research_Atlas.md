@@ -16,7 +16,6 @@ The Research Atlas maps external research, internal investigations and applied e
 - [Weight Research Atlas](#weight-research-atlas)
 - [Behavioral Research Atlas](#behavioral-research-atlas)
 - [Research Index](#research-index)
-- [Supporting Research](#supporting-research)
 - [Assets](#assets)
 - [Related Research](#related-research)
 
@@ -343,6 +342,8 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 | <a id="behavioral-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational [specification compression](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) and downstream tool activity. |
 | <a id="behavioral-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational [workstream comparison](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) and external benchmark of tool activity. |
 
+The [external operational baseline](../Agentic_Software_Engineering_Operational_Baseline.md) uses the [SWE-rebench July 2026 trajectories dataset](https://huggingface.co/datasets/ibragim-bad/swe_rebench_07_2026_trajectories) and [SWE-rebench methodology](https://swe-rebench.com/).
+
 ### Adjacent External Research
 
 | Point | Source | Relevance |
@@ -484,12 +485,6 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 | <a id="i12"></a> I12 | [Reference Binding and Independent Decisions](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Reference_Binding_and_Independent_Decisions.md) | Separate producer-consumer binding, field decisions and aggregation. | [Locality](./Semantic_Locality.md#paper-semantic-locality), [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) | — | [Locality](#locality-research-atlas) |
 | <a id="i13"></a> I13 | [Longitudinal Operational Leverage](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md) | Observational telemetry; specification compression with preserved downstream activity. | — | [ArcGrav Codex Operational Leverage Across Longitudinal Usage](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) | [Behavioral](#behavioral-research-atlas) |
 | <a id="i14"></a> I14 | [Single Workstream Delegation Leverage](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md) | Observational workstream and external benchmark comparison; tool activity is the measured outcome. | — | [ArcGrav Codex Operational Leverage in a Single Software Workstream Relative to an External Baseline](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) | [Behavioral](#behavioral-research-atlas) |
-
-## Supporting Research
-
-Additional research references in the Behavioral Atlas: [R11](#r11), [R13](#r13), [R15](#r15), [R18](#r18), [R19](#r19), [R21](#r21), [R29](#r29), [R30](#r30), [R31](#r31), [R32](#r32), [R35](#r35), [R37](#r37), [R40](#r40), [R41](#r41), [R43](#r43), [R44](#r44), [R48](#r48), [R54](#r54), [R55](#r55), [R56](#r56), [R57](#r57), [R59](#r59), [R62](#r62), [R64](#r64), [R67](#r67), [R69](#r69), [R73](#r73), [R75](#r75), [R77](#r77), [R83](#r83), [R85](#r85), [R86](#r86), [R87](#r87).
-
-The [external operational baseline](../Agentic_Software_Engineering_Operational_Baseline.md) uses the [SWE-rebench July 2026 trajectories dataset](https://huggingface.co/datasets/ibragim-bad/swe_rebench_07_2026_trajectories) and [SWE-rebench methodology](https://swe-rebench.com/).
 
 <a id="scope-and-evidence-status"></a>
 
