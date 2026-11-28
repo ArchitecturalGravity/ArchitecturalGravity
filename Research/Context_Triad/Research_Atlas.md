@@ -318,48 +318,48 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 
 These four investigations concern representation, verification and operational leverage and appear in the adjacent strip below the inverted triangle.
 
-| Point | Source | Relevance | Triad relationship | Other relationships |
+| Point | Source | Relevance | Triad relationship | Adjacent research |
 | --- | --- | --- | --- | --- |
-| <a id="behavioral-i04"></a>[I04](#i04) | AgMark Prompt Performance | Representation comparison: accuracy, exact-result agreement, token consumption and timing. | [Adjacent investigation](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#study-agmark-prompt-performance) | — |
-| <a id="behavioral-i07"></a>[I07](#i07) | Construction Checks and Verification | Methodological study of prescribed checks, execution evidence and acceptance. | [Adjacent investigation](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Construction_Checks_and_Verification.md#paper-construction-verification) | — |
-| <a id="behavioral-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational specification compression and downstream tool activity. | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) | — |
-| <a id="behavioral-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational workstream comparison and external benchmark of tool activity. | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) | — |
+| <a id="behavioral-i04"></a>[I04](#i04) | AgMark Prompt Performance | Representation comparison: accuracy, exact-result agreement, token consumption and timing. | — | [Adjacent investigation](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#study-agmark-prompt-performance) |
+| <a id="behavioral-i07"></a>[I07](#i07) | Construction Checks and Verification | Methodological study of prescribed checks, execution evidence and acceptance. | — | [Adjacent investigation](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Construction_Checks_and_Verification.md#paper-construction-verification) |
+| <a id="behavioral-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational specification compression and downstream tool activity. | — | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) |
+| <a id="behavioral-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational workstream comparison and external benchmark of tool activity. | — | [Adjacent investigation](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) |
 
 ### Adjacent External Research
 
-| Point | Source | Relevance | Triad relationship | Other relationships |
+| Point | Source | Relevance | Triad relationship | Adjacent research |
 | --- | --- | --- | --- | --- |
-| <a id="behavioral-r11"></a>[R11](#r11) | Chatterjee, A., et al. (2024) | Prompt sensitivity measurement. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r15"></a>[R15](#r15) | Elhage, N., et al. (2022) | Representation of overlapping features. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r18"></a>[R18](#r18) | Gonen, H., et al. (2023) | Prompt perplexity and effectiveness. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r21"></a>[R21](#r21) | He, J., et al. (2024) | Prompt formatting effects. | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) | — |
-| <a id="behavioral-r30"></a>[R30](#r30) | Huh, M., et al. (2024) | Hypothesized shared representational structure. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r32"></a>[R32](#r32) | Jeoung, S., et al. (2026) | Taxonomy of prompt structure. | [Adjacent: representation](../ArcGrav_Interpretive_Efficiency.md#references) | — |
-| <a id="behavioral-r35"></a>[R35](#r35) | Jiang, Y., et al. (2024) | Origins of linear representations. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r37"></a>[R37](#r37) | Kirsh, D. (2010) | External representations and inferential costs. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r43"></a>[R43](#r43) | Liu, Y., & Chu, C. (2026) | Conditions affecting prompt sensitivity. | [Adjacent: representation](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r44"></a>[R44](#r44) | Liu, Y., et al. (2025) | Joint content-format optimization. | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) | — |
-| <a id="behavioral-r48"></a>[R48](#r48) | Mishra, M., et al. (2023) | Pseudo-code instruction representation. | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) | — |
-| <a id="behavioral-r54"></a>[R54](#r54) | Park, K., et al. (2024) | Geometry of learned representations. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r55"></a>[R55](#r55) | Puerto, H., et al. (2024) | Code representation and conditional reasoning. | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) | — |
-| <a id="behavioral-r59"></a>[R59](#r59) | Tam, Z. R., et al. (2024) | Output-format restrictions. | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) | — |
-| <a id="behavioral-r67"></a>[R67](#r67) | Wang, B., et al. (2023) | External grammar constraints. | [Adjacent: representation](../ArcGrav_Interpretive_Efficiency.md#references) | — |
-| <a id="behavioral-r75"></a>[R75](#r75) | Xie, Q., et al. (2026) | Lexical sensitivity. | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r77"></a>[R77](#r77) | Yang, C., et al. (2026) | Underspecification and inferred requirements. | [Adjacent: representation](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r86"></a>[R86](#r86) | Pryzant, R., Iter, D., Li, J., Lee, Y., Zhu, C., & Zeng, M. (2023) | Iterative prompt optimization. | [Adjacent: representation](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#references) | — |
-| <a id="behavioral-r13"></a>[R13](#r13) | De Sabbata, C. N., et al. (2024) | Reasoning-resource allocation. | [Adjacent: capacity](../ArcGrav_Reasoning_Interaction_Substitution.md#references) | — |
-| <a id="behavioral-r19"></a>[R19](#r19) | Halford, G. S., Wilson, W. H., & Phillips, S. (1998) | Relational complexity and processing limits. | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r31"></a>[R31](#r31) | Jaroslawicz, D., et al. (2025) | Simultaneous instruction-following limits. | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r40"></a>[R40](#r40) | Lieder, F., & Griffiths, T. L. (2017) | Resource-sensitive strategy selection. | [Adjacent: capacity](../ArcGrav_Reasoning_Interaction_Substitution.md#references) | — |
-| <a id="behavioral-r41"></a>[R41](#r41) | Lieder, F., & Griffiths, T. L. (2019) | Human resource-bounded cognition. | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r57"></a>[R57](#r57) | Risko, E. F., & Gilbert, S. J. (2016) | Cognitive offloading. | [Adjacent: capacity](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r73"></a>[R73](#r73) | Wen, B., et al. (2024) | Compositional instruction-following limits. | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) | — |
-| <a id="behavioral-r29"></a>[R29](#r29) | Hua, A., et al. (2025) | Evaluation artifacts in prompt sensitivity. | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) | — |
-| <a id="behavioral-r64"></a>[R64](#r64) | Voita, E., & Titov, I. (2020) | Minimum-description-length probing. | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) | — |
-| <a id="behavioral-r69"></a>[R69](#r69) | Webson, A., & Pavlick, E. (2022) | Task success versus intended prompt interpretation. | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) | — |
-| <a id="behavioral-r83"></a>[R83](#r83) | Zhuo, J., et al. (2024) | Prompt-sensitivity assessment. | [Adjacent: methodology](../Model_Native_Structural_Representation.md#references) | — |
-| <a id="behavioral-r85"></a>[R85](#r85) | Johari, R., Pekelis, L., & Walsh, D. J. (2019) | Sequential inference and stopping rules. | [Adjacent: methodology](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/README.md#references) | — |
-| <a id="behavioral-r56"></a>[R56](#r56) | Ramsauer, H., et al. (2020) | Associative memory and attention. | [Adjacent: mechanism](../Model_Native_Structural_Representation.md#references) | — |
+| <a id="behavioral-r11"></a>[R11](#r11) | Chatterjee, A., et al. (2024) | Prompt sensitivity measurement. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r15"></a>[R15](#r15) | Elhage, N., et al. (2022) | Representation of overlapping features. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r18"></a>[R18](#r18) | Gonen, H., et al. (2023) | Prompt perplexity and effectiveness. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r21"></a>[R21](#r21) | He, J., et al. (2024) | Prompt formatting effects. | — | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) |
+| <a id="behavioral-r30"></a>[R30](#r30) | Huh, M., et al. (2024) | Hypothesized shared representational structure. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r32"></a>[R32](#r32) | Jeoung, S., et al. (2026) | Taxonomy of prompt structure. | — | [Adjacent: representation](../ArcGrav_Interpretive_Efficiency.md#references) |
+| <a id="behavioral-r35"></a>[R35](#r35) | Jiang, Y., et al. (2024) | Origins of linear representations. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r37"></a>[R37](#r37) | Kirsh, D. (2010) | External representations and inferential costs. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r43"></a>[R43](#r43) | Liu, Y., & Chu, C. (2026) | Conditions affecting prompt sensitivity. | — | [Adjacent: representation](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r44"></a>[R44](#r44) | Liu, Y., et al. (2025) | Joint content-format optimization. | — | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) |
+| <a id="behavioral-r48"></a>[R48](#r48) | Mishra, M., et al. (2023) | Pseudo-code instruction representation. | — | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) |
+| <a id="behavioral-r54"></a>[R54](#r54) | Park, K., et al. (2024) | Geometry of learned representations. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r55"></a>[R55](#r55) | Puerto, H., et al. (2024) | Code representation and conditional reasoning. | — | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) |
+| <a id="behavioral-r59"></a>[R59](#r59) | Tam, Z. R., et al. (2024) | Output-format restrictions. | — | [Adjacent: representation](../ArcGrav_Syntax_Efficiency.md#references) |
+| <a id="behavioral-r67"></a>[R67](#r67) | Wang, B., et al. (2023) | External grammar constraints. | — | [Adjacent: representation](../ArcGrav_Interpretive_Efficiency.md#references) |
+| <a id="behavioral-r75"></a>[R75](#r75) | Xie, Q., et al. (2026) | Lexical sensitivity. | — | [Adjacent: representation](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r77"></a>[R77](#r77) | Yang, C., et al. (2026) | Underspecification and inferred requirements. | — | [Adjacent: representation](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r86"></a>[R86](#r86) | Pryzant, R., Iter, D., Li, J., Lee, Y., Zhu, C., & Zeng, M. (2023) | Iterative prompt optimization. | — | [Adjacent: representation](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#references) |
+| <a id="behavioral-r13"></a>[R13](#r13) | De Sabbata, C. N., et al. (2024) | Reasoning-resource allocation. | — | [Adjacent: capacity](../ArcGrav_Reasoning_Interaction_Substitution.md#references) |
+| <a id="behavioral-r19"></a>[R19](#r19) | Halford, G. S., Wilson, W. H., & Phillips, S. (1998) | Relational complexity and processing limits. | — | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r31"></a>[R31](#r31) | Jaroslawicz, D., et al. (2025) | Simultaneous instruction-following limits. | — | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r40"></a>[R40](#r40) | Lieder, F., & Griffiths, T. L. (2017) | Resource-sensitive strategy selection. | — | [Adjacent: capacity](../ArcGrav_Reasoning_Interaction_Substitution.md#references) |
+| <a id="behavioral-r41"></a>[R41](#r41) | Lieder, F., & Griffiths, T. L. (2019) | Human resource-bounded cognition. | — | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r57"></a>[R57](#r57) | Risko, E. F., & Gilbert, S. J. (2016) | Cognitive offloading. | — | [Adjacent: capacity](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r73"></a>[R73](#r73) | Wen, B., et al. (2024) | Compositional instruction-following limits. | — | [Adjacent: capacity](../Representational_Capacity_Reclamation.md#references) |
+| <a id="behavioral-r29"></a>[R29](#r29) | Hua, A., et al. (2025) | Evaluation artifacts in prompt sensitivity. | — | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) |
+| <a id="behavioral-r64"></a>[R64](#r64) | Voita, E., & Titov, I. (2020) | Minimum-description-length probing. | — | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) |
+| <a id="behavioral-r69"></a>[R69](#r69) | Webson, A., & Pavlick, E. (2022) | Task success versus intended prompt interpretation. | — | [Adjacent: methodology](../ArcGrav_Interpretive_Efficiency.md#references) |
+| <a id="behavioral-r83"></a>[R83](#r83) | Zhuo, J., et al. (2024) | Prompt-sensitivity assessment. | — | [Adjacent: methodology](../Model_Native_Structural_Representation.md#references) |
+| <a id="behavioral-r85"></a>[R85](#r85) | Johari, R., Pekelis, L., & Walsh, D. J. (2019) | Sequential inference and stopping rules. | — | [Adjacent: methodology](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/README.md#references) |
+| <a id="behavioral-r56"></a>[R56](#r56) | Ramsauer, H., et al. (2020) | Associative memory and attention. | — | [Adjacent: mechanism](../Model_Native_Structural_Representation.md#references) |
 
 ## Research Index
 
