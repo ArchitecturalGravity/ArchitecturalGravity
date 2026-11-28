@@ -53,7 +53,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
 | <a id="locality-r01"></a>[R01](#r01) | Liu, N. F., et al. (2024) | Information position and retrieval. | Locality | — |
-| <a id="locality-locality-r02"></a><a id="locality-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Locality | [Continuity](#locality-continuity-r02) · [Concentration](#locality-concentration-r02) |
+| <a id="locality-locality-r02"></a><a id="locality-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Locality | [Continuity](#locality-continuity-r02), [Concentration](#locality-concentration-r02) |
 | <a id="locality-r09"></a>[R09](#r09) | Bajaj, A., et al. (2026) | Temporal and positional retrieval biases. | Locality | — |
 | <a id="locality-r17"></a>[R17](#r17) | Gibson, E. (1998) | Human syntactic dependency distance and integration cost. | Locality | — |
 | <a id="locality-locality-r26"></a><a id="locality-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | Locality | [Concentration](#locality-concentration-r26) |
@@ -76,7 +76,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="locality-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Continuity | [Locality](#locality-locality-r02) · [Concentration](#locality-concentration-r02) |
+| <a id="locality-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Continuity | [Locality](#locality-locality-r02), [Concentration](#locality-concentration-r02) |
 | <a id="locality-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | Continuity | — |
 | <a id="locality-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | Continuity | — |
 | <a id="locality-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Continuity | — |
@@ -94,7 +94,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="locality-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Concentration | [Locality](#locality-locality-r02) · [Continuity](#locality-continuity-r02) |
+| <a id="locality-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Concentration | [Locality](#locality-locality-r02), [Continuity](#locality-continuity-r02) |
 | <a id="locality-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | Concentration | — |
 | <a id="locality-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | Concentration | — |
 | <a id="locality-concentration-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | Concentration | [Locality](#locality-locality-r26) |
@@ -139,9 +139,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="shadow-shadow-r02"></a><a id="shadow-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Shadow | [Continuity](#shadow-continuity-r02) · [Momentum](#shadow-momentum-r02) |
+| <a id="shadow-shadow-r02"></a><a id="shadow-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Shadow | [Continuity](#shadow-continuity-r02), [Momentum](#shadow-momentum-r02) |
 | <a id="shadow-r09"></a>[R09](#r09) | Bajaj, A., et al. (2026) | Temporal and positional retrieval biases. | Shadow | — |
-| <a id="shadow-shadow-r14"></a><a id="shadow-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Shadow | [Continuity](#shadow-continuity-r14) · [Trajectory](#shadow-trajectory-r14) |
+| <a id="shadow-shadow-r14"></a><a id="shadow-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Shadow | [Continuity](#shadow-continuity-r14), [Trajectory](#shadow-trajectory-r14) |
 | <a id="shadow-shadow-r23"></a><a id="shadow-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | Shadow | [Momentum](#shadow-momentum-r23) |
 | <a id="shadow-r45"></a>[R45](#r45) | Liu, Y., Zeng, X., Shao, C., Meng, F., & Zhou, J. (2024) | Instruction placement in sequence generation. | Shadow | — |
 | <a id="shadow-r46"></a>[R46](#r46) | Lu, Y., et al. (2022) | Few-shot demonstration-order sensitivity. | Shadow | — |
@@ -157,10 +157,10 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="shadow-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Continuity | [Shadow](#shadow-shadow-r02) · [Momentum](#shadow-momentum-r02) |
+| <a id="shadow-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Continuity | [Shadow](#shadow-shadow-r02), [Momentum](#shadow-momentum-r02) |
 | <a id="shadow-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | Continuity | — |
 | <a id="shadow-continuity-r07"></a><a id="shadow-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | Continuity | [Trajectory](#shadow-trajectory-r07) |
-| <a id="shadow-continuity-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Continuity | [Shadow](#shadow-shadow-r14) · [Trajectory](#shadow-trajectory-r14) |
+| <a id="shadow-continuity-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Continuity | [Shadow](#shadow-shadow-r14), [Trajectory](#shadow-trajectory-r14) |
 | <a id="shadow-continuity-r16"></a><a id="shadow-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | Continuity | [Trajectory](#shadow-trajectory-r16) |
 | <a id="shadow-continuity-r20"></a><a id="shadow-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | Continuity | [Trajectory](#shadow-trajectory-r20) |
 | <a id="shadow-continuity-r33"></a><a id="shadow-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | Continuity | [Trajectory](#shadow-trajectory-r33) |
@@ -175,7 +175,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="shadow-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Momentum | [Shadow](#shadow-shadow-r02) · [Continuity](#shadow-continuity-r02) |
+| <a id="shadow-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Momentum | [Shadow](#shadow-shadow-r02), [Continuity](#shadow-continuity-r02) |
 | <a id="shadow-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | Momentum | — |
 | <a id="shadow-momentum-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | Momentum | [Shadow](#shadow-shadow-r23) |
 | <a id="shadow-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | Momentum | — |
@@ -186,7 +186,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
 | <a id="shadow-trajectory-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | Trajectory | [Continuity](#shadow-continuity-r07) |
-| <a id="shadow-trajectory-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Trajectory | [Shadow](#shadow-shadow-r14) · [Continuity](#shadow-continuity-r14) |
+| <a id="shadow-trajectory-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | Trajectory | [Shadow](#shadow-shadow-r14), [Continuity](#shadow-continuity-r14) |
 | <a id="shadow-trajectory-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | Trajectory | [Continuity](#shadow-continuity-r16) |
 | <a id="shadow-trajectory-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | Trajectory | [Continuity](#shadow-continuity-r20) |
 | <a id="shadow-trajectory-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | Trajectory | [Continuity](#shadow-continuity-r33) |
@@ -208,7 +208,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="weight-weight-r02"></a><a id="weight-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Weight | [Concentration](#weight-concentration-r02) · [Momentum](#weight-momentum-r02) |
+| <a id="weight-weight-r02"></a><a id="weight-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Weight | [Concentration](#weight-concentration-r02), [Momentum](#weight-momentum-r02) |
 | <a id="weight-r03"></a>[R03](#r03) | Jin et al. (2024) | Frequency and consistency of competing evidence. | Weight | — |
 | <a id="weight-r28"></a>[R28](#r28) | Hu, J., Liu, W., & Du, M. (2024) | Selection of in-context demonstrations. | Weight | — |
 | <a id="weight-r38"></a>[R38](#r38) | Lewis, R. L., & Vasishth, S. (2005) | Human retrieval and interference model. | Weight | — |
@@ -218,7 +218,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 | <a id="weight-r58"></a>[R58](#r58) | Shi, F., et al. (2023) | Interference from irrelevant context. | Weight | — |
 | <a id="weight-weight-r71"></a><a id="weight-r71"></a>[R71](#r71) | Wei, J., et al. (2023) | Model scale and context-driven task behavior. | Weight | [Consolidation](#weight-consolidation-r71) |
 | <a id="weight-weight-r72"></a><a id="weight-r72"></a>[R72](#r72) | Wei, J., et al. (2023) | Arbitrary labels and contextual associations. | Weight | [Consolidation](#weight-consolidation-r72) |
-| <a id="weight-weight-r76"></a><a id="weight-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Weight | [Momentum](#weight-momentum-r76) · [Consolidation](#weight-consolidation-r76) |
+| <a id="weight-weight-r76"></a><a id="weight-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Weight | [Momentum](#weight-momentum-r76), [Consolidation](#weight-consolidation-r76) |
 | <a id="weight-weight-r78"></a><a id="weight-r78"></a>[R78](#r78) | Yu, Z., & Ananiadou, S. (2024) | Similarity-based contextual information selection. | Weight | [Consolidation](#weight-consolidation-r78) |
 | <a id="weight-weight-r80"></a><a id="weight-r80"></a>[R80](#r80) | Zhang, X., et al. (2025) | Differentiated many-shot reweighting. | Weight | [Concentration](#weight-concentration-r80) |
 | <a id="weight-r81"></a>[R81](#r81) | Zhao, Z., et al. (2021) | Context-induced prediction bias and calibration. | Weight | — |
@@ -230,7 +230,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="weight-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Concentration | [Weight](#weight-weight-r02) · [Momentum](#weight-momentum-r02) |
+| <a id="weight-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Concentration | [Weight](#weight-weight-r02), [Momentum](#weight-momentum-r02) |
 | <a id="weight-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | Concentration | — |
 | <a id="weight-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | Concentration | — |
 | <a id="weight-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | Concentration | — |
@@ -248,11 +248,11 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="weight-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Momentum | [Weight](#weight-weight-r02) · [Concentration](#weight-concentration-r02) |
+| <a id="weight-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | Momentum | [Weight](#weight-weight-r02), [Concentration](#weight-concentration-r02) |
 | <a id="weight-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | Momentum | — |
 | <a id="weight-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | Momentum | — |
 | <a id="weight-momentum-r65"></a><a id="weight-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | Momentum | [Consolidation](#weight-consolidation-r65) |
-| <a id="weight-momentum-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Momentum | [Weight](#weight-weight-r76) · [Consolidation](#weight-consolidation-r76) |
+| <a id="weight-momentum-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Momentum | [Weight](#weight-weight-r76), [Consolidation](#weight-consolidation-r76) |
 
 ### Semantic Consolidation (Weight region)
 
@@ -275,7 +275,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 | <a id="weight-r68"></a>[R68](#r68) | Wang, L., et al. (2023) | Information flow through label representations. | Consolidation | — |
 | <a id="weight-consolidation-r71"></a>[R71](#r71) | Wei, J., et al. (2023) | Model scale and context-driven task behavior. | Consolidation | [Weight](#weight-weight-r71) |
 | <a id="weight-consolidation-r72"></a>[R72](#r72) | Wei, J., et al. (2023) | Arbitrary labels and contextual associations. | Consolidation | [Weight](#weight-weight-r72) |
-| <a id="weight-consolidation-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Consolidation | [Weight](#weight-weight-r76) · [Momentum](#weight-momentum-r76) |
+| <a id="weight-consolidation-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | Consolidation | [Weight](#weight-weight-r76), [Momentum](#weight-momentum-r76) |
 | <a id="weight-consolidation-r78"></a>[R78](#r78) | Yu, Z., & Ananiadou, S. (2024) | Similarity-based contextual information selection. | Consolidation | [Weight](#weight-weight-r78) |
 | <a id="weight-i05"></a>[I05](#i05) | Collection Membership, Multiplicity and Order | Membership, multiplicity and order failures during assembly of a coherent result. | Consolidation | — |
 | <a id="weight-consolidation-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Evidence coverage, provenance and rendering during result assembly. | Consolidation | [Concentration](#weight-concentration-i08) |
@@ -296,7 +296,7 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 | --- | --- | --- | --- | --- |
 | <a id="behavioral-preservation-r04"></a><a id="behavioral-preservation-r05"></a><a id="behavioral-r04"></a><a id="behavioral-r05"></a>Preservation | [R04](#r04), [R05](#r05) | Instruction stability and reminders. | — | R04: [Recovery](#behavioral-recovery-r04)<br>R05: [Recovery](#behavioral-recovery-r05) |
 | <a id="behavioral-suppression-r58"></a><a id="behavioral-r01"></a><a id="behavioral-r58"></a>Suppression | [R01](#r01), [R58](#r58) | Position sensitivity and interference from irrelevant context. | — | R58: [Interference](#behavioral-interference-r58) |
-| <a id="behavioral-displacement-r02"></a><a id="behavioral-displacement-r03"></a><a id="behavioral-displacement-i03"></a><a id="behavioral-r02"></a><a id="behavioral-r03"></a><a id="behavioral-i01"></a><a id="behavioral-i03"></a>Displacement | [R02](#r02), [R03](#r03) | Conflicting information and selection of competing evidence. | [I01](#i01): Competing-description expansion changes single-animal selection despite similar pangram identification. [I03](#i03): Name order changes the prevailing collective reading while competing interpretations remain available. | R02: [Reinforcement](#behavioral-reinforcement-r02) · [Interference](#behavioral-interference-r02) · [Dominance](#behavioral-dominance-r02)<br>R03: [Reinforcement](#behavioral-reinforcement-r03) · [Dominance](#behavioral-dominance-r03)<br>I03: [Dominance](#behavioral-dominance-i03) · [Reversal](#behavioral-reversal-i03) |
+| <a id="behavioral-displacement-r02"></a><a id="behavioral-displacement-r03"></a><a id="behavioral-displacement-i03"></a><a id="behavioral-r02"></a><a id="behavioral-r03"></a><a id="behavioral-i01"></a><a id="behavioral-i03"></a>Displacement | [R02](#r02), [R03](#r03) | Conflicting information and selection of competing evidence. | [I01](#i01): Competing-description expansion changes single-animal selection despite similar pangram identification. [I03](#i03): Name order changes the prevailing collective reading while competing interpretations remain available. | R02: [Reinforcement](#behavioral-reinforcement-r02), [Interference](#behavioral-interference-r02), [Dominance](#behavioral-dominance-r02)<br>R03: [Reinforcement](#behavioral-reinforcement-r03), [Dominance](#behavioral-dominance-r03)<br>I03: [Dominance](#behavioral-dominance-i03), [Reversal](#behavioral-reversal-i03) |
 | <a id="behavioral-transformation-r07"></a><a id="behavioral-r06"></a><a id="behavioral-r07"></a>Transformation | [R06](#r06), [R07](#r07) | Changing or erroneous interpretations. | — | R07: [Instability](#behavioral-instability-r07) |
 | <a id="behavioral-r66"></a><a id="behavioral-r74"></a>Resolution | [R66](#r66), [R74](#r74) | Instruction authority, memory updates and authorized change. | — | — |
 
@@ -304,12 +304,12 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 
 | Triad relationship | External points | Relevance | Internal points and relevance | Other relationships |
 | --- | --- | --- | --- | --- |
-| <a id="behavioral-reinforcement-r02"></a><a id="behavioral-reinforcement-r03"></a>Reinforcement | [R02](#r02), [R03](#r03) | Repetition and coherent evidence in answer selection. | — | R02: [Displacement](#behavioral-displacement-r02) · [Interference](#behavioral-interference-r02) · [Dominance](#behavioral-dominance-r02)<br>R03: [Displacement](#behavioral-displacement-r03) · [Dominance](#behavioral-dominance-r03) |
-| <a id="behavioral-interference-r02"></a><a id="behavioral-interference-r58"></a>Interference | [R02](#r02), [R58](#r58) | Conflicting information and interference from irrelevant context. | — | R02: [Displacement](#behavioral-displacement-r02) · [Reinforcement](#behavioral-reinforcement-r02) · [Dominance](#behavioral-dominance-r02)<br>R58: [Suppression](#behavioral-suppression-r58) |
+| <a id="behavioral-reinforcement-r02"></a><a id="behavioral-reinforcement-r03"></a>Reinforcement | [R02](#r02), [R03](#r03) | Repetition and coherent evidence in answer selection. | — | R02: [Displacement](#behavioral-displacement-r02), [Interference](#behavioral-interference-r02), [Dominance](#behavioral-dominance-r02)<br>R03: [Displacement](#behavioral-displacement-r03), [Dominance](#behavioral-dominance-r03) |
+| <a id="behavioral-interference-r02"></a><a id="behavioral-interference-r58"></a>Interference | [R02](#r02), [R58](#r58) | Conflicting information and interference from irrelevant context. | — | R02: [Displacement](#behavioral-displacement-r02), [Reinforcement](#behavioral-reinforcement-r02), [Dominance](#behavioral-dominance-r02)<br>R58: [Suppression](#behavioral-suppression-r58) |
 | <a id="behavioral-r27"></a><a id="behavioral-r79"></a>Compensation | [R27](#r27), [R79](#r79) | Position-bias interventions. | — | — |
-| <a id="behavioral-dominance-r02"></a><a id="behavioral-dominance-r03"></a><a id="behavioral-dominance-i02"></a><a id="behavioral-dominance-i03"></a><a id="behavioral-i02"></a>Dominance | [R02](#r02), [R03](#r03) | Selection of competing information. | [I02](#i02): Selection frequencies differ across label and description arrangements without a declared preference criterion. [I03](#i03): The most common reading changes with order. | R02: [Displacement](#behavioral-displacement-r02) · [Reinforcement](#behavioral-reinforcement-r02) · [Interference](#behavioral-interference-r02)<br>R03: [Displacement](#behavioral-displacement-r03) · [Reinforcement](#behavioral-reinforcement-r03)<br>I02: [Instability](#behavioral-instability-i02)<br>I03: [Displacement](#behavioral-displacement-i03) · [Reversal](#behavioral-reversal-i03) |
+| <a id="behavioral-dominance-r02"></a><a id="behavioral-dominance-r03"></a><a id="behavioral-dominance-i02"></a><a id="behavioral-dominance-i03"></a><a id="behavioral-i02"></a>Dominance | [R02](#r02), [R03](#r03) | Selection of competing information. | [I02](#i02): Selection frequencies differ across label and description arrangements without a declared preference criterion. [I03](#i03): The most common reading changes with order. | R02: [Displacement](#behavioral-displacement-r02), [Reinforcement](#behavioral-reinforcement-r02), [Interference](#behavioral-interference-r02)<br>R03: [Displacement](#behavioral-displacement-r03), [Reinforcement](#behavioral-reinforcement-r03)<br>I02: [Instability](#behavioral-instability-i02)<br>I03: [Displacement](#behavioral-displacement-i03), [Reversal](#behavioral-reversal-i03) |
 | <a id="behavioral-recovery-r04"></a><a id="behavioral-recovery-r05"></a>Recovery | [R04](#r04), [R05](#r05) | Reminders and stability interventions. | — | R04: [Preservation](#behavioral-preservation-r04)<br>R05: [Preservation](#behavioral-preservation-r05) |
-| <a id="behavioral-reversal-r46"></a><a id="behavioral-reversal-i03"></a><a id="behavioral-r09"></a><a id="behavioral-r46"></a>Reversal | [R09](#r09), [R46](#r46) | Order and temporal effects. | [I03](#i03): Forward and reverse reference layouts differ in prevailing readings. | R46: [Instability](#behavioral-instability-r46)<br>I03: [Displacement](#behavioral-displacement-i03) · [Dominance](#behavioral-dominance-i03) |
+| <a id="behavioral-reversal-r46"></a><a id="behavioral-reversal-i03"></a><a id="behavioral-r09"></a><a id="behavioral-r46"></a>Reversal | [R09](#r09), [R46](#r46) | Order and temporal effects. | [I03](#i03): Forward and reverse reference layouts differ in prevailing readings. | R46: [Instability](#behavioral-instability-r46)<br>I03: [Displacement](#behavioral-displacement-i03), [Dominance](#behavioral-dominance-i03) |
 | <a id="behavioral-r80"></a><a id="behavioral-r84"></a>Saturation | [R80](#r80), [R84](#r84) | Many-shot learning, reweighting and diminishing returns. | — | — |
 | <a id="behavioral-r62"></a>Threshold | [R62](#r62) | Constraint-satisfaction transitions. | — | — |
 | <a id="behavioral-instability-r07"></a><a id="behavioral-instability-r46"></a><a id="behavioral-instability-i02"></a><a id="behavioral-r87"></a>Instability | [R07](#r07), [R46](#r46), [R87](#r87) | Multi-turn, order and formatting sensitivity. | [I02](#i02): Only 5 of 36 layouts have unanimous replies across ten repeats. | R07: [Transformation](#behavioral-transformation-r07)<br>R46: [Reversal](#behavioral-reversal-r46)<br>I02: [Dominance](#behavioral-dominance-i02) |
