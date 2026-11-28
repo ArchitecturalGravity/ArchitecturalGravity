@@ -30,16 +30,16 @@ The Research Atlas maps external research, internal investigations and applied e
 | Primary | Locality | Locality | Placement and distribution relative to use | [Locality](#semantic-locality-locality-region) |
 | Primary | Shadow | Shadow | Subsequent context and order-sensitive influence | [Shadow](#semantic-shadow-shadow-region) |
 | Primary | Weight | Weight | Relative coherent support | [Weight](#semantic-weight-weight-region) |
-| Compound | Continuity | Locality + Shadow | Persistence of influence across contextual development | [Locality Continuity](#semantic-continuity-locality-region), [Shadow Continuity](#semantic-continuity-shadow-region) |
-| Compound | Concentration | Locality + Weight | Distribution of coherent support relative to use | [Locality Concentration](#semantic-concentration-locality-region), [Weight Concentration](#semantic-concentration-weight-region) |
-| Compound | Momentum | Shadow + Weight | Direction and accumulation of influence through contextual history | [Shadow Momentum](#semantic-momentum-shadow-region), [Weight Momentum](#semantic-momentum-weight-region) |
+| Compound | Continuity | Locality + Shadow | Persistence of influence across contextual development | [Locality Continuity](#semantic-locality-continuity-locality-region), [Shadow Continuity](#semantic-shadow-continuity-shadow-region) |
+| Compound | Concentration | Locality + Weight | Distribution of coherent support relative to use | [Locality Concentration](#semantic-locality-concentration-locality-region), [Weight Concentration](#semantic-weight-concentration-weight-region) |
+| Compound | Momentum | Shadow + Weight | Direction and accumulation of influence through contextual history | [Shadow Momentum](#semantic-shadow-momentum-shadow-region), [Weight Momentum](#semantic-weight-momentum-weight-region) |
 | Higher-order | Anchoring | Continuity + Concentration | Attachment of influence to relevant points of use | [Anchoring](#semantic-anchoring-locality-region) |
 | Higher-order | Trajectory | Continuity + Momentum | Evolution of influence across successive operations | [Trajectory](#semantic-trajectory-shadow-region) |
 | Higher-order | Consolidation | Concentration + Momentum | Organization and accumulation of support around an interpretation | [Consolidation](#semantic-consolidation-weight-region) |
 
 ## Locality Research Atlas
 
-**In this region:** [Locality](#semantic-locality-locality-region) · [Continuity](#semantic-continuity-locality-region) · [Concentration](#semantic-concentration-locality-region) · [Anchoring](#semantic-anchoring-locality-region)
+**In this region:** [Locality](#semantic-locality-locality-region) · [Locality Continuity](#semantic-locality-continuity-locality-region) · [Locality Concentration](#semantic-locality-concentration-locality-region) · [Anchoring](#semantic-anchoring-locality-region)
 
 <p align="center">
   <img src="./Assets/Locality_Research_Atlas.svg" alt="Locality region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -71,7 +71,9 @@ Placement and distribution relative to use; persistence, coherent support and at
 | <a id="locality-locality-i06"></a><a id="locality-i06"></a>[I06](#i06) | Compression, Reuse and Instruction Locality | Relocating an unchanged definition produced no observed pass-rate improvement in the recorded contrasts. | [Locality](./Semantic_Locality.md#paper-semantic-locality) |
 | <a id="locality-locality-i12"></a><a id="locality-i12"></a>[I12](#i12) | Reference Binding and Independent Decisions | Explicit producer–consumer binding and reference placement. | [Locality](./Semantic_Locality.md#paper-semantic-locality) |
 
-### Semantic Continuity (Locality region)
+<a id="semantic-continuity-locality-region"></a>
+
+### Semantic Locality Continuity (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -89,7 +91,9 @@ Placement and distribution relative to use; persistence, coherent support and at
 | <a id="locality-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 | <a id="locality-continuity-i09"></a><a id="locality-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Missing inherited keys despite retained defaults; persistence of output obligations. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 
-### Semantic Concentration (Locality region)
+<a id="semantic-concentration-locality-region"></a>
+
+### Semantic Locality Concentration (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -126,7 +130,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 ## Shadow Research Atlas
 
-**In this region:** [Shadow](#semantic-shadow-shadow-region) · [Continuity](#semantic-continuity-shadow-region) · [Momentum](#semantic-momentum-shadow-region) · [Trajectory](#semantic-trajectory-shadow-region)
+**In this region:** [Shadow](#semantic-shadow-shadow-region) · [Shadow Continuity](#semantic-shadow-continuity-shadow-region) · [Shadow Momentum](#semantic-shadow-momentum-shadow-region) · [Trajectory](#semantic-trajectory-shadow-region)
 
 <p align="center">
   <img src="./Assets/Shadow_Research_Atlas.svg" alt="Shadow region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -152,7 +156,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 | <a id="shadow-i03"></a>[I03](#i03) | Planetary Order vs. Greek Genealogy | Order permutations of unchanged names alter interpretation. (390 scored trials) | [Shadow](./Semantic_Shadow.md#paper-semantic-shadow) |
 | <a id="shadow-i10"></a>[I10](#i10) | Input and Execution Integrity | Instruction authority, input admission, conflict and authorized consequences. | [Shadow](./Semantic_Shadow.md#paper-semantic-shadow) |
 
-### Semantic Continuity (Shadow region)
+<a id="semantic-continuity-shadow-region"></a>
+
+### Semantic Shadow Continuity (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -170,7 +176,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 | <a id="shadow-continuity-r82"></a><a id="shadow-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 | <a id="shadow-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Inherited obligations can be absent from output while other defaults survive; persistence across construction steps. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 
-### Semantic Momentum (Shadow region)
+<a id="semantic-momentum-shadow-region"></a>
+
+### Semantic Shadow Momentum (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -195,7 +203,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 ## Weight Research Atlas
 
-**In this region:** [Weight](#semantic-weight-weight-region) · [Concentration](#semantic-concentration-weight-region) · [Momentum](#semantic-momentum-weight-region) · [Consolidation](#semantic-consolidation-weight-region)
+**In this region:** [Weight](#semantic-weight-weight-region) · [Weight Concentration](#semantic-weight-concentration-weight-region) · [Weight Momentum](#semantic-weight-momentum-weight-region) · [Consolidation](#semantic-consolidation-weight-region)
 
 <p align="center">
   <img src="./Assets/Weight_Research_Atlas.svg" alt="Weight region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -225,7 +233,9 @@ Relative coherent support; distribution, accumulation and convergence around an 
 | <a id="weight-i01"></a>[I01](#i01) | Fox–Leopard Displacement | Expanding a competing description shifts single-animal selection while pangram identification stays similar. (360 trials) | [Weight](./Semantic_Weight.md#paper-semantic-weight) |
 | <a id="weight-i03"></a>[I03](#i03) | Planetary Order vs. Greek Genealogy | The same names support competing readings; order changes selection. (390 scored trials) | [Weight](./Semantic_Weight.md#paper-semantic-weight) |
 
-### Semantic Concentration (Weight region)
+<a id="semantic-concentration-weight-region"></a>
+
+### Semantic Weight Concentration (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -243,7 +253,9 @@ Relative coherent support; distribution, accumulation and convergence around an 
 | <a id="weight-concentration-i08"></a><a id="weight-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Correct evidence selection can fail during assembly; distribution of supporting information. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 | <a id="weight-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Eligibility, preference and reporting depend on distinct evidence domains. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 
-### Semantic Momentum (Weight region)
+<a id="semantic-momentum-weight-region"></a>
+
+### Semantic Weight Momentum (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
