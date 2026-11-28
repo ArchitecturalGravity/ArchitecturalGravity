@@ -8,6 +8,18 @@
 
 The Research Atlas maps external research, internal investigations and applied engineering practices to the [Context Triad](./Context_Triad.md#context-triad).
 
+**Section index**
+
+- [Construct Relationships](#construct-relationships)
+- [Locality Research Atlas](#locality-research-atlas)
+- [Shadow Research Atlas](#shadow-research-atlas)
+- [Weight Research Atlas](#weight-research-atlas)
+- [Behavioral Research Atlas](#behavioral-research-atlas)
+- [Research Index](#research-index)
+- [Supporting Research](#supporting-research)
+- [Assets](#assets)
+- [Related Research](#related-research)
+
 <a id="reading-the-map"></a>
 
 **R-series (amber):** External research · **I-series (teal):** Internal investigations
@@ -25,8 +37,6 @@ The Research Atlas maps external research, internal investigations and applied e
 | Higher-order | Semantic Anchoring | Continuity + Concentration | Attachment of influence to relevant points of use |
 | Higher-order | Semantic Trajectory | Continuity + Momentum | Evolution of influence across successive operations |
 | Higher-order | Semantic Consolidation | Concentration + Momentum | Organization and accumulation of support around an interpretation |
-
-**Explore:** [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
 
 ## Locality Research Atlas
 
