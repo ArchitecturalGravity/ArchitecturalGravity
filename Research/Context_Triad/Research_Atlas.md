@@ -336,8 +336,6 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 
 ### Adjacent Internal Investigations
 
-These four investigations concern representation, verification and operational leverage and appear in the adjacent strip below the inverted triangle.
-
 | Point | Source | Relevance |
 | --- | --- | --- |
 | <a id="behavioral-i04"></a>[I04](#i04) | AgMark Prompt Performance | [Representation comparison](../Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md#study-agmark-prompt-performance): accuracy, exact-result agreement, token consumption and timing. |
@@ -382,8 +380,6 @@ These four investigations concern representation, verification and operational l
 | <a id="behavioral-r56"></a>[R56](#r56) | Ramsauer, H., et al. (2020) | Associative memory and attention. |
 
 ## Research Index
-
-The index contains 101 entries: 87 external publications from the repository's Markdown papers and [canonical reference catalog](../Style_Guide/reference_catalog.json), and 14 internal investigations. Alternate editions are counted once.
 
 | Point | Source | Relevance | Triad relationship | Adjacent research | Map locations |
 | --- | --- | --- | --- | --- | --- |
@@ -488,8 +484,6 @@ The index contains 101 entries: 87 external publications from the repository's M
 | <a id="i12"></a> I12 | [Reference Binding and Independent Decisions](../Prompt_Performance/Studies/ArcGrav_ARB_Trials/Reference_Binding_and_Independent_Decisions.md) | Separate producer-consumer binding, field decisions and aggregation. | [Locality](./Semantic_Locality.md#paper-semantic-locality), [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) | — | [Locality](#locality-research-atlas) |
 | <a id="i13"></a> I13 | [Longitudinal Operational Leverage](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md) | Observational telemetry; specification compression with preserved downstream activity. | — | [ArcGrav Codex Operational Leverage Across Longitudinal Usage](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) | [Behavioral](#behavioral-research-atlas) |
 | <a id="i14"></a> I14 | [Single Workstream Delegation Leverage](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md) | Observational workstream and external benchmark comparison; tool activity is the measured outcome. | — | [ArcGrav Codex Operational Leverage in a Single Software Workstream Relative to an External Baseline](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) | [Behavioral](#behavioral-research-atlas) |
-
-The three Context Triad studies report 1,110 trials across different tasks. The ARB reports describe related trials.
 
 ## Supporting Research
 
