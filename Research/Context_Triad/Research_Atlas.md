@@ -30,12 +30,12 @@ The Research Atlas maps external research, internal investigations and applied e
 | Primary | Locality | Locality | Placement and distribution relative to use | [Locality](#semantic-locality-locality-region) |
 | Primary | Shadow | Shadow | Subsequent context and order-sensitive influence | [Shadow](#semantic-shadow-shadow-region) |
 | Primary | Weight | Weight | Relative coherent support | [Weight](#semantic-weight-weight-region) |
-| Compound | Continuity | Locality + Shadow | Persistence of influence across contextual development | [Locality](#semantic-continuity-locality-region), [Shadow](#semantic-continuity-shadow-region) |
-| Compound | Concentration | Locality + Weight | Distribution of coherent support relative to use | [Locality](#semantic-concentration-locality-region), [Weight](#semantic-concentration-weight-region) |
-| Compound | Momentum | Shadow + Weight | Direction and accumulation of influence through contextual history | [Shadow](#semantic-momentum-shadow-region), [Weight](#semantic-momentum-weight-region) |
-| Higher-order | Anchoring | Continuity + Concentration | Attachment of influence to relevant points of use | [Locality](#semantic-anchoring-locality-region) |
-| Higher-order | Trajectory | Continuity + Momentum | Evolution of influence across successive operations | [Shadow](#semantic-trajectory-shadow-region) |
-| Higher-order | Consolidation | Concentration + Momentum | Organization and accumulation of support around an interpretation | [Weight](#semantic-consolidation-weight-region) |
+| Compound | Continuity | Locality + Shadow | Persistence of influence across contextual development | [Continuity](#semantic-continuity-locality-region), [Continuity](#semantic-continuity-shadow-region) |
+| Compound | Concentration | Locality + Weight | Distribution of coherent support relative to use | [Concentration](#semantic-concentration-locality-region), [Concentration](#semantic-concentration-weight-region) |
+| Compound | Momentum | Shadow + Weight | Direction and accumulation of influence through contextual history | [Momentum](#semantic-momentum-shadow-region), [Momentum](#semantic-momentum-weight-region) |
+| Higher-order | Anchoring | Continuity + Concentration | Attachment of influence to relevant points of use | [Anchoring](#semantic-anchoring-locality-region) |
+| Higher-order | Trajectory | Continuity + Momentum | Evolution of influence across successive operations | [Trajectory](#semantic-trajectory-shadow-region) |
+| Higher-order | Consolidation | Concentration + Momentum | Organization and accumulation of support around an interpretation | [Consolidation](#semantic-consolidation-weight-region) |
 
 ## Locality Research Atlas
 
