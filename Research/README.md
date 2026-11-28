@@ -70,6 +70,25 @@ Unifies three contextual forces as position, order-sensitive history, and relati
 
 > Semantic mass, competitive and global contextual weight, weight ratios, instruction dominance, reinforcement, dilution, proportional scaling, effective semantic influence, and controlled measurement of semantic-mass asymmetry.
 
+## Agent Consumable Research
+
+The [Agent References directory](./Agent_References/) provides compact, source-anchored YAML references for section-scoped retrieval. Original Markdown remains authoritative for exact definitions, evidence, formulas, and citations.
+
+- [Reference Index](./Agent_References/research_agent_reference_index.yaml) — Routes agents across research references, groups, and section anchors
+- [Overview](./Agent_References/Overview/README.yaml) — Research program, concept ownership, and terminology
+- [Model-Native Structural Representation](./Agent_References/Model_Native_Structural_Representation.yaml) — Representation theory, structural recovery, and learned structural priors
+- [Instructional Representation](./Agent_References/Instructional_Representation.yaml) — Instruction structure, program structure, and the representational continuum
+- [Representational Capacity Reclamation](./Agent_References/Representational_Capacity_Reclamation.yaml) — Accessible task capacity and complexity under fixed resources
+- [Syntax Efficiency](./Agent_References/ArcGrav_Syntax_Efficiency.yaml) — Serialization and compositional efficiency
+- [Interpretive Efficiency](./Agent_References/ArcGrav_Interpretive_Efficiency.yaml) — Specification, acquisition, maintenance, and repair costs
+- [Reasoning–Interaction Substitution](./Agent_References/ArcGrav_Reasoning_Interaction_Substitution.yaml) — Reasoning allocation and task-completion cost
+- [Operational Baseline](./Agent_References/Agentic_Software_Engineering_Operational_Baseline.yaml) — External coding-agent operating references
+- [Operational Leverage](./Agent_References/Operational_Leverage/README.yaml) — Operational leverage constructs and observational studies
+- [Context Triad](./Agent_References/Context_Triad/README.yaml) — Contextual influence theory, extensions, and studies
+- [Prompt Performance](./Agent_References/Prompt_Performance/README.yaml) — Prompt construction principles and performance studies
+- [Research Manuscript Style Guide](./Agent_References/Style_Guide/README.yaml) — Manuscript conventions, evidence status, and citations
+- [Reference Maintenance & Validation](./Agent_References/README.yaml) — Source resolution, lazy loading, and freshness checks
+
 ## Shared Operational Baseline
 
 ### [External Operational Baseline for Agentic Software Engineering](./Agentic_Software_Engineering_Operational_Baseline.md#paper-operational-baseline)

@@ -5,7 +5,7 @@ kind: research_reference
 source:
   path: Research/README.md
   url: ../../README.md
-  fingerprint: fnv1a32-d3380d3a
+  fingerprint: fnv1a32-e9a3f883
 sections:
   research-index: |-
     Architectural Gravity Research investigates how model-facing representations preserve task relationships and how ArcGrav may affect interpretation and agent performance. Model familiarity, portability, and efficiency are research questions, not established advantages.
@@ -27,6 +27,8 @@ sections:
     Operational Leverage separates observed agent activity per human effort from validated autonomous work.
   8-context-triad: |-
     The Context Triad studies placement, later history and coherent support, with controls for separating and combining their effects.
+  agent-consumable-research: |-
+    Start with the [research reference index](../research_agent_reference_index.yaml) to route constructs, methods and evidence states to compact source-anchored YAML sections. Original Markdown remains authoritative for exact definitions, evidence, formulas and citations. See the [maintenance reference](../README.yaml) for section-scoped loading and freshness validation.
   shared-operational-baseline: |-
     The [external operational baseline](../../Agentic_Software_Engineering_Operational_Baseline.md#paper-operational-baseline) uses standardized SWE-rebench episodes as a representation-neutral reference.
   external-operational-baseline-for-agentic-software-engineering: |-
