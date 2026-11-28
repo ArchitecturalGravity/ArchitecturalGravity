@@ -5,59 +5,55 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Research_Atlas.md
   url: ../../Context_Triad/Research_Atlas.md
-  fingerprint: fnv1a32-fadb176c
+  fingerprint: fnv1a32-6bf8514e
 sections:
   context-triad-research-atlas: |-
-    Overview maps external research, internal investigations and applied engineering to proposed constructs, with four expanded research regions. No association validates the framework.
+    Maps external research, internal investigations and applied engineering practices to the Context Triad through four research regions and a unified index. Associations are interpretive, not validation of the framework or independent mechanisms; the inventory is not an exhaustive literature review.
   reading-the-map: |-
-    Amber numbers identify external publications; teal I-series points identify internal investigations. Both can repeat across regions; color encodes provenance, not evidence strength. Geometry, positions and density do not encode measurements or evidence strength.
+    Amber R-series points identify external publications; teal I-series points identify internal investigations. Identifiers can recur across constructs. Color identifies provenance, not evidence strength; geometric positions are illustrative rather than measured coordinates.
   construct-relationships: |-
-    Locality, Shadow and Weight compose Continuity, Concentration and Momentum, then Anchoring, Trajectory and Consolidation. Composition is conceptual, not arithmetic or statistical.
+    Locality concerns placement and distribution relative to use; Shadow concerns subsequent context and order-sensitive influence; Weight concerns relative coherent support. Locality + Shadow yields Continuity, Locality + Weight yields Concentration, and Shadow + Weight yields Momentum. Continuity + Concentration yields Anchoring, Continuity + Momentum yields Trajectory, and Concentration + Momentum yields Consolidation. Composition is conceptual, not arithmetic.
   locality-research-atlas: |-
-    Placement and distribution relative to use; persistence, coherent support and attachment to relevant operations. External and internal points link through the unified Research Index; associations are provisional.
-  semantic-locality-locality-region: |-
-    Research associated with Locality within the Locality region. The association is interpretive and does not validate a derived construct.
-  semantic-continuity-locality-region: |-
-    Research associated with Continuity within the Locality region. The association is interpretive and does not validate a derived construct.
-  semantic-concentration-locality-region: |-
-    Research associated with Concentration within the Locality region. The association is interpretive and does not validate a derived construct.
-  semantic-anchoring-locality-region: |-
-    Research associated with Anchoring within the Locality region. The association is interpretive and does not validate a derived construct.
+    Placement and distribution relative to use organize the Locality, Locality Continuity, Locality Concentration and Anchoring sections. Their research placements connect persistence, coherent support and attachment to relevant operations.
+  locality: |-
+    Position, retrieval, distance, ordering, interference and task-specific prompting motivate locality tests. I01–I03 examine description placement and ordering; I06 reports no observed improvement from relocating an unchanged definition, and I12 distinguishes reference placement from explicit producer–consumer binding.
+  locality-continuity: |-
+    Persistence of influence across contextual development is examined from the placement side: instruction stability, multi-turn requirements, memory and task decomposition. I09 distinguishes retained defaults from materialized inherited output obligations.
+  locality-concentration: |-
+    Distribution of coherent support relative to use is associated with reminders, compression, retrieval, cognitive fit and many-shot context use. I08 separates selection from exact evidence assembly; I11 distinguishes predicate scope and consumer decisions.
+  anchoring-locality-region: |-
+    Attachment of influence to relevant operations is associated with context selection, modular prompting, memory, label representations and location guidance. I02, I06, I09, I11 and I12 motivate tests of label–description, instruction–consumer, inherited obligation and reference binding.
   shadow-research-atlas: |-
-    Subsequent context and order-sensitive influence; persistence, accumulation and progression across operations. External and internal points link through the unified Research Index; associations are provisional.
-  semantic-shadow-shadow-region: |-
-    Research associated with Shadow within the Shadow region. The association is interpretive and does not validate a derived construct.
-  semantic-continuity-shadow-region: |-
-    Research associated with Continuity within the Shadow region. The association is interpretive and does not validate a derived construct.
-  semantic-momentum-shadow-region: |-
-    Research associated with Momentum within the Shadow region. The association is interpretive and does not validate a derived construct.
-  semantic-trajectory-shadow-region: |-
-    Research associated with Trajectory within the Shadow region. The association is interpretive and does not validate a derived construct.
+    Subsequent context and order-sensitive influence organize the Shadow, Shadow Continuity, Shadow Momentum and Trajectory sections, spanning persistence, accumulation and progression across operations.
+  shadow: |-
+    Order, recency, conflict, belief updating and instruction authority motivate tests of subsequent-context influence. I02 and I03 report order-sensitive selection or interpretation; I10 distinguishes authority, input admission and authorized consequences.
+  shadow-continuity: |-
+    Persistence of influence through later context is associated with instruction stability, multi-turn evaluation, memory updates and interdependent requirements. I09 examines persistence of inherited output obligations.
+  shadow-momentum: |-
+    Direction and accumulation through contextual history are associated with conflicting context, error snowballing, sequential belief updating and computational or probabilistic accounts of in-context learning.
+  trajectory-shadow-region: |-
+    Evolution of influence across successive operations is associated with multi-turn interpretation, interdependent instructions and intermediate reasoning or task decomposition; these motivate trajectory tests rather than establish a distinct mechanism.
   weight-research-atlas: |-
-    Relative coherent support; distribution, accumulation and convergence around an interpretation. External and internal points link through the unified Research Index; associations are provisional.
-  semantic-weight-weight-region: |-
-    Research associated with Weight within the Weight region. The association is interpretive and does not validate a derived construct.
-  semantic-concentration-weight-region: |-
-    Research associated with Concentration within the Weight region. The association is interpretive and does not validate a derived construct.
-  semantic-momentum-weight-region: |-
-    Research associated with Momentum within the Weight region. The association is interpretive and does not validate a derived construct.
-  semantic-consolidation-weight-region: |-
-    Research associated with Consolidation within the Weight region. The association is interpretive and does not validate a derived construct.
+    Relative coherent support organizes the Weight, Weight Concentration, Weight Momentum and Consolidation sections, spanning distribution, accumulation and convergence around an interpretation.
+  weight: |-
+    Competing evidence, repetition, retrieval, in-context learning and calibration motivate relative-support tests. I01 distinguishes cue recognition from response selection; I03 shows order-sensitive competing interpretations. Relative support is distinct from its observed behavioral effect.
+  weight-concentration: |-
+    Distribution of coherent support relative to use is associated with compression, retrieval, reminders, cognitive fit and many-shot reweighting. I08 and I11 distinguish evidence assembly, comparison domains and decision consequences.
+  weight-momentum: |-
+    Direction and accumulation of support through contextual history are associated with conflicting evidence, error propagation, sequential belief updating and in-context learning accounts; association does not establish a causal mechanism.
+  consolidation-weight-region: |-
+    Organization and accumulation of support around an interpretation are associated with compression, retrieval, memory, representation and contextual learning. I05 distinguishes membership, multiplicity and order; I08 distinguishes correct selection from exact assembly.
   behavioral-research-atlas: |-
-    Joint contextual influences and the behavioral dynamics and outcomes defined in the Context Triad paper. The center is not an additional semantic dimension. External and internal points link through the unified Research Index; associations are provisional.
+    Joint contextual influences are mapped to behavioral outcomes and dynamics defined in the Context Triad, with adjacent internal and external research distinguished from direct construct evidence. The behavioral region is not a fourth semantic dimension.
   behavioral-outcomes: |-
-    External and internal candidate evidence associations for behavioral outcomes. I01 and I03 motivate displacement tests; verify the required contrast before drawing conclusions.
+    Preservation, suppression, displacement, transformation and resolution receive candidate research associations. I01 and I03 motivate displacement tests; outcome labels require the relevant observed contrast. Cross-links connect related dynamics at their individual placements.
   behavioral-dynamics: |-
-    External and internal candidate evidence associations for behavioral dynamics. I02 and I03 motivate dominance, reversal or instability tests; verify the required contrast before drawing conclusions.
+    Reinforcement, interference, compensation, dominance, recovery, reversal, saturation, threshold and instability receive candidate research associations. I02 and I03 motivate dominance, reversal or instability tests; verify the required contrast rather than infer it from a label.
   adjacent-internal-investigations: |-
-    I04, I07, I13 and I14 appear in the labeled strip outside the behavioral triangle. Representation, verification and operational-leverage investigations are not direct contextual-factor evidence.
+    I04 compares prompt representations; I07 examines construction checks and verification; I13 and I14 examine observational operational leverage. These are adjacent investigations, not direct contextual-factor evidence. The external operational baseline uses July 2026 SWE-rebench trajectories and methodology.
+  adjacent-external-research: |-
+    31 adjacent external publications cover prompt sensitivity and representation, reasoning resources, relational complexity, instruction following, calibration, sequential inference and optimization. They provide methodological or cross-disciplinary context without establishing the Triad constructs.
   research-index: |-
-    One table contains 101 research entries: R01–R87 external publications and I01–I14 internal investigations. Provenance is identified by prefixes, marker colors and the table; evidence relationships remain distinct. New associations are provisional. Three Context Triad studies report 1,110 trials across different tasks; do not pool as an effect estimate. ARB papers concern related trials, not independent replications. All 14 internal studies appear in regional tables and teal markers; adjacent investigations appear outside construct geometry.
-  supporting-research: |-
-    Adjacent literature and methodological or cross-disciplinary work can inform tests without direct geometric placement. SWE-rebench and operational documentation are supporting resources.
-  scope-and-evidence-status: |-
-    The repository-citation inventory is not an exhaustive literature review. Regional and behavioral associations require source-level review; no evidence establishes independent mechanisms or validates the nine constructs.
+    The unified table indexes R01–R87 external publications and I01–I14 internal investigations, retaining source citations, relevance, construct and adjacent-research relationships, and links to individual map placements. Each placement links back to its index entry. I01–I03 report 360, 360 and 390 trials across different tasks; do not pool as one effect estimate. ARB thematic analyses concern related trials, not independent replications; observational tool activity is not independently accepted work.
   assets: |-
-    The selective overview and its overlay retain R01–R08 and add I01–I03. Four independently editable regional SVGs preserve dimensional nodes, lavender boundaries, amber external and teal internal points; the behavioral strip marks adjacent studies outside the geometry.
-  related-research: |-
-    Use the framework for definitions, Studies for empirical investigations, and the model for illustration.
+    The six SVG assets comprise the overview, standalone overlay and four regional maps. The selective overview retains R01–R08 and I01–I03; independent research-point-overlay groups use amber and teal identifiers that correspond to the Research Index. Behavioral internal and external panels sit outside the inverted region.
