@@ -39,7 +39,7 @@ The Research Atlas maps external research, internal investigations and applied e
 
 ## Locality Research Atlas
 
-**In this region:** [Locality](#semantic-locality-locality-region) · [Continuity](#semantic-locality-continuity-locality-region) · [Concentration](#semantic-locality-concentration-locality-region) · [Anchoring](#semantic-anchoring-locality-region)
+**In this region:** [Locality](#semantic-locality-locality-region) · [Locality Continuity](#semantic-locality-continuity-locality-region) · [Locality Concentration](#semantic-locality-concentration-locality-region) · [Anchoring](#semantic-anchoring-locality-region)
 
 <p align="center">
   <img src="./Assets/Locality_Research_Atlas.svg" alt="Locality region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -47,9 +47,7 @@ The Research Atlas maps external research, internal investigations and applied e
 
 Placement and distribution relative to use; persistence, coherent support and attachment to relevant operations.
 
-<a id="semantic-locality-locality-region"></a>
-
-### Locality
+### Semantic Locality (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -75,9 +73,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 <a id="semantic-continuity-locality-region"></a>
 
-<a id="semantic-locality-continuity-locality-region"></a>
-
-### Continuity
+### Semantic Locality Continuity (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -97,9 +93,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 <a id="semantic-concentration-locality-region"></a>
 
-<a id="semantic-locality-concentration-locality-region"></a>
-
-### Concentration
+### Semantic Locality Concentration (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -117,9 +111,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 | <a id="locality-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Assembly failures despite correct selection; distribution of needed evidence. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 | <a id="locality-concentration-i11"></a><a id="locality-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Predicate operands, consumer decisions and distribution of supporting information. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 
-<a id="semantic-anchoring-locality-region"></a>
-
-### Anchoring
+### Semantic Anchoring (Locality region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -138,7 +130,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 ## Shadow Research Atlas
 
-**In this region:** [Shadow](#semantic-shadow-shadow-region) · [Continuity](#semantic-shadow-continuity-shadow-region) · [Momentum](#semantic-shadow-momentum-shadow-region) · [Trajectory](#semantic-trajectory-shadow-region)
+**In this region:** [Shadow](#semantic-shadow-shadow-region) · [Shadow Continuity](#semantic-shadow-continuity-shadow-region) · [Shadow Momentum](#semantic-shadow-momentum-shadow-region) · [Trajectory](#semantic-trajectory-shadow-region)
 
 <p align="center">
   <img src="./Assets/Shadow_Research_Atlas.svg" alt="Shadow region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -146,9 +138,7 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 Subsequent context and order-sensitive influence; persistence, accumulation and progression across operations.
 
-<a id="semantic-shadow-shadow-region"></a>
-
-### Shadow
+### Semantic Shadow (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -168,9 +158,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 <a id="semantic-continuity-shadow-region"></a>
 
-<a id="semantic-shadow-continuity-shadow-region"></a>
-
-### Continuity
+### Semantic Shadow Continuity (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -190,9 +178,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 <a id="semantic-momentum-shadow-region"></a>
 
-<a id="semantic-shadow-momentum-shadow-region"></a>
-
-### Momentum
+### Semantic Shadow Momentum (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -202,9 +188,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 | <a id="shadow-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 | <a id="shadow-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 
-<a id="semantic-trajectory-shadow-region"></a>
-
-### Trajectory
+### Semantic Trajectory (Shadow region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -219,7 +203,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 ## Weight Research Atlas
 
-**In this region:** [Weight](#semantic-weight-weight-region) · [Concentration](#semantic-weight-concentration-weight-region) · [Momentum](#semantic-weight-momentum-weight-region) · [Consolidation](#semantic-consolidation-weight-region)
+**In this region:** [Weight](#semantic-weight-weight-region) · [Weight Concentration](#semantic-weight-concentration-weight-region) · [Weight Momentum](#semantic-weight-momentum-weight-region) · [Consolidation](#semantic-consolidation-weight-region)
 
 <p align="center">
   <img src="./Assets/Weight_Research_Atlas.svg" alt="Weight region of the expanded Context Triad with amber external research identifiers and teal internal study identifiers" width="90%">
@@ -227,9 +211,7 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 Relative coherent support; distribution, accumulation and convergence around an interpretation.
 
-<a id="semantic-weight-weight-region"></a>
-
-### Weight
+### Semantic Weight (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -253,9 +235,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 <a id="semantic-concentration-weight-region"></a>
 
-<a id="semantic-weight-concentration-weight-region"></a>
-
-### Concentration
+### Semantic Weight Concentration (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -275,9 +255,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 <a id="semantic-momentum-weight-region"></a>
 
-<a id="semantic-weight-momentum-weight-region"></a>
-
-### Momentum
+### Semantic Weight Momentum (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -287,9 +265,7 @@ Relative coherent support; distribution, accumulation and convergence around an 
 | <a id="weight-momentum-r65"></a><a id="weight-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 | <a id="weight-momentum-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 
-<a id="semantic-consolidation-weight-region"></a>
-
-### Consolidation
+### Semantic Consolidation (Weight region)
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
