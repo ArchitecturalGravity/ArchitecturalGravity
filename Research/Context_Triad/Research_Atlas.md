@@ -384,8 +384,6 @@ Joint contextual influences and the behavioral dynamics and outcomes defined in 
 | <a id="behavioral-adjacent-internal-i13"></a>[I13](#i13) | Longitudinal Operational Leverage | Observational [specification compression](../Operational_Leverage/Studies/ArcGrav_Longitudinal_Operational_Leverage.md#paper-operational-longitudinal) and downstream tool activity. |
 | <a id="behavioral-adjacent-internal-i14"></a>[I14](#i14) | Single Workstream Delegation Leverage | Observational [workstream comparison](../Operational_Leverage/Studies/ArcGrav_Single_Workstream_Delegation_Leverage.md#paper-operational-single-workstream) and external benchmark of tool activity. |
 
-The [external operational baseline](../Agentic_Software_Engineering_Operational_Baseline.md) uses the [SWE-rebench July 2026 trajectories dataset](https://huggingface.co/datasets/ibragim-bad/swe_rebench_07_2026_trajectories) and [SWE-rebench methodology](https://swe-rebench.com/).
-
 <a id="adjacent-external-research"></a>
 
 ### Adjacent External Research
