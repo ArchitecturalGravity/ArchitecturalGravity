@@ -5,7 +5,7 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Research_Atlas.md
   url: ../../Context_Triad/Research_Atlas.md
-  fingerprint: fnv1a32-6bf8514e
+  fingerprint: fnv1a32-368436ba
 sections:
   context-triad-research-atlas: |-
     Maps external research, internal investigations and applied engineering practices to the Context Triad through four research regions and a unified index. Associations are interpretive, not validation of the framework or independent mechanisms; the inventory is not an exhaustive literature review.
@@ -50,7 +50,7 @@ sections:
   behavioral-dynamics: |-
     Reinforcement, interference, compensation, dominance, recovery, reversal, saturation, threshold and instability receive candidate research associations. I02 and I03 motivate dominance, reversal or instability tests; verify the required contrast rather than infer it from a label.
   adjacent-internal-investigations: |-
-    I04 compares prompt representations; I07 examines construction checks and verification; I13 and I14 examine observational operational leverage. These are adjacent investigations, not direct contextual-factor evidence. The external operational baseline uses July 2026 SWE-rebench trajectories and methodology.
+    I04 compares prompt representations; I07 examines construction checks and verification; I13 and I14 examine observational operational leverage. These are adjacent investigations, not direct contextual-factor evidence.
   adjacent-external-research: |-
     31 adjacent external publications cover prompt sensitivity and representation, reasoning resources, relational complexity, instruction following, calibration, sequential inference and optimization. They provide methodological or cross-disciplinary context without establishing the Triad constructs.
   research-index: |-
