@@ -25,7 +25,7 @@ The Research Atlas maps external research, internal investigations and applied e
 
 ## Construct Relationships
 
-| Level | Construct | Primary composition | Focus | Research Atlas |
+| Level | Construct | Composition | Focus | Research Atlas |
 | --- | --- | --- | --- | --- |
 | Primary | [Semantic Locality](./Semantic_Locality.md#paper-semantic-locality) | [Locality](./Semantic_Locality.md#paper-semantic-locality) | Placement and distribution relative to use | [Locality](#semantic-locality-locality-region) |
 | Primary | [Semantic Shadow](./Semantic_Shadow.md#paper-semantic-shadow) | [Shadow](./Semantic_Shadow.md#paper-semantic-shadow) | Subsequent context and order-sensitive influence | [Shadow](#semantic-shadow-shadow-region) |
@@ -33,11 +33,9 @@ The Research Atlas maps external research, internal investigations and applied e
 | Compound | [Semantic Continuity](./Extended_Context_Triad.md#semantic-continuity) | [Locality](./Semantic_Locality.md#paper-semantic-locality) + [Shadow](./Semantic_Shadow.md#paper-semantic-shadow) | Persistence of influence across contextual development | [Locality](#semantic-continuity-locality-region) · [Shadow](#semantic-continuity-shadow-region) |
 | Compound | [Semantic Concentration](./Extended_Context_Triad.md#semantic-concentration) | [Locality](./Semantic_Locality.md#paper-semantic-locality) + [Weight](./Semantic_Weight.md#paper-semantic-weight) | Distribution of coherent support relative to use | [Locality](#semantic-concentration-locality-region) · [Weight](#semantic-concentration-weight-region) |
 | Compound | [Semantic Momentum](./Extended_Context_Triad.md#semantic-momentum) | [Shadow](./Semantic_Shadow.md#paper-semantic-shadow) + [Weight](./Semantic_Weight.md#paper-semantic-weight) | Direction and accumulation of influence through contextual history | [Shadow](#semantic-momentum-shadow-region) · [Weight](#semantic-momentum-weight-region) |
-| Higher-order | [Semantic Anchoring](./Extended_Context_Triad.md#semantic-anchoring) | ([Locality](./Semantic_Locality.md#paper-semantic-locality) + [Shadow](./Semantic_Shadow.md#paper-semantic-shadow)) + ([Locality](./Semantic_Locality.md#paper-semantic-locality) + [Weight](./Semantic_Weight.md#paper-semantic-weight)) | Attachment of influence to relevant points of use | [Locality](#semantic-anchoring-locality-region) |
-| Higher-order | [Semantic Trajectory](./Extended_Context_Triad.md#semantic-trajectory) | ([Locality](./Semantic_Locality.md#paper-semantic-locality) + [Shadow](./Semantic_Shadow.md#paper-semantic-shadow)) + ([Shadow](./Semantic_Shadow.md#paper-semantic-shadow) + [Weight](./Semantic_Weight.md#paper-semantic-weight)) | Evolution of influence across successive operations | [Shadow](#semantic-trajectory-shadow-region) |
-| Higher-order | [Semantic Consolidation](./Extended_Context_Triad.md#semantic-consolidation) | ([Locality](./Semantic_Locality.md#paper-semantic-locality) + [Weight](./Semantic_Weight.md#paper-semantic-weight)) + ([Shadow](./Semantic_Shadow.md#paper-semantic-shadow) + [Weight](./Semantic_Weight.md#paper-semantic-weight)) | Organization and accumulation of support around an interpretation | [Weight](#semantic-consolidation-weight-region) |
-
-Primary composition expands each construct into its primary dimensions. Repeated dimensions in higher-order compositions identify shared structural participation, not numerical weighting.
+| Higher-order | [Semantic Anchoring](./Extended_Context_Triad.md#semantic-anchoring) | [Continuity](./Extended_Context_Triad.md#semantic-continuity) + [Concentration](./Extended_Context_Triad.md#semantic-concentration) | Attachment of influence to relevant points of use | [Locality](#semantic-anchoring-locality-region) |
+| Higher-order | [Semantic Trajectory](./Extended_Context_Triad.md#semantic-trajectory) | [Continuity](./Extended_Context_Triad.md#semantic-continuity) + [Momentum](./Extended_Context_Triad.md#semantic-momentum) | Evolution of influence across successive operations | [Shadow](#semantic-trajectory-shadow-region) |
+| Higher-order | [Semantic Consolidation](./Extended_Context_Triad.md#semantic-consolidation) | [Concentration](./Extended_Context_Triad.md#semantic-concentration) + [Momentum](./Extended_Context_Triad.md#semantic-momentum) | Organization and accumulation of support around an interpretation | [Weight](#semantic-consolidation-weight-region) |
 
 ## Locality Research Atlas
 
