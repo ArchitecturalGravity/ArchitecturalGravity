@@ -84,19 +84,19 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="locality-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-continuity-r39"></a><a id="locality-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-continuity-r51"></a><a id="locality-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r66"></a>[R66](#r66) | Wallace, E., et al. (2024) | Instruction authority and conflict resolution. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-continuity-r74"></a><a id="locality-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="locality-continuity-i09"></a><a id="locality-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Missing inherited keys despite retained defaults; persistence of output obligations. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-continuity-r39"></a><a id="locality-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-continuity-r51"></a><a id="locality-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r66"></a>[R66](#r66) | Wallace, E., et al. (2024) | Instruction authority and conflict resolution. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-continuity-r74"></a><a id="locality-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="locality-continuity-i09"></a><a id="locality-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Missing inherited keys despite retained defaults; persistence of output obligations. | [Locality Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 
 <a id="semantic-concentration-locality-region"></a>
 
@@ -108,19 +108,19 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="locality-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-concentration-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-concentration-r49"></a>[R49](#r49) | Modarressi, A., et al. (2025) | Long-context retrieval beyond literal matching. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-concentration-r60"></a>[R60](#r60) | Tian, R., et al. (2025) | Distance between relevant information pieces. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r63"></a>[R63](#r63) | Vessey, I. (1991) | Human cognitive fit. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r80"></a>[R80](#r80) | Zhang, X., et al. (2025) | Differentiated many-shot reweighting. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-r84"></a>[R84](#r84) | Zou, K., Khalifa, M., & Wang, L. (2025) | Many-shot context utilization. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Assembly failures despite correct selection; distribution of needed evidence. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="locality-concentration-i11"></a><a id="locality-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Predicate operands, consumer decisions and distribution of supporting information. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-concentration-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-concentration-r49"></a>[R49](#r49) | Modarressi, A., et al. (2025) | Long-context retrieval beyond literal matching. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-concentration-r60"></a>[R60](#r60) | Tian, R., et al. (2025) | Distance between relevant information pieces. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r63"></a>[R63](#r63) | Vessey, I. (1991) | Human cognitive fit. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r80"></a>[R80](#r80) | Zhang, X., et al. (2025) | Differentiated many-shot reweighting. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-r84"></a>[R84](#r84) | Zou, K., Khalifa, M., & Wang, L. (2025) | Many-shot context utilization. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Assembly failures despite correct selection; distribution of needed evidence. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="locality-concentration-i11"></a><a id="locality-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Predicate operands, consumer decisions and distribution of supporting information. | [Locality Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 
 <a id="semantic-anchoring-locality-region"></a>
 
@@ -128,18 +128,18 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="locality-r08"></a>[R08](#r08) | Anthropic (2025) | Context selection, compaction and memory. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-r36"></a>[R36](#r36) | Khot, T., et al. (2022) | Modular task-specific prompting. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-r68"></a>[R68](#r68) | Wang, L., et al. (2023) | Information flow through label representations. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-r79"></a>[R79](#r79) | Zhang, M., Meng, Z., & Collier, N. (2024) | Location guidance and position bias. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-i02"></a>[I02](#i02) | Glip Preference Anchoring | Conditional label–description–position preference. (360 trials) | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-i06"></a>[I06](#i06) | Compression, Reuse and Instruction Locality | Shared instructions and explicit consumers; relocation produced no observed gain. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Tracing inherited obligations through the output producer to use. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Binding predicates to comparison domains and consequences. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
-| <a id="locality-anchoring-i12"></a>[I12](#i12) | Reference Binding and Independent Decisions | Reference binding, independent decisions and instruction–consumer relationships. | [Anchoring](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-r08"></a>[R08](#r08) | Anthropic (2025) | Context selection, compaction and memory. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-r36"></a>[R36](#r36) | Khot, T., et al. (2022) | Modular task-specific prompting. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-r68"></a>[R68](#r68) | Wang, L., et al. (2023) | Information flow through label representations. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-r79"></a>[R79](#r79) | Zhang, M., Meng, Z., & Collier, N. (2024) | Location guidance and position bias. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-i02"></a>[I02](#i02) | Glip Preference Anchoring | Conditional label–description–position preference. (360 trials) | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-i06"></a>[I06](#i06) | Compression, Reuse and Instruction Locality | Shared instructions and explicit consumers; relocation produced no observed gain. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Tracing inherited obligations through the output producer to use. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Binding predicates to comparison domains and consequences. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
+| <a id="locality-anchoring-i12"></a>[I12](#i12) | Reference Binding and Independent Decisions | Reference binding, independent decisions and instruction–consumer relationships. | [Anchoring (Locality region)](./Extended_Context_Triad.md#semantic-anchoring) |
 
 ## Shadow Research Atlas
 
@@ -183,19 +183,19 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="shadow-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r07"></a><a id="shadow-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r16"></a><a id="shadow-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r20"></a><a id="shadow-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r33"></a><a id="shadow-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r39"></a><a id="shadow-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r66"></a>[R66](#r66) | Wallace, E., et al. (2024) | Instruction authority and conflict resolution. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-continuity-r82"></a><a id="shadow-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
-| <a id="shadow-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Inherited obligations can be absent from output while other defaults survive; persistence across construction steps. | [Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-r04"></a>[R04](#r04) | Li, K., et al. (2024) | Instruction stability across turns. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r07"></a><a id="shadow-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r16"></a><a id="shadow-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r20"></a><a id="shadow-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r33"></a><a id="shadow-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r39"></a><a id="shadow-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r66"></a>[R66](#r66) | Wallace, E., et al. (2024) | Instruction authority and conflict resolution. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r74"></a>[R74](#r74) | Wu, D., et al. (2025) | Long-term interactive memory and updates. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-continuity-r82"></a><a id="shadow-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
+| <a id="shadow-i09"></a>[I09](#i09) | Inheritance, Defaults and Output Construction | Inherited obligations can be absent from output while other defaults survive; persistence across construction steps. | [Shadow Continuity](./Extended_Context_Triad.md#semantic-continuity) |
 
 <a id="semantic-momentum-shadow-region"></a>
 
@@ -207,11 +207,11 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="shadow-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="shadow-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="shadow-momentum-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="shadow-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="shadow-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="shadow-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Shadow Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="shadow-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | [Shadow Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="shadow-momentum-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | [Shadow Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="shadow-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Shadow Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="shadow-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Shadow Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 
 <a id="semantic-trajectory-shadow-region"></a>
 
@@ -219,14 +219,14 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="shadow-trajectory-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-r70"></a>[R70](#r70) | Wei, J., et al. (2022) | Intermediate reasoning sequences. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
-| <a id="shadow-trajectory-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Trajectory](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r07"></a>[R07](#r07) | Laban et al. (2025) | Multi-turn unreliability and premature assumptions. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r14"></a>[R14](#r14) | Deshpande, K., et al. (2025) | Multi-turn conversation evaluation. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r16"></a>[R16](#r16) | Epstein, E. L., et al. (2024) | Multimodal multi-turn instruction following. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r20"></a>[R20](#r20) | Han, C., et al. (2025) | Interdependent instructions across turns. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r33"></a>[R33](#r33) | Jia, Q., et al. (2026) | Evolving multi-turn instruction requirements. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r39"></a>[R39](#r39) | Li, J., Li, J., Wang, Y., Chang, Y., & Wu, Y. (2025) | Inter-turn structural relations. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-r70"></a>[R70](#r70) | Wei, J., et al. (2022) | Intermediate reasoning sequences. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
+| <a id="shadow-trajectory-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | [Trajectory (Shadow region)](./Extended_Context_Triad.md#semantic-trajectory) |
 
 ## Weight Research Atlas
 
@@ -274,19 +274,19 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="weight-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-concentration-r34"></a><a id="weight-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r49"></a>[R49](#r49) | Modarressi, A., et al. (2025) | Long-context retrieval beyond literal matching. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-concentration-r53"></a><a id="weight-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r60"></a>[R60](#r60) | Tian, R., et al. (2025) | Distance between relevant information pieces. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-r63"></a>[R63](#r63) | Vessey, I. (1991) | Human cognitive fit. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-concentration-r80"></a>[R80](#r80) | Zhang, X., et al. (2025) | Differentiated many-shot reweighting. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-concentration-r84"></a>[R84](#r84) | Zou, K., Khalifa, M., & Wang, L. (2025) | Many-shot context utilization. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-concentration-i08"></a><a id="weight-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Correct evidence selection can fail during assembly; distribution of supporting information. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
-| <a id="weight-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Eligibility, preference and reporting depend on distinct evidence domains. | [Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r05"></a>[R05](#r05) | Agrawal, D., Gao, S., & Gajek, M. (2024) | Instruction reminders and in-context retrieval. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r10"></a>[R10](#r10) | Chandra, A., & Krovi, R. (1999) | Representational congruence in human information retrieval. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r26"></a>[R26](#r26) | Hsieh, C.-P., et al. (2024) | Effective long-context capability evaluation. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-r34"></a><a id="weight-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r49"></a>[R49](#r49) | Modarressi, A., et al. (2025) | Long-context retrieval beyond literal matching. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-r53"></a><a id="weight-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r60"></a>[R60](#r60) | Tian, R., et al. (2025) | Distance between relevant information pieces. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-r63"></a>[R63](#r63) | Vessey, I. (1991) | Human cognitive fit. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-r80"></a>[R80](#r80) | Zhang, X., et al. (2025) | Differentiated many-shot reweighting. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-r84"></a>[R84](#r84) | Zou, K., Khalifa, M., & Wang, L. (2025) | Many-shot context utilization. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-concentration-i08"></a><a id="weight-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Correct evidence selection can fail during assembly; distribution of supporting information. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
+| <a id="weight-i11"></a>[I11](#i11) | Predicate Scope and Decision Separation | Eligibility, preference and reporting depend on distinct evidence domains. | [Weight Concentration](./Extended_Context_Triad.md#semantic-concentration) |
 
 <a id="semantic-momentum-weight-region"></a>
 
@@ -298,11 +298,11 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="weight-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="weight-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="weight-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="weight-momentum-r65"></a><a id="weight-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
-| <a id="weight-momentum-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="weight-momentum-r02"></a>[R02](#r02) | Kurfali, M., & Östling, R. (2025) | Position, repetition and conflict. | [Weight Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="weight-r06"></a>[R06](#r06) | Zhang et al. (2024) | Earlier errors and subsequent false claims. | [Weight Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="weight-r23"></a>[R23](#r23) | Hogarth, R. M., & Einhorn, H. J. (1992) | Human sequential belief updating and order effects. | [Weight Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="weight-momentum-r65"></a><a id="weight-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Weight Momentum](./Extended_Context_Triad.md#semantic-momentum) |
+| <a id="weight-momentum-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Weight Momentum](./Extended_Context_Triad.md#semantic-momentum) |
 
 <a id="semantic-consolidation-weight-region"></a>
 
@@ -310,27 +310,27 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
-| <a id="weight-r08"></a>[R08](#r08) | Anthropic (2025) | Context selection, compaction and memory. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r12"></a>[R12](#r12) | Chiang, J. N., et al. (2021) | Relational representations in human cognition. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r22"></a>[R22](#r22) | Hendel, R., et al. (2023) | Context-induced internal task representations. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r24"></a>[R24](#r24) | Holyoak, K. J., & Monti, M. M. (2021) | Human relational integration. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r25"></a>[R25](#r25) | Honovich, O., et al. (2022) | Task abstraction from demonstrations. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r42"></a>[R42](#r42) | Liu, S., et al. (2023) | Context-derived latent steering. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r47"></a>[R47](#r47) | Min, S., et al. (2022) | Contributions of different demonstration properties. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r50"></a>[R50](#r50) | Olsson, C., et al. (2022) | Mechanistic study of induction heads. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r52"></a>[R52](#r52) | Pan, J., et al. (2023) | Task recognition versus task learning. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r61"></a>[R61](#r61) | Todd, E., et al. (2023) | Internal function representations. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-r68"></a>[R68](#r68) | Wang, L., et al. (2023) | Information flow through label representations. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r71"></a>[R71](#r71) | Wei, J., et al. (2023) | Model scale and context-driven task behavior. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r72"></a>[R72](#r72) | Wei, J., et al. (2023) | Arbitrary labels and contextual associations. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-r78"></a>[R78](#r78) | Yu, Z., & Ananiadou, S. (2024) | Similarity-based contextual information selection. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-i05"></a>[I05](#i05) | Collection Membership, Multiplicity and Order | Membership, multiplicity and order failures during assembly of a coherent result. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
-| <a id="weight-consolidation-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Evidence coverage, provenance and rendering during result assembly. | [Consolidation](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r08"></a>[R08](#r08) | Anthropic (2025) | Context selection, compaction and memory. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r12"></a>[R12](#r12) | Chiang, J. N., et al. (2021) | Relational representations in human cognition. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r22"></a>[R22](#r22) | Hendel, R., et al. (2023) | Context-induced internal task representations. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r24"></a>[R24](#r24) | Holyoak, K. J., & Monti, M. M. (2021) | Human relational integration. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r25"></a>[R25](#r25) | Honovich, O., et al. (2022) | Task abstraction from demonstrations. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r34"></a>[R34](#r34) | Jiang, H., et al. (2023) | Prompt compression and retention. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r42"></a>[R42](#r42) | Liu, S., et al. (2023) | Context-derived latent steering. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r47"></a>[R47](#r47) | Min, S., et al. (2022) | Contributions of different demonstration properties. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r50"></a>[R50](#r50) | Olsson, C., et al. (2022) | Mechanistic study of induction heads. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r51"></a>[R51](#r51) | Packer, C., et al. (2023) | Structured context and memory management. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r52"></a>[R52](#r52) | Pan, J., et al. (2023) | Task recognition versus task learning. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r53"></a>[R53](#r53) | Pan, Z., et al. (2024) | Faithful prompt compression. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r61"></a>[R61](#r61) | Todd, E., et al. (2023) | Internal function representations. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r65"></a>[R65](#r65) | von Oswald, J., et al. (2022) | Computational accounts of in-context learning. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-r68"></a>[R68](#r68) | Wang, L., et al. (2023) | Information flow through label representations. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r71"></a>[R71](#r71) | Wei, J., et al. (2023) | Model scale and context-driven task behavior. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r72"></a>[R72](#r72) | Wei, J., et al. (2023) | Arbitrary labels and contextual associations. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r76"></a>[R76](#r76) | Xie, S. M., et al. (2022) | Probabilistic account of in-context learning. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-r78"></a>[R78](#r78) | Yu, Z., & Ananiadou, S. (2024) | Similarity-based contextual information selection. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-i05"></a>[I05](#i05) | Collection Membership, Multiplicity and Order | Membership, multiplicity and order failures during assembly of a coherent result. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
+| <a id="weight-consolidation-i08"></a>[I08](#i08) | Evidence Assembly and Exact Rendering | Evidence coverage, provenance and rendering during result assembly. | [Consolidation (Weight region)](./Extended_Context_Triad.md#semantic-consolidation) |
 
 ## Behavioral Research Atlas
 
