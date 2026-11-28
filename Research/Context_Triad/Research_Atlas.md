@@ -8,8 +8,6 @@
 
 The Research Atlas maps external research, internal investigations and applied engineering practices to the [Context Triad](./Context_Triad.md#context-triad).
 
-**Navigate:** [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index) · [Constructs](#construct-relationships) · [Supporting research](#supporting-research)
-
 <a id="reading-the-map"></a>
 
 **R-series (amber):** External research · **I-series (teal):** Internal investigations
@@ -31,8 +29,6 @@ The Research Atlas maps external research, internal investigations and applied e
 **Explore:** [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
 
 ## Locality Research Atlas
-
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
 
 **In this region:** [Locality](#semantic-locality-locality-region) · [Continuity](#semantic-continuity-locality-region) · [Concentration](#semantic-concentration-locality-region) · [Anchoring](#semantic-anchoring-locality-region)
 
@@ -123,8 +119,6 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 ## Shadow Research Atlas
 
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
-
 **In this region:** [Shadow](#semantic-shadow-shadow-region) · [Continuity](#semantic-continuity-shadow-region) · [Momentum](#semantic-momentum-shadow-region) · [Trajectory](#semantic-trajectory-shadow-region)
 
 <p align="center">
@@ -195,8 +189,6 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 | <a id="shadow-trajectory-r82"></a>[R82](#r82) | Zhou, D., et al. (2023) | Successive task decomposition. | Trajectory | [Continuity](#shadow-continuity-r82) |
 
 ## Weight Research Atlas
-
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
 
 **In this region:** [Weight](#semantic-weight-weight-region) · [Concentration](#semantic-concentration-weight-region) · [Momentum](#semantic-momentum-weight-region) · [Consolidation](#semantic-consolidation-weight-region)
 
@@ -286,8 +278,6 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 ## Behavioral Research Atlas
 
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
-
 **In this region:** [Outcomes](#behavioral-outcomes) · [Dynamics](#behavioral-dynamics) · [Adjacent internal investigations](#adjacent-internal-investigations) · [Adjacent external research](#adjacent-external-research)
 
 <p align="center">
@@ -370,8 +360,6 @@ These four investigations concern representation, verification and operational l
 | <a id="behavioral-r56"></a>[R56](#r56) | Ramsauer, H., et al. (2020) | Associative memory and attention. | Adjacent: mechanism | — |
 
 ## Research Index
-
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Locality](#locality-research-atlas) · [Shadow](#shadow-research-atlas) · [Weight](#weight-research-atlas) · [Behavioral](#behavioral-research-atlas) · [Research Index](#research-index)
 
 The index contains 101 entries: 87 external publications from the repository's Markdown papers and [canonical reference catalog](../Style_Guide/reference_catalog.json), and 14 internal investigations. Alternate editions are counted once.
 
@@ -483,8 +471,6 @@ The three Context Triad studies report 1,110 trials across different tasks. The 
 
 ## Supporting Research
 
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Research Index](#research-index)
-
 Additional research references in the Behavioral Atlas: [R11](#r11), [R13](#r13), [R15](#r15), [R18](#r18), [R19](#r19), [R21](#r21), [R29](#r29), [R30](#r30), [R31](#r31), [R32](#r32), [R35](#r35), [R37](#r37), [R40](#r40), [R41](#r41), [R43](#r43), [R44](#r44), [R48](#r48), [R54](#r54), [R55](#r55), [R56](#r56), [R57](#r57), [R59](#r59), [R62](#r62), [R64](#r64), [R67](#r67), [R69](#r69), [R73](#r73), [R75](#r75), [R77](#r77), [R83](#r83), [R85](#r85), [R86](#r86), [R87](#r87).
 
 The [external operational baseline](../Agentic_Software_Engineering_Operational_Baseline.md) uses the [SWE-rebench July 2026 trajectories dataset](https://huggingface.co/datasets/ibragim-bad/swe_rebench_07_2026_trajectories) and [SWE-rebench methodology](https://swe-rebench.com/).
@@ -494,8 +480,6 @@ The [external operational baseline](../Agentic_Software_Engineering_Operational_
 <a id="scope"></a>
 
 ## Assets
-
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Research Index](#research-index)
 
 | File | Role |
 | --- | --- |
@@ -509,8 +493,6 @@ The [external operational baseline](../Agentic_Software_Engineering_Operational_
 The overview SVG and each regional SVG contain an independent group `research-point-overlay`. Each outer region has a blue primary node, two purple compound nodes, a dashed higher-order circle and a dashed lavender edge shared with the inverted behavioral region. The behavioral region has three purple compound nodes and three dashed lavender edges. The SVG identifiers correspond to the unified Research Index above; the tables provide accessible source links when GitHub renders the SVG as an image. The Behavioral SVG includes adjacent internal and external research panels below its inverted triangle.
 
 ## Related Research
-
-**Navigate:** [↑ Overview](#context-triad-research-atlas) · [Research Index](#research-index)
 
 - [Context Triad](./Context_Triad.md#context-triad)
 - [Context Triad Studies](./Studies/README.md#context-triad-studies)
