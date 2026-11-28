@@ -17,7 +17,6 @@ The Research Atlas maps external research, internal investigations and applied e
 - [Behavioral Research Atlas](#behavioral-research-atlas)
 - [Research Index](#research-index)
 - [Assets](#assets)
-- [Related Research](#related-research)
 
 <a id="reading-the-map"></a>
 
@@ -556,9 +555,3 @@ The [external operational baseline](../Agentic_Software_Engineering_Operational_
 | [Behavioral_Research_Atlas.svg](./Assets/Behavioral_Research_Atlas.svg) | Expanded behavioral research region with independent research-point group |
 
 The overview SVG and each regional SVG contain an independent group `research-point-overlay`. Each outer region has a blue primary node, two purple compound nodes, a dashed higher-order circle and a dashed lavender edge shared with the inverted behavioral region. The behavioral region has three purple compound nodes and three dashed lavender edges. The SVG identifiers correspond to the unified Research Index above; the tables provide accessible source links when GitHub renders the SVG as an image. The Behavioral SVG includes adjacent internal and external research panels below its inverted triangle.
-
-## Related Research
-
-- [Context Triad](./Context_Triad.md#context-triad)
-- [Context Triad Studies](./Studies/README.md#context-triad-studies)
-- [Context Triad Model](./Context_Triad_Model/README.md#context-triad-model)
