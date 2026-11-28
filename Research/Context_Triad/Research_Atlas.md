@@ -48,8 +48,6 @@ The Research Atlas maps external research, internal investigations and applied e
 
 Placement and distribution relative to use; persistence, coherent support and attachment to relevant operations.
 
-**Map:** 34 external publications and 8 internal investigations.
-
 ### Semantic Locality (Locality region)
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
@@ -137,8 +135,6 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 Subsequent context and order-sensitive influence; persistence, accumulation and progression across operations.
 
-**Map:** 22 external publications and 4 internal investigations.
-
 ### Semantic Shadow (Shadow region)
 
 | Point | Source | Relevance | Triad relationship | Other relationships |
@@ -207,8 +203,6 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 </p>
 
 Relative coherent support; distribution, accumulation and convergence around an interpretation.
-
-**Map:** 36 external publications and 5 internal investigations.
 
 ### Semantic Weight (Weight region)
 
@@ -295,8 +289,6 @@ Relative coherent support; distribution, accumulation and convergence around an 
 </p>
 
 Joint contextual influences and the behavioral dynamics and outcomes defined in the Context Triad paper.
-
-**Map:** 18 external publications and 3 internal investigations inside the triangle; 31 external publications and 4 internal investigations in the adjacent-research panels.
 
 ### Behavioral Outcomes
 
