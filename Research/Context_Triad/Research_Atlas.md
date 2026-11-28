@@ -49,7 +49,9 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 <a id="semantic-locality-locality-region"></a>
 
-### Locality (Locality region)
+<a id="locality-locality-region"></a>
+
+### Locality
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -77,7 +79,9 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 <a id="semantic-locality-continuity-locality-region"></a>
 
-### Locality Continuity (Locality region)
+<a id="locality-continuity-locality-region"></a>
+
+### Locality Continuity
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -99,7 +103,9 @@ Placement and distribution relative to use; persistence, coherent support and at
 
 <a id="semantic-locality-concentration-locality-region"></a>
 
-### Locality Concentration (Locality region)
+<a id="locality-concentration-locality-region"></a>
+
+### Locality Concentration
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -148,7 +154,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 <a id="semantic-shadow-shadow-region"></a>
 
-### Shadow (Shadow region)
+<a id="shadow-shadow-region"></a>
+
+### Shadow
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -170,7 +178,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 <a id="semantic-shadow-continuity-shadow-region"></a>
 
-### Shadow Continuity (Shadow region)
+<a id="shadow-continuity-shadow-region"></a>
+
+### Shadow Continuity
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -192,7 +202,9 @@ Subsequent context and order-sensitive influence; persistence, accumulation and 
 
 <a id="semantic-shadow-momentum-shadow-region"></a>
 
-### Shadow Momentum (Shadow region)
+<a id="shadow-momentum-shadow-region"></a>
+
+### Shadow Momentum
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -229,7 +241,9 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 <a id="semantic-weight-weight-region"></a>
 
-### Weight (Weight region)
+<a id="weight-weight-region"></a>
+
+### Weight
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -255,7 +269,9 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 <a id="semantic-weight-concentration-weight-region"></a>
 
-### Weight Concentration (Weight region)
+<a id="weight-concentration-weight-region"></a>
+
+### Weight Concentration
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
@@ -277,7 +293,9 @@ Relative coherent support; distribution, accumulation and convergence around an 
 
 <a id="semantic-weight-momentum-weight-region"></a>
 
-### Weight Momentum (Weight region)
+<a id="weight-momentum-weight-region"></a>
+
+### Weight Momentum
 
 | Point | Source | Relevance | Triad relationship |
 | --- | --- | --- | --- |
