@@ -5,14 +5,14 @@ kind: research_reference
 source:
   path: Research/Context_Triad/README.md
   url: ../../Context_Triad/README.md
-  fingerprint: fnv1a32-b4c84aaa
+  fingerprint: fnv1a32-8f289d12
 sections:
   context-triad-portal: |-
     The research portal organizes theory, extensions, literature mapping, an illustrative model, and empirical investigations around the distinction between represented meaning and behavioral influence.
   paper-context-triad: |-
     Context_Triad.md defines the shared framework, interactions, and measurement strategy. Locality examines placement and distribution, Shadow subsequent semantic context and order, and Weight coherent support relative to competing meanings.
   extended-framework-and-research-atlas: |-
-    The extended paper proposes Continuity, Concentration, Momentum, Anchoring, Trajectory, and Consolidation. Research_Atlas.md maps external research and engineering to the primary and derived constructs, distinguishing direct factor research, related evidence, and applied engineering.
+    The extended paper proposes six regional compound dimensions and three higher-order dimensions: Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration, Weight Momentum, Anchoring, Trajectory, and Consolidation. Research_Atlas.md maps external research and engineering to the primary and derived constructs, distinguishing direct factor research, related evidence, and applied engineering.
   interactive-model: |-
     The model provides an interactive visual demonstration of how Locality, Shadow, and Weight may interact.
   empirical-studies: |-

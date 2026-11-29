@@ -94,6 +94,15 @@ routing:
   prompt_construction_checks_and_verification: research.prompt_performance.checks
   swe_rebench_rights: research.swe_rebench_rights
   extended_context_triad: research.context_triad.extended
+  locality_continuity: research.context_triad.extended
+  locality_concentration: research.context_triad.extended
+  shadow_continuity: research.context_triad.extended
+  shadow_momentum: research.context_triad.extended
+  weight_concentration: research.context_triad.extended
+  weight_momentum: research.context_triad.extended
+  anchoring: research.context_triad.extended
+  trajectory: research.context_triad.extended
+  consolidation: research.context_triad.extended
   context_triad_research_atlas: research.context_triad.atlas
   glip_preference_anchoring: research.context_triad.studies.glip
 maintenance:

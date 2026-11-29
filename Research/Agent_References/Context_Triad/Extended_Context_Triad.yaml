@@ -5,47 +5,53 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Extended_Context_Triad.md
   url: ../../Context_Triad/Extended_Context_Triad.md
-  fingerprint: fnv1a32-022a8bb3
+  fingerprint: fnv1a32-3add379a
 section_aliases:
   paper-extended-context-triad: extended-context-triad
 sections:
   extended-context-triad: |-
-    Six proposed constructs describe how contextual influence persists, accumulates, and stays attached to use.
+    Six regional compound dimensions and three higher-order dimensions describe persistence, distribution, accumulation, attachment, progression and convergence.
   abstract: |-
-    Continuity, Concentration, and Momentum describe persistence, distribution, and accumulation; Anchoring, Trajectory, and Consolidation describe attachment, progression, and convergence.
+    Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration and Weight Momentum describe three pairwise relationships from their primary perspectives; Anchoring, Trajectory and Consolidation describe their higher-order interactions.
   introduction: |-
-    Compound dimensions combine pairs of primary dimensions; higher-order dimensions combine pairs of compound dimensions. These are conceptual compositions, not independent mechanisms.
+    Each pair of primary dimensions has two complementary named perspectives at one shared diagram node. The first primary name identifies the organizing perspective, not an order-sensitive operation. Higher-order dimensions combine the two compound dimensions of one primary dimension. The compositions are conceptual, not independent mechanisms.
   primary-dimensions: |-
     Locality: placement relative to use. Shadow: subsequent context and order. Weight: coherent support relative to competitors.
   compound-dimensions: |-
-    Pairwise primary relationships distinguish persistence, distribution, and directional accumulation of influence.
-  semantic-continuity: |-
-    Locality + Shadow: influence persists as position and intervening context change; reintroduction near use can renew it.
-  semantic-concentration: |-
-    Locality + Weight: equal support totals can differ in concentration or distribution relative to use.
-  semantic-momentum: |-
-    Shadow + Weight: ordered support and competition reinforce, weaken, or redirect influence as context develops.
+    Six named perspectives describe three shared pairwise relationships; each participating primary dimension supplies one organizing perspective.
+  locality-continuity: |-
+    Locality + Shadow: persistence as distance and positional relationships to use change; existing representations or reintroduction can maintain or renew influence. Shared with Shadow Continuity.
+  locality-concentration: |-
+    Locality + Weight: placement of coherent support relative to operations; equal support amounts may be grouped or distributed near use. Shared with Weight Concentration.
+  shadow-continuity: |-
+    Shadow + Locality: persistence through intervening and subsequent exposure; later material may preserve, compete with, or redirect earlier influence. Shared with Locality Continuity.
+  shadow-momentum: |-
+    Shadow + Weight: directional development through ordered exposure; successive representations reinforce, weaken, or redirect influence. Shared with Weight Momentum.
+  weight-concentration: |-
+    Weight + Locality: organization of coherent support across contextual locations; equal support totals can differ in distribution. Shared with Locality Concentration.
+  weight-momentum: |-
+    Weight + Shadow: accumulation and changing balance of supporting and competing representations through contextual history. Shared with Shadow Momentum.
   higher-order-dimensions: |-
-    Each compound pair includes all three primary dimensions through a distinct composition.
-  semantic-anchoring: |-
-    Continuity + Concentration: persistent influence remains attached to the operations it should govern.
-  semantic-trajectory: |-
-    Continuity + Momentum: influence retains, gains, loses, or changes direction across successive operations.
-  semantic-consolidation: |-
-    Concentration + Momentum: distributed support accumulates around a shared interpretation or constraint.
+    Each primary dimension's two compound perspectives combine into a distinct composition encompassing all three primary dimensions.
+  anchoring: |-
+    Locality Continuity + Locality Concentration: persistent influence remains attached to the operations it should govern.
+  trajectory: |-
+    Shadow Continuity + Shadow Momentum: influence retains, gains, loses, or changes direction across successive operations.
+  consolidation: |-
+    Weight Concentration + Weight Momentum: distributed support accumulates around a shared interpretation or constraint.
   everyday-examples-of-the-extended-context-triad: |-
-    Hypothetical cases illustrate persistence, support distribution, accumulation, attachment, progression, and convergence; they do not test the constructs.
-  software-development--semantic-continuity: |-
-    Hypothetical Continuity: restate a fixed-interface constraint beside the code edit and supply a compatible example so later material does not displace it.
-  preparing-a-packing-list--semantic-concentration: |-
-    Hypothetical Concentration: distributing rain-jacket reminders beside relevant itinerary and checklist steps changes support placement.
-  writing-an-announcement--semantic-momentum: |-
-    Hypothetical Momentum: successive promotional or neutral examples accumulate support for different announcement tones.
-  preparing-a-survey-report--semantic-anchoring: |-
-    Hypothetical Anchoring: distribute anonymity reminders near excerpt selection and reporting so the constraint keeps governing both operations.
-  planning-a-birthday-party--semantic-trajectory: |-
-    Hypothetical Trajectory: a $200 party constraint loses influence as elaborate examples accumulate, then regains it after a budget reminder and affordable examples.
-  organizing-family-photos--semantic-consolidation: |-
-    Hypothetical Consolidation: align folder, editing and export guidance around preserving originals rather than editing in place.
+    Three paired compound cases and three higher-order cases are hypothetical illustrations, not empirical tests of the dimensions.
+  software-development--locality-continuity-and-shadow-continuity: |-
+    Placement of a fixed-interface constraint beside the edit illustrates Locality Continuity; replacing a later conflicting example with a compatible one illustrates Shadow Continuity.
+  preparing-a-packing-list--locality-concentration-and-weight-concentration: |-
+    Reminders near itinerary and checklist steps illustrate Locality Concentration; their coherent repeated support for the jacket requirement illustrates Weight Concentration.
+  writing-an-announcement--shadow-momentum-and-weight-momentum: |-
+    Later promotional or neutral examples establish a direction through Shadow Momentum; the accumulation of their competing or reinforcing support illustrates Weight Momentum.
+  preparing-a-survey-report--anchoring: |-
+    Distribute anonymity reminders near excerpt selection and reporting so the requirement keeps governing both operations.
+  planning-a-birthday-party--trajectory: |-
+    A $200 party constraint loses influence as elaborate examples accumulate, then regains it after a budget reminder and affordable examples.
+  organizing-family-photos--consolidation: |-
+    Align folder, editing and export guidance around preserving originals rather than editing in place.
   conclusion: |-
-    The extension organizes compound contextual relationships without positing independent mechanisms.
+    Three primary, six named compound and three higher-order dimensions describe nine geometric positions, not twelve independent mechanisms.

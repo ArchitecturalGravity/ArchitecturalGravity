@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 580" role="img" aria-labelledby="atlas-title atlas-desc" font-family="Arial, Helvetica, sans-serif">
   <title id="atlas-title">Weight Research Atlas</title>
-  <desc id="atlas-desc">Relative coherent support; distribution, accumulation and convergence around an interpretation. Amber points identify external publications; teal points identify internal investigations. Positions do not represent measured coordinates or evidence strength. See Research_Atlas.md for the linked index.</desc>
+  <desc id="atlas-desc">Weight Concentration, Weight Momentum and Consolidation. Relative coherent support; distribution, accumulation and convergence around an interpretation. Amber points identify external publications; teal points identify internal investigations. Positions do not represent measured coordinates or evidence strength. See Research_Atlas.md for the linked index.</desc>
   <path d="M350 66 L70 506 L630 506 Z" fill="#a0a0a0" fill-opacity="0.5" stroke="none"/>
   <path d="M630 506 L350 66 M630 506 L70 506" fill="none" stroke="#518ac9" stroke-width="2"/>
   <path d="M350 66 L70 506" fill="none" stroke="#9575cd" stroke-width="2.5" stroke-dasharray="8 6"/>
@@ -17,8 +17,8 @@
     <circle cx="618" cy="498" r="17" fill="#518ac9" fill-opacity=".2"/>
     <circle cx="618" cy="498" r="6" fill="#518ac9"/>
   </g>
-  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Concentration</text>
-  <text x="70" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Momentum</text>
+  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Weight Concentration</text>
+  <text x="70" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="70" y="548">Weight</tspan><tspan x="70" y="568">Momentum</tspan></text>
   <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Weight</text>
   <circle cx="350" cy="346" r="42" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 5"/>
   <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Consolidation</text>
