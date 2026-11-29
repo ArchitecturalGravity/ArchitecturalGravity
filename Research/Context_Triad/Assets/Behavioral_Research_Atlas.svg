@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 935" role="img" aria-labelledby="atlas-title atlas-desc" font-family="Arial, Helvetica, sans-serif">
   <title id="atlas-title">Behavioral Research Atlas</title>
-  <desc id="atlas-desc">Behavioral dynamics and outcomes, with adjacent internal investigations and external research grouped below the triangle. Research identifiers correspond to Research_Atlas.md.</desc>
+  <desc id="atlas-desc">Three shared compound nodes: Locality Continuity and Shadow Continuity, Locality Concentration and Weight Concentration, Shadow Momentum and Weight Momentum. Behavioral dynamics and outcomes, with adjacent internal investigations and external research grouped below the triangle. Research identifiers correspond to Research_Atlas.md.</desc>
   <path d="M70 66 L630 66 L350 506 Z" fill="#a0a0a0" fill-opacity="0.5" stroke="none"/>
   <path d="M70 66 L630 66 L350 506 Z" fill="none" stroke="#9575cd" stroke-width="2.5" stroke-dasharray="8 6"/>
   <g id="construct-continuity">
@@ -15,9 +15,9 @@
     <circle cx="350" cy="506" r="18" fill="#9575cd" fill-opacity=".14"/>
     <circle cx="350" cy="506" r="5" fill="#9575cd"/>
   </g>
-  <text x="70" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Continuity</text>
-  <text x="630" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Concentration</text>
-  <text x="350" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Momentum</text>
+  <text x="82" y="16" text-anchor="middle" font-size="13" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="82" y="16">Locality Continuity</tspan><tspan x="82" y="33">Shadow Continuity</tspan></text>
+  <text x="618" y="16" text-anchor="middle" font-size="13" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="618" y="16">Locality Concentration</tspan><tspan x="618" y="33">Weight Concentration</tspan></text>
+  <text x="350" y="550" text-anchor="middle" font-size="13" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="350" y="550">Shadow Momentum</tspan><tspan x="350" y="567">Weight Momentum</tspan></text>
   <text x="350" y="205" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Behavior</text>
   <text x="350" y="225" text-anchor="middle" font-size="13" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Dynamics &amp; Outcomes</text>
   <g id="research-point-overlay" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">

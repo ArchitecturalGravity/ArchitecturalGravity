@@ -9,7 +9,7 @@
 
 ## Abstract
 
-The Extended Context Triad develops the relationships between Semantic Locality, Semantic Shadow, and Semantic Weight through six compound and higher-order constructs. Semantic Continuity, Semantic Concentration, and Semantic Momentum characterize the persistence, distribution, and accumulation of semantic influence. Semantic Anchoring, Semantic Trajectory, and Semantic Consolidation characterize the attachment, progression, and convergence of that influence.
+The Extended Context Triad develops the relationships between Semantic Locality, Semantic Shadow, and Semantic Weight through six regional compound dimensions and three higher-order dimensions. Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration, and Weight Momentum describe three pairwise relationships from their respective primary dimensions. Anchoring, Trajectory, and Consolidation characterize the attachment, progression, and convergence of semantic influence.
 
 ## Introduction
 
@@ -18,10 +18,10 @@ The Extended Context Triad develops the relationships between Semantic Locality,
 The Extended Context Triad develops the relationships established within the [Context Triad](./Context_Triad.md#paper-context-triad) across three levels:
 
 - **Primary dimensions** characterize the foundational relationships of contextual semantic influence.
-- **Compound dimensions** characterize relationships between pairs of primary dimensions.
-- **Higher-order dimensions** characterize relationships between pairs of compound dimensions.
+- **Compound dimensions** characterize pairwise relationships from the perspective of each participating primary dimension.
+- **Higher-order dimensions** characterize the interaction of the two compound dimensions associated with a primary dimension.
 
-The derived dimensions describe conceptual compositions rather than independent mechanisms. Examples of the primary dimensions and their joint influence are provided in the [Context Triad](./Context_Triad.md#everyday-examples-of-the-context-triad).
+The six named compound dimensions describe three shared pairwise relationships from two regional perspectives each; the diagram retains one shared node for each pair. The primary dimension named first identifies the organizing perspective, not an order-sensitive or arithmetic operation. The derived dimensions describe conceptual compositions rather than independent mechanisms. Examples of the primary dimensions and their joint influence are provided in the [Context Triad](./Context_Triad.md#everyday-examples-of-the-context-triad).
 
 ## Primary Dimensions
 
@@ -33,95 +33,134 @@ The three primary dimensions are established within the Context Triad:
 
 ## Compound Dimensions
 
-The compound dimensions characterize relationships arising from the interaction of two primary dimensions.
+The compound dimensions characterize relationships arising from the interaction of two primary dimensions. Each pair is described from both participating primary dimensions; these are complementary perspectives of a shared relationship, not independent mechanisms.
 
-<a id="semantic-continuity"></a>
-### Semantic Continuity
+<a id="locality-continuity"></a>
+### Locality Continuity
 
 *Locality + Shadow*
 
-> **The persistence of semantic influence across contextual development**
+> **The persistence of semantic influence across changes in contextual distance and placement**
 
-Semantic Continuity characterizes the persistence of a semantic object's behavioral influence as context develops and positional relationships change.
+Locality Continuity characterizes the persistence of a semantic object's behavioral influence as the distance and positional relationships between representations and their points of use change.
 
-Continuity concerns the relationship between the placement of representations and the effects of intervening context. Meaning can remain effective across successive operations despite increasing distance from its original representations and exposure to subsequent material.
+From the Locality perspective, persistence concerns placement relative to the operations a representation governs and the effects of intervening context. Meaning may remain effective across successive operations despite increasing distance from its original representations. Influence can be maintained through existing representations or renewed through their reintroduction at relevant points within context.
 
-Continuity can be maintained through existing representations or renewed through their reintroduction at relevant points within context.
+[Shadow Continuity](#shadow-continuity) describes the same pairwise relationship from the perspective of subsequent contextual exposure.
 
-<a id="semantic-concentration"></a>
-### Semantic Concentration
+<a id="locality-concentration"></a>
+### Locality Concentration
 
 *Locality + Weight*
 
 > **The distribution of coherent semantic support relative to points of use**
 
-Semantic Concentration characterizes the arrangement of represented support within context relative to the operations that support is intended to influence.
+Locality Concentration characterizes the arrangement of represented support within context relative to the operations that support is intended to influence.
 
-Concentration concerns the relationship between the amount of coherent support and its positional distribution. Equivalent amounts of support can be organized within a single contextual region or distributed across multiple regions, creating different relationships between support and use.
+From the Locality perspective, the same amount of coherent support can be arranged within a single region or distributed near multiple points of use. These arrangements create different positional relationships between support and the operations it governs.
 
-Concentration describes the organization of semantic support rather than its amount alone.
+[Weight Concentration](#weight-concentration) describes the same pairwise relationship from the perspective of the organization of coherent support.
 
-<a id="semantic-momentum"></a>
-### Semantic Momentum
+<a id="shadow-continuity"></a>
+### Shadow Continuity
+
+*Shadow + Locality*
+
+> **The persistence of semantic influence through exposure to subsequent context**
+
+Shadow Continuity characterizes whether a semantic object's behavioral influence persists as intervening and subsequent representations accumulate.
+
+From the Shadow perspective, later material may preserve, compete with, or redirect the influence of earlier representations as contextual positions change. The influence of an earlier representation can remain effective or be renewed at a relevant operation.
+
+[Locality Continuity](#locality-continuity) describes the same pairwise relationship from the perspective of distance and placement relative to use.
+
+<a id="shadow-momentum"></a>
+### Shadow Momentum
 
 *Shadow + Weight*
 
-> **The direction and accumulation of semantic influence through contextual history**
+> **The directional development of semantic influence through successive contextual exposure**
 
-Semantic Momentum characterizes how the influence of meaning develops as supporting and competing representations accumulate through context.
+Shadow Momentum characterizes how influence develops as supporting and competing representations appear in contextual order.
 
-Momentum concerns the relationship between the order of contextual exposure and the changing balance of coherent support. Successive representations can reinforce an established direction of influence, weaken it, or redirect it toward a competing semantic object.
+From the Shadow perspective, the sequence of contextual exposure matters: successive representations may reinforce an established direction, weaken it, or redirect it toward a competing semantic object. The focus is directional development through contextual history rather than the balance of support at one contextual state.
 
-Momentum describes the directional development of influence rather than the balance of support at a single contextual state.
+[Weight Momentum](#weight-momentum) describes the same pairwise relationship from the perspective of the changing balance of coherent support.
+
+<a id="weight-concentration"></a>
+### Weight Concentration
+
+*Weight + Locality*
+
+> **The organization of coherent semantic support across contextual locations**
+
+Weight Concentration characterizes how coherent support for a semantic object is organized across context in relation to its use.
+
+From the Weight perspective, equivalent amounts of support may be concentrated within one region or distributed across multiple regions. The resulting organization changes the relationship between coherent support and the operations it is intended to influence, without necessarily changing the total amount of support.
+
+[Locality Concentration](#locality-concentration) describes the same pairwise relationship from the perspective of placement relative to points of use.
+
+<a id="weight-momentum"></a>
+### Weight Momentum
+
+*Weight + Shadow*
+
+> **The accumulation of supporting and competing semantic influence through contextual history**
+
+Weight Momentum characterizes how the balance of coherent support among competing semantic objects develops as representations accumulate.
+
+From the Weight perspective, successive supporting and competing representations may increase, reduce, or redirect influence as context develops. The focus is the accumulation and changing balance of support through ordered exposure, rather than support at a single contextual state.
+
+[Shadow Momentum](#shadow-momentum) describes the same pairwise relationship from the perspective of directional development through subsequent context.
 
 ## Higher-Order Dimensions
 
-The higher-order dimensions characterize relationships arising from the interaction of two compound dimensions. Each encompasses all three primary dimensions through a distinct composition.
+The higher-order dimensions characterize relationships arising from the interaction of the two compound dimensions associated with one primary dimension. Each encompasses all three primary dimensions through a distinct regional composition.
 
-<a id="semantic-anchoring"></a>
-### Semantic Anchoring
+<a id="anchoring"></a>
+### Anchoring
 
-*Continuity + Concentration*
+*Locality Continuity + Locality Concentration*
 
 > **The sustained attachment of semantic influence to relevant points of use**
 
-Semantic Anchoring characterizes the persistence of semantic influence in relation to the operations it is intended to govern.
+Anchoring characterizes the persistence of semantic influence in relation to the operations it is intended to govern.
 
 Anchoring concerns the relationship between continuity across contextual development and the distribution of coherent support around relevant points of use.
 
-Where Continuity describes whether influence persists and Concentration describes how support is distributed, Anchoring describes whether that influence remains associated with the operations that depend on it.
+Where Locality Continuity describes whether influence persists as placement changes and Locality Concentration describes how support is distributed relative to use, Anchoring describes whether that influence remains associated with the operations that depend on it.
 
-<a id="semantic-trajectory"></a>
-### Semantic Trajectory
+<a id="trajectory"></a>
+### Trajectory
 
-*Continuity + Momentum*
+*Shadow Continuity + Shadow Momentum*
 
 > **The evolution of semantic influence across successive operations**
 
-Semantic Trajectory characterizes the course of semantic influence as context develops.
+Trajectory characterizes the course of semantic influence as context develops.
 
 Trajectory concerns the relationship between the persistence of influence and its changing strength and direction. Across successive operations, meaning can retain its influence, become increasingly dominant, diminish, or undergo reinterpretation.
 
-Where Continuity describes persistence and Momentum describes directional development, Trajectory describes the resulting progression of influence across contextual states.
+Where Shadow Continuity describes persistence through subsequent context and Shadow Momentum describes directional development through ordered exposure, Trajectory describes the resulting progression of influence across contextual states.
 
-<a id="semantic-consolidation"></a>
-### Semantic Consolidation
+<a id="consolidation"></a>
+### Consolidation
 
-*Concentration + Momentum*
+*Weight Concentration + Weight Momentum*
 
 > **The organization and accumulation of coherent semantic support around a common meaning**
 
-Semantic Consolidation characterizes the convergence of represented support around a semantic object as context develops.
+Consolidation characterizes the convergence of represented support around a semantic object as context develops.
 
 Consolidation concerns the relationship between the distribution of coherent support and its accumulation through contextual history. Representations distributed across context can collectively reinforce a common interpretation, constraint, or behavioral direction.
 
-Where Concentration describes the arrangement of support and Momentum describes its directional development, Consolidation describes the convergence of that support around a common meaning.
+Where Weight Concentration describes the arrangement of coherent support and Weight Momentum describes its accumulation through contextual history, Consolidation describes the convergence of that support around a common meaning.
 
 ## Everyday Examples of the Extended Context Triad
 
-The following hypothetical examples illustrate the three compound dimensions and the three higher-order dimensions. They are not empirical findings or controlled demonstrations of the derived constructs. These examples illustrate how semantic influence may support or undermine the user's initial intent. The dimensions describe contextual relationships rather than inherently beneficial or detrimental behavior.
+The following hypothetical examples illustrate the six regional compound dimensions in three paired cases and the three higher-order dimensions in three additional cases. They are not empirical findings or controlled demonstrations of the derived constructs. These examples illustrate how semantic influence may support or undermine the user's initial intent. The dimensions describe contextual relationships rather than inherently beneficial or detrimental behavior.
 
-### Software Development — Semantic Continuity
+### Software Development — Locality Continuity and Shadow Continuity
 
 > *Initial intent: The user wants a software bug fixed without changing the existing function interface.*
 
@@ -136,11 +175,11 @@ In a revised arrangement, the original constraint appears immediately before the
 
 Either contextual change could improve adherence.
 
-This example illustrates **Semantic Continuity**: how placement and subsequent competition can affect the persistence of a constraint's influence without requiring extensive repetition of competing instructions.
+This example illustrates **Locality Continuity** through the placement of the constraint relative to the code edit and **Shadow Continuity** through the effect of subsequent competition on the persistence of the constraint's influence. Neither perspective requires extensive repetition of competing instructions.
 
 ---
 
-### Preparing a Packing List — Semantic Concentration
+### Preparing a Packing List — Locality Concentration and Weight Concentration
 
 > *Initial intent: The user wants a camping checklist that includes a rain jacket.*
 
@@ -153,11 +192,11 @@ In a revised itinerary, the requirement appears again beside the hiking plans an
 - **Semantic Locality:** Representations of the requirement now appear closer to where the checklist is created.
 - **Semantic Weight:** Multiple consistent reminders provide greater support for including the jacket.
 
-No competing packing instructions are introduced. The example illustrates **Semantic Concentration**: how proximity and repeated support can jointly strengthen a requirement's influence through the distribution of support relative to use.
+No competing packing instructions are introduced. This example illustrates **Locality Concentration** through the distribution of reminders near points of use and **Weight Concentration** through the organization of repeated coherent support for the jacket requirement.
 
 ---
 
-### Writing an Announcement — Semantic Momentum
+### Writing an Announcement — Shadow Momentum and Weight Momentum
 
 > *Initial intent: The user wants a factual, neutral announcement without promotional language.*
 
@@ -170,11 +209,11 @@ In a revised arrangement, the subsequent examples consistently demonstrate factu
 - **Semantic Shadow:** Later examples establish either a competing promotional tone or a tone consistent with the original instruction.
 - **Semantic Weight:** Multiple promotional examples compete with a single instruction for neutrality; replacing them with neutral examples reinforces that instruction.
 
-This example illustrates **Semantic Momentum**: how later competing meaning and repeated reinforcement can redirect writing style as context develops, even when the original instruction remains available.
+This example illustrates **Shadow Momentum** through the direction established by later examples and **Weight Momentum** through the accumulation of coherent competing or reinforcing support. Both can redirect writing style as context develops, even when the original instruction remains available.
 
 ---
 
-### Preparing a Survey Report — Semantic Anchoring
+### Preparing a Survey Report — Anchoring
 
 > *Initial intent: The user wants a survey report that preserves participant anonymity.*
 
@@ -182,14 +221,14 @@ A person tells an agent, “Keep all survey participants anonymous.” The agent
 
 When reminders of anonymity appear together early in the conversation, the agent preserves anonymity during initial excerpt selection but later attributes quotations to named participants. When the same reminders are distributed near each reporting operation, the agent preserves anonymity throughout the task.
 
-- **Semantic Continuity:** The anonymity requirement retains influence despite later competing examples.
-- **Semantic Concentration:** Consistent reminders are distributed near the operations they govern.
+- **Locality Continuity:** The anonymity requirement retains influence despite later competing examples.
+- **Locality Concentration:** Consistent reminders are distributed near the operations they govern.
 
-This example illustrates **Semantic Anchoring**: how a requirement can remain influential at each relevant operation rather than only during initial excerpt selection.
+This example illustrates **Anchoring**: how a requirement can remain influential at each relevant operation rather than only during initial excerpt selection.
 
 ---
 
-### Planning a Birthday Party — Semantic Trajectory
+### Planning a Birthday Party — Trajectory
 
 > *Initial intent: The user wants to organize a birthday party without exceeding a $200 budget.*
 
@@ -199,14 +238,14 @@ After reviewing several elaborate party plans, the agent begins suggesting expen
 
 When the person restates the budget and provides examples of affordable parties, the agent revises the plan to meet the original constraint.
 
-- **Semantic Continuity:** The budget initially governs the agent's decisions, loses influence during successive revisions, and becomes effective again.
-- **Semantic Momentum:** Accumulating support for elaborate parties shifts the agent's recommendations toward more expensive options, while subsequent support for affordable alternatives redirects them.
+- **Shadow Continuity:** The budget initially governs the agent's decisions, loses influence during successive revisions, and becomes effective again.
+- **Shadow Momentum:** Accumulating support for elaborate parties shifts the agent's recommendations toward more expensive options, while subsequent support for affordable alternatives redirects them.
 
-This example illustrates **Semantic Trajectory**: the progression of the budget constraint's influence from adherence through weakening and eventual recovery across successive operations.
+This example illustrates **Trajectory**: the progression of the budget constraint's influence from adherence through weakening and eventual recovery across successive operations.
 
 ---
 
-### Organizing Family Photos — Semantic Consolidation
+### Organizing Family Photos — Consolidation
 
 > *Initial intent: The user wants to organize and edit family photos without altering the original files.*
 
@@ -216,13 +255,13 @@ As the task develops, a folder description, an editing checklist, and export ins
 
 In a revised arrangement, the folder description identifies the originals as read-only, the editing checklist specifies that adjustments must be made to copies, and the export instructions direct edited photos to a separate folder. The agent saves edited versions as separate copies, leaving the original files unchanged.
 
-- **Semantic Concentration:** Coherent support for either preserving or modifying the originals is distributed across the folder description, editing checklist, and export instructions.
-- **Semantic Momentum:** Successive representations reinforce either the original preservation requirement or the competing in-place editing workflow.
+- **Weight Concentration:** Coherent support for either preserving or modifying the originals is distributed across the folder description, editing checklist, and export instructions.
+- **Weight Momentum:** Successive representations reinforce either the original preservation requirement or the competing in-place editing workflow.
 
-This example illustrates **Semantic Consolidation**: how distributed and accumulating semantic support can converge around meaning that supports or contradicts the user's intent.
+This example illustrates **Consolidation**: how distributed and accumulating semantic support can converge around meaning that supports or contradicts the user's intent.
 
 ## Conclusion
 
-The Extended Context Triad connects the foundational relationships of placement, contextual history, and relative support to the compound relationships of persistence, distribution, and directional development. These relationships extend into higher-order descriptions of attachment, progression, and convergence.
+The Extended Context Triad connects the foundational relationships of placement, contextual history, and relative support to six named compound dimensions organized around three shared pairwise relationships. Each primary dimension's two compound perspectives compose a higher-order dimension: Anchoring, Trajectory, or Consolidation.
 
-Together, the nine dimensions characterize how semantic influence is situated, sustained, developed, and organized within context.
+Together, the three primary, six compound, and three higher-order dimensions characterize how semantic influence is situated, sustained, developed, and organized within context. The twelve names describe nine geometric positions rather than twelve independent mechanisms.
