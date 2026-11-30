@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/README.md
   url: ../../Principles/README.md
-  fingerprint: fnv1a32-d8b4e7b6
+  fingerprint: fnv1a32-d782c08f
 sections:
   ag-arcgrav-design-principles: |-
     Design clear, compact, reusable, deterministic, auditable ArcGrav workflows.
@@ -19,7 +19,7 @@ sections:
   ag-make-governing-context-explicit: |-
     State boundaries and decision criteria. Distinguish facts, assumptions, goals, constraints, and success conditions. Rank governing policy, task constraints, local conventions, and general practice where precedence matters.
   ag-separate-retrieval-framing-refinement-and-execution: |-
-    Separate retrieved data, interpretive framing, output refinement, and execution. Labels can vary; responsibilities must stay distinct.
+    Separate retrieved data, interpretive framing, refinement (supplemental behavioral modulation), and execution. Labels can vary; responsibilities must stay distinct.
   ag-prefer-explicit-operations: |-
     Use explicit operations to transform, filter, compare, resolve, validate, or generate. Use static definitions for static context.
   ag-give-each-component-one-dominant-responsibility: |-

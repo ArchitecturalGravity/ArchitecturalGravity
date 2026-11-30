@@ -93,9 +93,10 @@ Represents the tangible data and area of responsibility by which the model is to
 A set of instructions that shapes how the model is meant to reason about the prompt.
 
 <a id="ag-refinement-output-control-optional"></a>
-### Refinement – Output Control (optional)
+<a id="ag-refinement-behavioral-modulation-optional"></a>
+### Refinement – Behavioral Modulation (optional)
 
-Applies special instructions to the model that don’t fit in the other sections.
+Applies supplemental instructions that modulate model behavior without redefining the primary retrieval, framing, or execution context.
 
 <a id="ag-execution-operator-selection"></a>
 ### Execution – Operator Selection

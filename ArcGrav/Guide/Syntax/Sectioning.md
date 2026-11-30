@@ -29,7 +29,9 @@ These section headers are examples, not reserved terms. Any single-word header i
 `Context` `Observation` `Behavior` `Example` `Specification` `State` `Fact` `Error`
 
 <a id="ag-refinement-optional"></a>
-### Refinement (optional)
+### Refinement – Behavioral Modulation (optional)
+
+Apply supplemental instructions that modulate model behavior without redefining the primary retrieval, framing, or execution context.
 
 `Consideration` `Constraint` `Ambiguity` `Unknown` `Assumption` `Note` `Mode` `Limit` `Caution`
 

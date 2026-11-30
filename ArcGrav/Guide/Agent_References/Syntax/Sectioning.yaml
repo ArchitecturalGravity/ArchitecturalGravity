@@ -4,12 +4,12 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Syntax/Sectioning.md
   url: ../../Syntax/Sectioning.md
-  fingerprint: fnv1a32-0871eaba
+  fingerprint: fnv1a32-7ef393fa
 sections:
   ag-sectioning: |-
     A descriptive `Key:` header bounds child context by semantic role.
   ag-purpose: |-
-    Separate retrieval, framing, optional refinement, and execution.
+    Separate retrieval, framing, optional refinement (behavioral modulation), and execution.
   ag-section-verbiage: |-
     These labels describe roles, not reserved words. Prefer a clear single-word header.
   ag-retrieval: |-
@@ -17,7 +17,7 @@ sections:
   ag-framing: |-
     Framing supplies context for interpretation, such as facts, observations, behavior, examples, specifications, state, or errors.
   ag-refinement-optional: |-
-    Optional refinement states constraints, assumptions, or unknowns.
+    Refinement optionally modulates model behavior through supplemental instructions, such as constraints, assumptions, unknowns, modes, or limits, without redefining retrieval, framing, or execution.
   ag-execution: |-
     Execution requests an action or answer, e.g. `Task:`.
   ag-rules: |-

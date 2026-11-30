@@ -98,15 +98,17 @@ A prompt should distinguish facts, assumptions, goals, constraints, and success 
 <a id="ag-separate-retrieval-framing-refinement-and-execution"></a>
 ## Separate Retrieval, Framing, Refinement, and Execution
 
-Keep the context being operated on separate from instructions that determine how it is interpreted and what must be done.
+Keep the context being operated on, interpretive instructions, supplemental behavioral modulation, and requested operations distinct.
 
 ```text
 [Source]:
 - architecture.md
 - api-contract.md
 
-Constraint:
+Context:
 - Treat [Source] as authoritative
+
+Constraint:
 - Preserve unresolved conflicts
 
 Output:
