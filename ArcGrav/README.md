@@ -99,9 +99,10 @@ A set of instructions that shapes how the model is meant to reason about the pro
 Applies supplemental instructions that modulate model behavior without redefining the primary retrieval, framing, or execution context.
 
 <a id="ag-execution-operator-selection"></a>
-### Execution – Operator Selection
+<a id="ag-execution-intent-realization"></a>
+### Execution – Intent Realization
 
-Defines the actions for the model to perform based on the prompt.
+Defines what the model is to accomplish through the application of the preceding context.
 
 <a id="ag-section-ordering"></a>
 ## Section Ordering

@@ -98,7 +98,7 @@ A prompt should distinguish facts, assumptions, goals, constraints, and success 
 <a id="ag-separate-retrieval-framing-refinement-and-execution"></a>
 ## Separate Retrieval, Framing, Refinement, and Execution
 
-Keep the context being operated on, interpretive instructions, supplemental behavioral modulation, and requested operations distinct.
+Keep the context being operated on, interpretive instructions, supplemental behavioral modulation, and what the model is to accomplish distinct.
 
 ```text
 [Source]:

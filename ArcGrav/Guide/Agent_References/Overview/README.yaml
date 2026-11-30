@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/README.md
   url: ../../../README.md
-  fingerprint: fnv1a32-34a15948
+  fingerprint: fnv1a32-616249ea
 sections:
   ag-architectural-gravity-arcgrav: |-
     ArcGrav is a cross-model Agent Control Language for structuring and operating on context in prompts, from single prompts to modular workflows. Efficiency, retention, consistency, and throughput are design goals.
@@ -19,17 +19,17 @@ sections:
   ag-guide: |-
     Use the Guide for principles, syntax, patterns, and examples.
   ag-fundamentals: |-
-    Separate input grounding, interpretation, optional behavioral modulation, and execution.
+    Separate input grounding, interpretation, optional behavioral modulation, and intent realization.
   ag-section-types: |-
-    Retrieval grounds inputs. Framing governs interpretation. Refinement modulates behavior when needed. Execution specifies actions.
+    Retrieval grounds inputs. Framing governs interpretation. Refinement modulates behavior when needed. Execution defines what to accomplish by applying the preceding context.
   ag-retrieval-input-grounding: |-
     Identify concrete inputs and the task’s scope.
   ag-framing-interpretation-layer: |-
     Specify how to interpret and reason about inputs.
   ag-refinement-behavioral-modulation-optional: |-
     Apply supplemental instructions that modulate model behavior without redefining retrieval, framing, or execution.
-  ag-execution-operator-selection: |-
-    Specify the actions or operations to perform.
+  ag-execution-intent-realization: |-
+    Define what the model is to accomplish by applying the preceding context.
   ag-section-ordering: |-
     Order retrieval before framing and optional refinement, then execution.
   ag-contract: |-

@@ -40,9 +40,9 @@ Apply supplemental instructions that modulate model behavior without redefining 
 `Consideration` `Constraint` `Ambiguity` `Unknown` `Assumption` `Note` `Mode` `Limit` `Caution`
 
 <a id="ag-execution"></a>
-### Execution – Operator Selection
+### Execution – Intent Realization
 
-Defines the actions or operations the model is to perform.
+Defines what the model is to accomplish through the application of the preceding context.
 
 `Task` `Action` `Question` `Evaluate` `Review` `Compare` `Explain` `Generate` `Simulate` `Modify` `Diagnose`
 
