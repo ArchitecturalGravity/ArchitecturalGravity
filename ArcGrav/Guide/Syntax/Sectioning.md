@@ -19,12 +19,16 @@ Sectioning establishes explicit semantic boundaries, allowing the model to resol
 These section headers are examples, not reserved terms. Any single-word header is valid if its role is clear.
 
 <a id="ag-retrieval"></a>
-### Retrieval
+### Retrieval – Input Grounding
+
+Defines the source data, resources, and scope the model is to operate on.
 
 `Scope` `Boundary` `Focus` `Target` `Directory` `URL` `Attachment`
 
 <a id="ag-framing"></a>
-### Framing
+### Framing – Interpretation Layer
+
+Defines how the model is to interpret and reason about the retrieved context.
 
 `Context` `Observation` `Behavior` `Example` `Specification` `State` `Fact` `Error`
 
@@ -36,7 +40,9 @@ Apply supplemental instructions that modulate model behavior without redefining 
 `Consideration` `Constraint` `Ambiguity` `Unknown` `Assumption` `Note` `Mode` `Limit` `Caution`
 
 <a id="ag-execution"></a>
-### Execution
+### Execution – Operator Selection
+
+Defines the actions or operations the model is to perform.
 
 `Task` `Action` `Question` `Evaluate` `Review` `Compare` `Explain` `Generate` `Simulate` `Modify` `Diagnose`
 

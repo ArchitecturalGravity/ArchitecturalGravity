@@ -4,22 +4,22 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Syntax/Sectioning.md
   url: ../../Syntax/Sectioning.md
-  fingerprint: fnv1a32-7ef393fa
+  fingerprint: fnv1a32-c6d869d0
 sections:
   ag-sectioning: |-
     A descriptive `Key:` header bounds child context by semantic role.
   ag-purpose: |-
-    Separate retrieval, framing, optional refinement (behavioral modulation), and execution.
+    Separate retrieval (input grounding), framing (interpretation layer), optional refinement (behavioral modulation), and execution (operator selection).
   ag-section-verbiage: |-
     These labels describe roles, not reserved words. Prefer a clear single-word header.
   ag-retrieval: |-
-    Retrieval sets scope or names a resource, e.g. `Scope:`.
+    Retrieval (input grounding) defines source data, resources, and scope, e.g. `Scope:`.
   ag-framing: |-
-    Framing supplies context for interpretation, such as facts, observations, behavior, examples, specifications, state, or errors.
+    Framing (interpretation layer) defines how to interpret and reason about retrieved context, using facts, observations, behavior, examples, specifications, state, or errors.
   ag-refinement-optional: |-
-    Refinement optionally modulates model behavior through supplemental instructions, such as constraints, assumptions, unknowns, modes, or limits, without redefining retrieval, framing, or execution.
+    Refinement (behavioral modulation) optionally modulates model behavior through supplemental instructions, such as constraints, assumptions, unknowns, modes, or limits, without redefining retrieval, framing, or execution.
   ag-execution: |-
-    Execution requests an action or answer, e.g. `Task:`.
+    Execution (operator selection) defines the actions or operations to perform, e.g. `Task:`.
   ag-rules: |-
     Bind children to the nearest preceding header at their section level. Put child values on following lines, except when binding one scalar directly to the header. Indent nested children two spaces. Use one clear role per section; separate source, constraints, and action where practical.
   ag-constraints: |-
