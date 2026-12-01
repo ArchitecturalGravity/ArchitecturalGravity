@@ -45,10 +45,6 @@ Each regional compound dimension occupies the half of its shared side adjacent t
 
 The higher-order dimensions characterize relationships arising from the interaction of the two regional compound dimensions within a primary region. Anchoring occupies the Locality region, Trajectory occupies the Shadow region, and Consolidation occupies the Weight region. Each encompasses all three primary dimensions through a distinct regional composition. Although two higher-order dimensions may involve the same compound type, they compose different regional halves of that type.
 
-<a id="everyday-examples-of-the-extended-context-triad"></a>
-
-The hypothetical examples within the three regional sections illustrate the six regional compound dimensions in three paired cases and the three higher-order dimensions in three additional cases. They are not empirical findings or controlled demonstrations of the derived constructs. These examples illustrate how semantic influence may support or undermine the user's initial intent. The dimensions describe contextual relationships rather than inherently beneficial or detrimental behavior. Each paired case is presented in one region and referenced from the other.
-
 ## Locality Region
 
 <p align="center">
@@ -97,47 +93,6 @@ Anchoring characterizes the persistence of semantic influence in relation to the
 Anchoring concerns the relationship between continuity across contextual development and the distribution of coherent support around relevant points of use.
 
 Where Locality Continuity describes whether influence persists as placement changes and Locality Concentration describes how support is distributed relative to use, Anchoring describes whether that influence remains associated with the operations that depend on it.
-
-### Everyday Examples — Locality Region
-
-<a id="example-software-development"></a>
-#### Software Development — Locality Continuity and Shadow Continuity
-
-> *Initial intent: The user wants a software bug fixed without changing the existing function interface.*
-
-A developer tells an AI agent, “Fix the parsing bug, but do not change the function's parameters.”
-
-After reviewing a lengthy collection of unrelated code, the agent encounters a newer example that fixes a similar bug by changing the parameters. It follows that example, unintentionally breaking existing callers.
-
-In a revised arrangement, the original constraint appears immediately before the code modification, and the subsequent example demonstrates a compatible solution. The agent fixes the bug without changing the function's parameters.
-
-- **Semantic Locality:** The original constraint moves from a distant position to immediately before the modification.
-- **Semantic Shadow:** Replacing the conflicting example with a compatible one removes the competing implementation pattern.
-
-Either contextual change could improve adherence.
-
-This example illustrates **Locality Continuity** through the placement of the constraint relative to the code edit and **Shadow Continuity** through the effect of subsequent competition on the persistence of the constraint's influence. Neither perspective requires extensive repetition of competing instructions.
-
----
-
-**Related example — Preparing a Packing List — Locality Concentration and Weight Concentration**
-
-See [Preparing a Packing List](#example-preparing-a-packing-list) in the Weight Region for the shared example of Locality Concentration and Weight Concentration.
-
----
-
-#### Preparing a Survey Report — Anchoring
-
-> *Initial intent: The user wants a survey report that preserves participant anonymity.*
-
-A person tells an agent, “Keep all survey participants anonymous.” The agent must select excerpts, summarize findings, and assemble the report. Later sample reports attribute quotations to named participants.
-
-When reminders of anonymity appear together early in the conversation, the agent preserves anonymity during initial excerpt selection but later attributes quotations to named participants. When the same reminders are distributed near each reporting operation, the agent preserves anonymity throughout the task.
-
-- **Locality Continuity:** The anonymity requirement retains influence despite later competing examples.
-- **Locality Concentration:** Consistent reminders are distributed near the operations they govern.
-
-This example illustrates **Anchoring**: how a requirement can remain influential at each relevant operation rather than only during initial excerpt selection.
 
 ## Shadow Region
 
@@ -188,47 +143,6 @@ Trajectory concerns the relationship between the persistence of influence and it
 
 Where Shadow Continuity describes persistence through subsequent context and Shadow Momentum describes directional development through ordered exposure, Trajectory describes the resulting progression of influence across contextual states.
 
-### Everyday Examples — Shadow Region
-
-**Related example — Software Development — Locality Continuity and Shadow Continuity**
-
-See [Software Development](#example-software-development) in the Locality Region for the shared example of Locality Continuity and Shadow Continuity.
-
----
-
-<a id="example-writing-an-announcement"></a>
-#### Writing an Announcement — Shadow Momentum and Weight Momentum
-
-> *Initial intent: The user wants a factual, neutral announcement without promotional language.*
-
-A person tells an agent, “Write a neutral announcement about our new product.”
-
-The agent then receives several enthusiastic sample announcements filled with phrases such as “revolutionary,” “incredible,” and “game-changing.” Its final announcement adopts the same promotional tone.
-
-In a revised arrangement, the subsequent examples consistently demonstrate factual, neutral language. The agent produces a neutral announcement.
-
-- **Semantic Shadow:** Later examples establish either a competing promotional tone or a tone consistent with the original instruction.
-- **Semantic Weight:** Multiple promotional examples compete with a single instruction for neutrality; replacing them with neutral examples reinforces that instruction.
-
-This example illustrates **Shadow Momentum** through the direction established by later examples and **Weight Momentum** through the accumulation of coherent competing or reinforcing support. Both can redirect writing style as context develops, even when the original instruction remains available.
-
----
-
-#### Planning a Birthday Party — Trajectory
-
-> *Initial intent: The user wants to organize a birthday party without exceeding a $200 budget.*
-
-A person tells an agent, “Keep the total cost of the party under $200.” Initially, the agent rejects suggestions that exceed the budget and proposes an affordable plan.
-
-After reviewing several elaborate party plans, the agent begins suggesting expensive extras, marking them as optional. As further examples accumulate, it incorporates those extras into its main plan, bringing the total to $280.
-
-When the person restates the budget and provides examples of affordable parties, the agent revises the plan to meet the original constraint.
-
-- **Shadow Continuity:** The budget initially governs the agent's decisions, loses influence during successive revisions, and becomes effective again.
-- **Shadow Momentum:** Accumulating support for elaborate parties shifts the agent's recommendations toward more expensive options, while subsequent support for affordable alternatives redirects them.
-
-This example illustrates **Trajectory**: the progression of the budget constraint's influence from adherence through weakening and eventual recovery across successive operations.
-
 ## Weight Region
 
 <p align="center">
@@ -278,10 +192,33 @@ Consolidation concerns the relationship between the distribution of coherent sup
 
 Where Weight Concentration describes the arrangement of coherent support and Weight Momentum describes its accumulation through contextual history, Consolidation describes the convergence of that support around a common meaning.
 
-### Everyday Examples — Weight Region
+<a id="everyday-examples-of-the-extended-context-triad"></a>
+## Everyday Examples of the Extended Context Triad
+
+The following hypothetical examples illustrate the six regional compound dimensions in three paired cases and the three higher-order dimensions in three additional cases. They are not empirical findings or controlled demonstrations of the derived constructs. These examples illustrate how semantic influence may support or undermine the user's initial intent. The dimensions describe contextual relationships rather than inherently beneficial or detrimental behavior.
+
+<a id="example-software-development"></a>
+### Software Development — Locality Continuity and Shadow Continuity
+
+> *Initial intent: The user wants a software bug fixed without changing the existing function interface.*
+
+A developer tells an AI agent, “Fix the parsing bug, but do not change the function's parameters.”
+
+After reviewing a lengthy collection of unrelated code, the agent encounters a newer example that fixes a similar bug by changing the parameters. It follows that example, unintentionally breaking existing callers.
+
+In a revised arrangement, the original constraint appears immediately before the code modification, and the subsequent example demonstrates a compatible solution. The agent fixes the bug without changing the function's parameters.
+
+- **Semantic Locality:** The original constraint moves from a distant position to immediately before the modification.
+- **Semantic Shadow:** Replacing the conflicting example with a compatible one removes the competing implementation pattern.
+
+Either contextual change could improve adherence.
+
+This example illustrates **Locality Continuity** through the placement of the constraint relative to the code edit and **Shadow Continuity** through the effect of subsequent competition on the persistence of the constraint's influence. Neither perspective requires extensive repetition of competing instructions.
+
+---
 
 <a id="example-preparing-a-packing-list"></a>
-#### Preparing a Packing List — Locality Concentration and Weight Concentration
+### Preparing a Packing List — Locality Concentration and Weight Concentration
 
 > *Initial intent: The user wants a camping checklist that includes a rain jacket.*
 
@@ -298,13 +235,57 @@ No competing packing instructions are introduced. This example illustrates **Loc
 
 ---
 
-**Related example — Writing an Announcement — Shadow Momentum and Weight Momentum**
+<a id="example-writing-an-announcement"></a>
+### Writing an Announcement — Shadow Momentum and Weight Momentum
 
-See [Writing an Announcement](#example-writing-an-announcement) in the Shadow Region for the shared example of Shadow Momentum and Weight Momentum.
+> *Initial intent: The user wants a factual, neutral announcement without promotional language.*
+
+A person tells an agent, “Write a neutral announcement about our new product.”
+
+The agent then receives several enthusiastic sample announcements filled with phrases such as “revolutionary,” “incredible,” and “game-changing.” Its final announcement adopts the same promotional tone.
+
+In a revised arrangement, the subsequent examples consistently demonstrate factual, neutral language. The agent produces a neutral announcement.
+
+- **Semantic Shadow:** Later examples establish either a competing promotional tone or a tone consistent with the original instruction.
+- **Semantic Weight:** Multiple promotional examples compete with a single instruction for neutrality; replacing them with neutral examples reinforces that instruction.
+
+This example illustrates **Shadow Momentum** through the direction established by later examples and **Weight Momentum** through the accumulation of coherent competing or reinforcing support. Both can redirect writing style as context develops, even when the original instruction remains available.
 
 ---
 
-#### Organizing Family Photos — Consolidation
+### Preparing a Survey Report — Anchoring
+
+> *Initial intent: The user wants a survey report that preserves participant anonymity.*
+
+A person tells an agent, “Keep all survey participants anonymous.” The agent must select excerpts, summarize findings, and assemble the report. Later sample reports attribute quotations to named participants.
+
+When reminders of anonymity appear together early in the conversation, the agent preserves anonymity during initial excerpt selection but later attributes quotations to named participants. When the same reminders are distributed near each reporting operation, the agent preserves anonymity throughout the task.
+
+- **Locality Continuity:** The anonymity requirement retains influence despite later competing examples.
+- **Locality Concentration:** Consistent reminders are distributed near the operations they govern.
+
+This example illustrates **Anchoring**: how a requirement can remain influential at each relevant operation rather than only during initial excerpt selection.
+
+---
+
+### Planning a Birthday Party — Trajectory
+
+> *Initial intent: The user wants to organize a birthday party without exceeding a $200 budget.*
+
+A person tells an agent, “Keep the total cost of the party under $200.” Initially, the agent rejects suggestions that exceed the budget and proposes an affordable plan.
+
+After reviewing several elaborate party plans, the agent begins suggesting expensive extras, marking them as optional. As further examples accumulate, it incorporates those extras into its main plan, bringing the total to $280.
+
+When the person restates the budget and provides examples of affordable parties, the agent revises the plan to meet the original constraint.
+
+- **Shadow Continuity:** The budget initially governs the agent's decisions, loses influence during successive revisions, and becomes effective again.
+- **Shadow Momentum:** Accumulating support for elaborate parties shifts the agent's recommendations toward more expensive options, while subsequent support for affordable alternatives redirects them.
+
+This example illustrates **Trajectory**: the progression of the budget constraint's influence from adherence through weakening and eventual recovery across successive operations.
+
+---
+
+### Organizing Family Photos — Consolidation
 
 > *Initial intent: The user wants to organize and edit family photos without altering the original files.*
 
