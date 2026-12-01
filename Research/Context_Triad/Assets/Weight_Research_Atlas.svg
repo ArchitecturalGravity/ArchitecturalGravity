@@ -17,8 +17,8 @@
     <circle cx="618" cy="498" r="17" fill="#518ac9" fill-opacity=".2"/>
     <circle cx="618" cy="498" r="6" fill="#518ac9"/>
   </g>
-  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Weight Concentration</text>
-  <text x="70" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="70" y="548">Weight</tspan><tspan x="70" y="568">Momentum</tspan></text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
   <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Weight</text>
   <circle cx="350" cy="346" r="42" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 5"/>
   <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Consolidation</text>
