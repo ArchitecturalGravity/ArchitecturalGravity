@@ -9,7 +9,7 @@
 
 ## Abstract
 
-The Extended Context Triad develops the relationships between Semantic Locality, Semantic Shadow, and Semantic Weight through six regional compound dimensions and three higher-order dimensions. Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration, and Weight Momentum describe three pairwise relationships from their respective primary dimensions. Anchoring, Trajectory, and Consolidation characterize the attachment, progression, and convergence of semantic influence.
+The Extended Context Triad develops the relationships between Semantic Locality, Semantic Shadow, and Semantic Weight through six regional compound dimensions and three higher-order dimensions. The six regional compound dimensions occupy the two halves of each of three shared compound dimension types: Continuity, Concentration, and Momentum. Each higher-order dimension is formed through the composition of the two compound halves within its primary region. Anchoring, Trajectory, and Consolidation characterize the attachment, progression, and convergence of semantic influence.
 
 ## Introduction
 
@@ -18,10 +18,12 @@ The Extended Context Triad develops the relationships between Semantic Locality,
 The Extended Context Triad develops the relationships established within the [Context Triad](./Context_Triad.md#paper-context-triad) across three levels:
 
 - **Primary dimensions** characterize the foundational relationships of contextual semantic influence.
-- **Compound dimensions** characterize pairwise relationships from the perspective of each participating primary dimension.
-- **Higher-order dimensions** characterize the interaction of the two compound dimensions associated with a primary dimension.
+- **Compound dimensions** characterize pairwise relationships along shared sides, each divided into two regional compound dimensions of the same type.
+- **Higher-order dimensions** characterize the interaction of the two compound dimensions within a primary region.
 
-The six named compound dimensions describe three shared pairwise relationships from two regional perspectives each; the diagram retains one shared node for each pair. The primary dimension named first identifies the organizing perspective, not an order-sensitive or arithmetic operation. The derived dimensions describe conceptual compositions rather than independent mechanisms. Examples of the primary dimensions and their joint influence are provided in the [Context Triad](./Context_Triad.md#everyday-examples-of-the-context-triad).
+The three sides of the Extended Context Triad each represent a distinct compound dimension type: Continuity (Locality–Shadow), Concentration (Locality–Weight), and Momentum (Shadow–Weight). Each side is divided at its midpoint into two regional compound dimensions of the same type, with each half belonging to its corresponding primary region. The midpoint retains a shared node for the compound type. The two compound dimensions within each primary region compose its higher-order dimension.
+
+The primary dimension named first identifies the region and organizing perspective, not an order-sensitive or arithmetic operation. These regional divisions express geometric and conceptual relationships rather than independent mechanisms. Examples of the primary dimensions and their joint influence are provided in the [Context Triad](./Context_Triad.md#everyday-examples-of-the-context-triad).
 
 ## Primary Dimensions
 
@@ -33,7 +35,15 @@ The three primary dimensions are established within the Context Triad:
 
 ## Compound Dimensions
 
-The compound dimensions characterize relationships arising from the interaction of two primary dimensions. Each pair is described from both participating primary dimensions; these are complementary perspectives of a shared relationship, not independent mechanisms.
+The compound dimensions characterize relationships arising from the interaction of two primary dimensions. Each shared side contains two named regional halves of the same compound type:
+
+| Compound dimension type | Regional compound dimensions |
+| --- | --- |
+| Continuity (Locality–Shadow) | Locality Continuity and Shadow Continuity |
+| Concentration (Locality–Weight) | Locality Concentration and Weight Concentration |
+| Momentum (Shadow–Weight) | Shadow Momentum and Weight Momentum |
+
+Each regional compound dimension occupies the half of its shared side adjacent to its corresponding primary dimension. The halves characterize the shared relationship from their respective regions without introducing separate compound types or independent mechanisms.
 
 <a id="locality-continuity"></a>
 ### Locality Continuity
@@ -46,7 +56,7 @@ Locality Continuity characterizes the persistence of a semantic object's behavio
 
 From the Locality perspective, persistence concerns placement relative to the operations a representation governs and the effects of intervening context. Meaning may remain effective across successive operations despite increasing distance from its original representations. Influence can be maintained through existing representations or renewed through their reintroduction at relevant points within context.
 
-[Shadow Continuity](#shadow-continuity) describes the same pairwise relationship from the perspective of subsequent contextual exposure.
+[Shadow Continuity](#shadow-continuity) occupies the other regional half of Continuity, characterizing the shared relationship from the perspective of subsequent contextual exposure.
 
 <a id="locality-concentration"></a>
 ### Locality Concentration
@@ -59,7 +69,7 @@ Locality Concentration characterizes the arrangement of represented support with
 
 From the Locality perspective, the same amount of coherent support can be arranged within a single region or distributed near multiple points of use. These arrangements create different positional relationships between support and the operations it governs.
 
-[Weight Concentration](#weight-concentration) describes the same pairwise relationship from the perspective of the organization of coherent support.
+[Weight Concentration](#weight-concentration) occupies the other regional half of Concentration, characterizing the shared relationship from the perspective of the organization of coherent support.
 
 <a id="shadow-continuity"></a>
 ### Shadow Continuity
@@ -72,7 +82,7 @@ Shadow Continuity characterizes whether a semantic object's behavioral influence
 
 From the Shadow perspective, later material may preserve, compete with, or redirect the influence of earlier representations as contextual positions change. The influence of an earlier representation can remain effective or be renewed at a relevant operation.
 
-[Locality Continuity](#locality-continuity) describes the same pairwise relationship from the perspective of distance and placement relative to use.
+[Locality Continuity](#locality-continuity) occupies the other regional half of Continuity, characterizing the shared relationship from the perspective of distance and placement relative to use.
 
 <a id="shadow-momentum"></a>
 ### Shadow Momentum
@@ -85,7 +95,7 @@ Shadow Momentum characterizes how influence develops as supporting and competing
 
 From the Shadow perspective, the sequence of contextual exposure matters: successive representations may reinforce an established direction, weaken it, or redirect it toward a competing semantic object. The focus is directional development through contextual history rather than the balance of support at one contextual state.
 
-[Weight Momentum](#weight-momentum) describes the same pairwise relationship from the perspective of the changing balance of coherent support.
+[Weight Momentum](#weight-momentum) occupies the other regional half of Momentum, characterizing the shared relationship from the perspective of the changing balance of coherent support.
 
 <a id="weight-concentration"></a>
 ### Weight Concentration
@@ -98,7 +108,7 @@ Weight Concentration characterizes how coherent support for a semantic object is
 
 From the Weight perspective, equivalent amounts of support may be concentrated within one region or distributed across multiple regions. The resulting organization changes the relationship between coherent support and the operations it is intended to influence, without necessarily changing the total amount of support.
 
-[Locality Concentration](#locality-concentration) describes the same pairwise relationship from the perspective of placement relative to points of use.
+[Locality Concentration](#locality-concentration) occupies the other regional half of Concentration, characterizing the shared relationship from the perspective of placement relative to points of use.
 
 <a id="weight-momentum"></a>
 ### Weight Momentum
@@ -111,11 +121,11 @@ Weight Momentum characterizes how the balance of coherent support among competin
 
 From the Weight perspective, successive supporting and competing representations may increase, reduce, or redirect influence as context develops. The focus is the accumulation and changing balance of support through ordered exposure, rather than support at a single contextual state.
 
-[Shadow Momentum](#shadow-momentum) describes the same pairwise relationship from the perspective of directional development through subsequent context.
+[Shadow Momentum](#shadow-momentum) occupies the other regional half of Momentum, characterizing the shared relationship from the perspective of directional development through subsequent context.
 
 ## Higher-Order Dimensions
 
-The higher-order dimensions characterize relationships arising from the interaction of the two compound dimensions associated with one primary dimension. Each encompasses all three primary dimensions through a distinct regional composition.
+The higher-order dimensions characterize relationships arising from the interaction of the two regional compound dimensions within a primary region. Anchoring occupies the Locality region, Trajectory occupies the Shadow region, and Consolidation occupies the Weight region. Each encompasses all three primary dimensions through a distinct regional composition. Although two higher-order dimensions may involve the same compound type, they compose different regional halves of that type.
 
 <a id="anchoring"></a>
 ### Anchoring
@@ -262,6 +272,6 @@ This example illustrates **Consolidation**: how distributed and accumulating sem
 
 ## Conclusion
 
-The Extended Context Triad connects the foundational relationships of placement, contextual history, and relative support to six named compound dimensions organized around three shared pairwise relationships. Each primary dimension's two compound perspectives compose a higher-order dimension: Anchoring, Trajectory, or Consolidation.
+The Extended Context Triad connects the foundational relationships of placement, contextual history, and relative support through three shared compound dimension types. Each compound type occupies a side divided into two regional halves, and the two compound dimensions within each primary region compose its higher-order dimension: Anchoring, Trajectory, or Consolidation.
 
-Together, the three primary, six compound, and three higher-order dimensions characterize how semantic influence is situated, sustained, developed, and organized within context. The twelve names describe nine geometric positions rather than twelve independent mechanisms.
+Together, these relationships characterize how semantic influence is situated, sustained, developed, and organized within context. The twelve named dimensions comprise three primary dimensions, six regional compound dimensions distributed across three shared compound types, and three higher-order dimensions formed through regional composition. The geometric distinctions describe conceptual relationships rather than independent mechanisms.
