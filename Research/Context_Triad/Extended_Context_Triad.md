@@ -130,6 +130,10 @@ The higher-order dimensions characterize relationships arising from the interact
 <a id="anchoring"></a>
 ### Anchoring
 
+<p align="center">
+  <img src="./Assets/Locality_Region.svg" alt="Locality Region — Anchoring" width="60%">
+</p>
+
 *Locality Continuity + Locality Concentration*
 
 > **The sustained attachment of semantic influence to relevant points of use**
@@ -143,6 +147,10 @@ Where Locality Continuity describes whether influence persists as placement chan
 <a id="trajectory"></a>
 ### Trajectory
 
+<p align="center">
+  <img src="./Assets/Shadow_Region.svg" alt="Shadow Region — Trajectory" width="60%">
+</p>
+
 *Shadow Continuity + Shadow Momentum*
 
 > **The evolution of semantic influence across successive operations**
@@ -155,6 +163,10 @@ Where Shadow Continuity describes persistence through subsequent context and Sha
 
 <a id="consolidation"></a>
 ### Consolidation
+
+<p align="center">
+  <img src="./Assets/Weight_Region.svg" alt="Weight Region — Consolidation" width="60%">
+</p>
 
 *Weight Concentration + Weight Momentum*
 

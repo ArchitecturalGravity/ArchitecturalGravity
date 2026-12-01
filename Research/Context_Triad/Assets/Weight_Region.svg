@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 580" role="img" aria-labelledby="region-title region-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="region-title">Weight Region — Consolidation</title>
+  <desc id="region-desc">Weight Concentration, Weight Momentum and Consolidation. Relative coherent support; distribution, accumulation and convergence around an interpretation.</desc>
+  <path d="M350 66 L70 506 L630 506 Z" fill="#26A279" fill-opacity=".18" stroke="none"/>
+  <path d="M630 506 L350 66 M630 506 L70 506" fill="none" stroke="#26A279" stroke-width="2"/>
+  <path d="M350 66 L70 506" fill="none" stroke="#8493A8" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <g id="construct-concentration">
+    <circle cx="350" cy="66" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="350" cy="66" r="5" fill="#8493A8"/>
+  </g>
+  <g id="construct-momentum">
+    <circle cx="70" cy="506" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="70" cy="506" r="5" fill="#8493A8"/>
+  </g>
+  <g id="construct-weight">
+    <circle cx="618" cy="498" r="28" fill="#26A279" fill-opacity=".12"/>
+    <circle cx="618" cy="498" r="17" fill="#26A279" fill-opacity=".2"/>
+    <circle cx="618" cy="498" r="6" fill="#26A279"/>
+  </g>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
+  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
+  <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Weight</text>
+  <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff">Weight</text>
+  <circle cx="350" cy="346" r="42" fill="#26A279" fill-opacity=".12" stroke="#26A279" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Consolidation</text>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="none" fill="#ffffff">Consolidation</text>
+</svg>
