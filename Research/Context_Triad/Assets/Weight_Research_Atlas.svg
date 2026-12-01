@@ -1,27 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 580" role="img" aria-labelledby="atlas-title atlas-desc" font-family="Arial, Helvetica, sans-serif">
   <title id="atlas-title">Weight Research Atlas</title>
   <desc id="atlas-desc">Weight Concentration, Weight Momentum and Consolidation. Relative coherent support; distribution, accumulation and convergence around an interpretation. Amber points identify external publications; teal points identify internal investigations. Positions do not represent measured coordinates or evidence strength. See Research_Atlas.md for the linked index.</desc>
-  <path d="M350 66 L70 506 L630 506 Z" fill="#a0a0a0" fill-opacity="0.5" stroke="none"/>
-  <path d="M630 506 L350 66 M630 506 L70 506" fill="none" stroke="#518ac9" stroke-width="2"/>
-  <path d="M350 66 L70 506" fill="none" stroke="#9575cd" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M350 66 L70 506 L630 506 Z" fill="#26A279" fill-opacity=".18" stroke="none"/>
+  <path d="M630 506 L350 66 M630 506 L70 506" fill="none" stroke="#26A279" stroke-width="2"/>
+  <path d="M350 66 L70 506" fill="none" stroke="#8493A8" stroke-width="2.5" stroke-dasharray="8 6"/>
   <g id="construct-concentration">
-    <circle cx="350" cy="66" r="18" fill="#9575cd" fill-opacity=".14"/>
-    <circle cx="350" cy="66" r="5" fill="#9575cd"/>
+    <circle cx="350" cy="66" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="350" cy="66" r="5" fill="#8493A8"/>
   </g>
   <g id="construct-momentum">
-    <circle cx="70" cy="506" r="18" fill="#9575cd" fill-opacity=".14"/>
-    <circle cx="70" cy="506" r="5" fill="#9575cd"/>
+    <circle cx="70" cy="506" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="70" cy="506" r="5" fill="#8493A8"/>
   </g>
   <g id="construct-weight">
-    <circle cx="618" cy="498" r="28" fill="#518ac9" fill-opacity=".12"/>
-    <circle cx="618" cy="498" r="17" fill="#518ac9" fill-opacity=".2"/>
-    <circle cx="618" cy="498" r="6" fill="#518ac9"/>
+    <circle cx="618" cy="498" r="28" fill="#26A279" fill-opacity=".12"/>
+    <circle cx="618" cy="498" r="17" fill="#26A279" fill-opacity=".2"/>
+    <circle cx="618" cy="498" r="6" fill="#26A279"/>
   </g>
-  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
-  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
-  <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Weight</text>
-  <circle cx="350" cy="346" r="42" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 5"/>
-  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Consolidation</text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="570" y="279">Weight</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
+  <text x="350" y="548" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="350" y="548">Weight</tspan><tspan x="350" y="568">Momentum</tspan></text>
+  <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Weight</text>
+  <text x="630" y="558" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff">Weight</text>
+  <circle cx="350" cy="346" r="42" fill="#26A279" fill-opacity=".12" stroke="#26A279" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Consolidation</text>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="none" fill="#ffffff">Consolidation</text>
   <g id="research-point-overlay" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">
     <g id="research-R02"><title>R02: Conflicting Needles in a Haystack: How LLMs behave when faced with contradictory information</title><circle cx="541" cy="460" r="12" fill="#ffcf70" stroke="#704b11" stroke-width="1.1"/><text x="541" y="463.57" fill="#382502" font-size="10.5">R02</text></g>
     <g id="research-R03"><title>R03: Tug-of-War Between Knowledge: Exploring and Resolving Knowledge Conflicts in Retrieval-Augmented Language Models</title><circle cx="571" cy="460" r="12" fill="#ffcf70" stroke="#704b11" stroke-width="1.1"/><text x="571" y="463.57" fill="#382502" font-size="10.5">R03</text></g>

@@ -1,27 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 580" role="img" aria-labelledby="atlas-title atlas-desc" font-family="Arial, Helvetica, sans-serif">
   <title id="atlas-title">Locality Research Atlas</title>
   <desc id="atlas-desc">Locality Continuity, Locality Concentration and Anchoring. Placement and distribution relative to use; persistence, coherent support and attachment to relevant operations. Amber points identify external publications; teal points identify internal investigations. Positions do not represent measured coordinates or evidence strength. See Research_Atlas.md for the linked index.</desc>
-  <path d="M350 66 L70 506 L630 506 Z" fill="#a0a0a0" fill-opacity="0.5" stroke="none"/>
-  <path d="M350 66 L70 506 M350 66 L630 506" fill="none" stroke="#518ac9" stroke-width="2"/>
-  <path d="M70 506 L630 506" fill="none" stroke="#9575cd" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M350 66 L70 506 L630 506 Z" fill="#4385D3" fill-opacity=".18" stroke="none"/>
+  <path d="M350 66 L70 506 M350 66 L630 506" fill="none" stroke="#4385D3" stroke-width="2"/>
+  <path d="M70 506 L630 506" fill="none" stroke="#8493A8" stroke-width="2.5" stroke-dasharray="8 6"/>
   <g id="construct-locality">
-    <circle cx="350" cy="78" r="28" fill="#518ac9" fill-opacity=".12"/>
-    <circle cx="350" cy="78" r="17" fill="#518ac9" fill-opacity=".2"/>
-    <circle cx="350" cy="78" r="6" fill="#518ac9"/>
+    <circle cx="350" cy="78" r="28" fill="#4385D3" fill-opacity=".12"/>
+    <circle cx="350" cy="78" r="17" fill="#4385D3" fill-opacity=".2"/>
+    <circle cx="350" cy="78" r="6" fill="#4385D3"/>
   </g>
   <g id="construct-continuity">
-    <circle cx="70" cy="506" r="18" fill="#9575cd" fill-opacity=".14"/>
-    <circle cx="70" cy="506" r="5" fill="#9575cd"/>
+    <circle cx="70" cy="506" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="70" cy="506" r="5" fill="#8493A8"/>
   </g>
   <g id="construct-concentration">
-    <circle cx="630" cy="506" r="18" fill="#9575cd" fill-opacity=".14"/>
-    <circle cx="630" cy="506" r="5" fill="#9575cd"/>
+    <circle cx="630" cy="506" r="18" fill="#8493A8" fill-opacity=".14"/>
+    <circle cx="630" cy="506" r="5" fill="#8493A8"/>
   </g>
-  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Locality</text>
-  <text x="130" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="130" y="279">Locality</tspan><tspan x="130" y="299">Continuity</tspan></text>
-  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff"><tspan x="570" y="279">Locality</tspan><tspan x="570" y="299">Concentration</tspan></text>
-  <circle cx="350" cy="346" r="42" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 5"/>
-  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#ffffff">Anchoring</text>
+  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Locality</text>
+  <text x="350" y="24" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff">Locality</text>
+  <text x="130" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="130" y="279">Locality</tspan><tspan x="130" y="299">Continuity</tspan></text>
+  <text x="130" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="130" y="279">Locality</tspan><tspan x="130" y="299">Continuity</tspan></text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true"><tspan x="570" y="279">Locality</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <text x="570" y="279" text-anchor="middle" font-size="18" font-weight="600" stroke="none" fill="#ffffff"><tspan x="570" y="279">Locality</tspan><tspan x="570" y="299">Concentration</tspan></text>
+  <circle cx="350" cy="346" r="42" fill="#4385D3" fill-opacity=".12" stroke="#4385D3" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#000000" aria-hidden="true">Anchoring</text>
+  <text x="350" y="351" text-anchor="middle" font-size="15" font-weight="600" stroke="none" fill="#ffffff">Anchoring</text>
   <g id="research-point-overlay" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">
     <g id="research-R01"><title>R01: Lost in the Middle: How Language Models Use Long Contexts</title><circle cx="361" cy="130" r="12" fill="#ffcf70" stroke="#704b11" stroke-width="1.1"/><text x="361" y="133.57" fill="#382502" font-size="10.5">R01</text></g>
     <g id="research-R02"><title>R02: Conflicting Needles in a Haystack: How LLMs behave when faced with contradictory information</title><circle cx="361" cy="160" r="12" fill="#ffcf70" stroke="#704b11" stroke-width="1.1"/><text x="361" y="163.57" fill="#382502" font-size="10.5">R02</text></g>
