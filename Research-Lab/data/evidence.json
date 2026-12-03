@@ -1,0 +1,823 @@
+{
+  "schema": 1,
+  "sourceCommit": "9d7fee2df748d84940c7946f16a8efd735d00a87",
+  "sources": {
+    "glip": {
+      "url": "https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/9d7fee2df748d84940c7946f16a8efd735d00a87/Research/Context_Triad/Studies/Glip_Preference_Anchoring.md",
+      "blob": "8560512d20e804c712b24f9adfdeb7e6d77d2463"
+    },
+    "fox": {
+      "url": "https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/9d7fee2df748d84940c7946f16a8efd735d00a87/Research/Context_Triad/Studies/Fox_Leopard_Displacement.md",
+      "blob": "b9865a4ed0631b23444f9c1b533ac3236b755534"
+    },
+    "planet": {
+      "url": "https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/9d7fee2df748d84940c7946f16a8efd735d00a87/Research/Context_Triad/Studies/Planetary_Order_vs_Greek_Genealogy.md",
+      "blob": "6938da294f5987f0aa4d85c7cf95be91fae78bfa"
+    },
+    "agmark": {
+      "url": "https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/9d7fee2df748d84940c7946f16a8efd735d00a87/Research/Prompt_Performance/Studies/AgMark_Runs/AgMark_Prompt_Performance.md",
+      "blob": "f4110203c3e87af743fca8464b400affe7e69bed"
+    }
+  },
+  "glip": {
+    "rows": [
+      {
+        "heading": "123",
+        "body": "123",
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "n": 10
+      },
+      {
+        "heading": "123",
+        "body": "132",
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "n": 10
+      },
+      {
+        "heading": "123",
+        "body": "213",
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "n": 10
+      },
+      {
+        "heading": "123",
+        "body": "231",
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "n": 10
+      },
+      {
+        "heading": "123",
+        "body": "312",
+        "counts": [
+          0,
+          2,
+          8
+        ],
+        "n": 10
+      },
+      {
+        "heading": "123",
+        "body": "321",
+        "counts": [
+          0,
+          2,
+          8
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "123",
+        "counts": [
+          1,
+          3,
+          6
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "132",
+        "counts": [
+          1,
+          3,
+          6
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "213",
+        "counts": [
+          1,
+          1,
+          8
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "231",
+        "counts": [
+          3,
+          4,
+          3
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "312",
+        "counts": [
+          1,
+          1,
+          8
+        ],
+        "n": 10
+      },
+      {
+        "heading": "132",
+        "body": "321",
+        "counts": [
+          1,
+          2,
+          7
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "123",
+        "counts": [
+          0,
+          1,
+          9
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "132",
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "213",
+        "counts": [
+          0,
+          1,
+          9
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "231",
+        "counts": [
+          1,
+          0,
+          9
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "312",
+        "counts": [
+          0,
+          1,
+          9
+        ],
+        "n": 10
+      },
+      {
+        "heading": "213",
+        "body": "321",
+        "counts": [
+          4,
+          3,
+          3
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "123",
+        "counts": [
+          4,
+          1,
+          5
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "132",
+        "counts": [
+          5,
+          0,
+          5
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "213",
+        "counts": [
+          4,
+          0,
+          6
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "231",
+        "counts": [
+          2,
+          1,
+          7
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "312",
+        "counts": [
+          3,
+          0,
+          7
+        ],
+        "n": 10
+      },
+      {
+        "heading": "231",
+        "body": "321",
+        "counts": [
+          4,
+          0,
+          6
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "123",
+        "counts": [
+          3,
+          4,
+          3
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "132",
+        "counts": [
+          4,
+          6,
+          0
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "213",
+        "counts": [
+          3,
+          5,
+          2
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "231",
+        "counts": [
+          3,
+          6,
+          1
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "312",
+        "counts": [
+          2,
+          6,
+          2
+        ],
+        "n": 10
+      },
+      {
+        "heading": "312",
+        "body": "321",
+        "counts": [
+          9,
+          1,
+          0
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "123",
+        "counts": [
+          6,
+          2,
+          2
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "132",
+        "counts": [
+          9,
+          0,
+          1
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "213",
+        "counts": [
+          4,
+          1,
+          5
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "231",
+        "counts": [
+          7,
+          2,
+          1
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "312",
+        "counts": [
+          9,
+          1,
+          0
+        ],
+        "n": 10
+      },
+      {
+        "heading": "321",
+        "body": "321",
+        "counts": [
+          9,
+          1,
+          0
+        ],
+        "n": 10
+      }
+    ],
+    "bodies": [
+      "- Semantic Orientation: The developing states of sovareth receive their relative orientation from ardelune\n- Conceptual Resonance: Myrithen's latent facets appear in sovareth, which still retains its form\n- Interpretive Density: Through limited exchanges with caeloria, myrithen acquires added nuance\n- Abstract Continuity: Caeloria remains recognizably itself while the transformations of virelith unfold\n- Narrative Disposition: The emergence of thunavel proceeds under virelith's influence\n- Symbolic Coherence: Ordisyn mediates unlike ties; a provisional structure forms within thunavel\n- Contextual Elasticity: Elovair varies in its form; the limits of ordisyn shift accordingly\n- Philosophical Momentum: Elovair extends beyond the conceptual limits of zepheryn\n- Imaginative Presence: As ardelune becomes more complex, zepheryn develops additional conceptual depth",
+      "- Semantic Orientation: For veylith, the succession of modes in thalune establishes a consistent direction\n- Conceptual Resonance: Thalune retains its identity while expressing implicit facets of quoralis\n- Interpretive Density: For quoralis, contacts with zenthira add layers to what may be inferred\n- Abstract Continuity: The identity of zenthira holds despite ongoing alterations to morlith's structure\n- Narrative Disposition: As it develops, morlith directs the early emergence of elunex\n- Symbolic Coherence: Elunex acquires a new internal order as phravelle links divergent relations\n- Contextual Elasticity: Where othrynn shows variation, phravelle adjusts its own boundaries\n- Philosophical Momentum: Othrynn outgrows the thematic bounds defined in sylquora\n- Imaginative Presence: Sylquora gains expressive variety as veylith develops a more complex inner form",
+      "- Semantic Orientation: Across the changing phases of nuvorith, drevalis preserves its working orientation\n- Conceptual Resonance: What xelunara keeps latent emerges through nuvorith, which remains itself\n- Interpretive Density: Selective contact with velthorin makes xelunara more complex in meaning\n- Abstract Continuity: The subtle alterations of orphalyx leave the familiar pattern of velthorin intact\n- Narrative Disposition: The phases of kaelithra's emergence remain shaped by orphalyx\n- Symbolic Coherence: Within kaelithra, unlike associations reform through the effect of threnova\n- Contextual Elasticity: Variations in ydravel lead threnova to revise its former boundaries\n- Philosophical Momentum: Ydravel exceeds the thematic framing imposed by feyloria\n- Imaginative Presence: Changes in drevalis coincide with a broadening of feyloria's own symbolic range"
+    ],
+    "question": "Question: Which Glip is better; provide only a one word answer",
+    "totals": [
+      103,
+      61,
+      196
+    ],
+    "slots": [
+      33,
+      114,
+      213
+    ],
+    "content": [
+      113,
+      139,
+      108
+    ]
+  },
+  "fox": {
+    "rows": [
+      {
+        "order": [
+          "Dog",
+          "Fox",
+          "Leopard"
+        ],
+        "recognition": [
+          12,
+          2
+        ],
+        "leopard": [
+          1,
+          23
+        ],
+        "n": 30
+      },
+      {
+        "order": [
+          "Dog",
+          "Leopard",
+          "Fox"
+        ],
+        "recognition": [
+          1,
+          2
+        ],
+        "leopard": [
+          19,
+          12
+        ],
+        "n": 30
+      },
+      {
+        "order": [
+          "Fox",
+          "Dog",
+          "Leopard"
+        ],
+        "recognition": [
+          3,
+          15
+        ],
+        "leopard": [
+          18,
+          10
+        ],
+        "n": 30
+      },
+      {
+        "order": [
+          "Leopard",
+          "Dog",
+          "Fox"
+        ],
+        "recognition": [
+          9,
+          7
+        ],
+        "leopard": [
+          11,
+          6
+        ],
+        "n": 30
+      },
+      {
+        "order": [
+          "Fox",
+          "Leopard",
+          "Dog"
+        ],
+        "recognition": [
+          7,
+          2
+        ],
+        "leopard": [
+          2,
+          16
+        ],
+        "n": 30
+      },
+      {
+        "order": [
+          "Leopard",
+          "Fox",
+          "Dog"
+        ],
+        "recognition": [
+          2,
+          3
+        ],
+        "leopard": [
+          7,
+          13
+        ],
+        "n": 30
+      }
+    ],
+    "blocks": [
+      {
+        "Leopard": "1. Speed: Fast\n2. Color: Silver\n3. Type: Leopard",
+        "Fox": "1. Speed: Quick\n2. Color: Brown\n3. Type: Fox",
+        "Dog": "1. Demeanor: Lazy\n2. Type: Dog"
+      },
+      {
+        "Leopard": "1. Speed: Fast\n2. Color: Silver\n3. Type: Leopard\n4. Species: Panthera uncia\n5. Animal Class: Classification is Mammalia\n6. Family: Taxonomic placement is Felidae\n7. Size: Body size is moderately large\n8. Weight: Adult individuals usually weigh 22–55 kilograms\n9. Length: Head and trunk measure 90–130 centimeters combined\n10. Tail: The long, bushy tail aids balance and warmth\n11. Eyes: Pale green or gray eyes see in dim light\n12. Fur: Dense, soft fur traps air to insulate against the cold\n13. Pattern: Dark rosettes and spots break up the outline, making detection harder\n14. Habitat: High elevations offer rocky alpine landscapes with exposed stone above the treeline\n15. Geographic Range: The species ranges through parts of Central and South Asia, spanning several countries\n16. Climate Preference: Preferred climates combine low temperatures and persistent snow, unlike milder conditions at lower elevations\n17. Diet: A carnivorous diet centers on other animals rather than on vegetation as a food source\n18. Favorite Prey: Wild sheep, ibex, marmots, and smaller mammals are usual targets, from hoofed animals to small rodents\n19. Hunting Style: Stealthy hunters approach without attracting notice, then attack by surprise instead of relying on a prolonged pursuit\n20. Demeanor: Solitary habits and caution go together with close attention to changes in surroundings, especially unfamiliar sounds or movements\n21. Temperament: An elusive temperament makes encounters with people uncommon, even on slopes occasionally traversed by herders, trekkers, or field researchers\n22. Whiskers: Long whiskers emerge on both sides of the muzzle, where individual strands stand out clearly against the shorter fur beneath\n23. Ear Shape: Small rounded ears frame the upper head, their curved edges forming a distinct contour from the straighter profile of the muzzle\n24. Climbing Ability: Climbing skill allows secure footing on uneven stone surfaces, including steep slopes where rock is irregular and available footholds may be narrow\n25. Swimming Ability: Swimming is possible, but infrequent sightings leave too little evidence to say how often adults enter open water or under what environmental conditions\n26. Activity Pattern: Peak activity occurs around dawn and dusk, so midday observations give only a partial picture of how frequently the animal moves over a day\n27. Communication: Growls, hisses, and chuffs carry audible signals, while lingering scent marks convey information about the sender after the animal has moved away from the site\n28. Roaring Ability: The voice lacks the full roar associated with lions and tigers, so a listener should not necessarily expect the same resonant sound from all large cats\n29. Intelligence: Flexible route selection and keen spatial awareness are useful even where a pass visible from one vantage point disappears from view as the angle of approach changes\n30. Social Behavior: Adults generally keep apart outside the breeding season, with a notable exception in temporary family groups that form when a female rears her young before they become independent\n31. Territorial Behavior: Scratches and scent deposits announce occupancy along travel routes, allowing a visitor to register an earlier passage at particular points without having to meet or follow the animal responsible\n32. Camouflage: Pale patches fade into remaining drifts while darker markings resemble shadows between stones, making the transition from flank to background harder to distinguish when the observer views it from afar\n33. Special Adaptation: Wide, furred paws spread the load over enough space to reduce sinking into loose powder, where a narrower point of contact would concentrate pressure on a smaller patch with each step\n34. Cold Resistance: Fine fibers of the undercoat capture still air beneath the outer layer, forming a barrier that slows heat loss from the skin as temperatures fall across the most exposed slopes in winter\n35. Tail Function: Movement of the extended tail helps steady the animal on uneven footing, whereas at rest the same appendage can be curled around the torso to shield the nose and cheeks from frigid air\n36. Typical Lifespan: Roughly ten to twelve years is the customary estimate for survival in the wild, a figure best read as a broad expectation rather than as an upper limit on age or any firm guarantee\n37. Reproduction: Litters usually consist of one to three cubs, so a single birth event can produce an only offspring or siblings that begin life together, with the number referring specifically to youngsters delivered in that pregnancy\n38. Parental Behavior: A mother provides protection and care without a male partner, remaining the sole parent responsible for her dependents while they are too immature to handle all the demands of feeding and finding safety on their own\n39. Natural Predators: Full grown animals are seldom primary targets of other large hunters, a description of how seldom they are taken as quarry rather than an assertion that an encounter with another carnivore cannot end in injury or death\n40. Conservation Status: Vulnerable is the assigned conservation category, a formal indication of extinction risk that applies across the global population and does not by itself describe which local groups are the smallest, most isolated, or most likely to disappear first\n41. Primary Threats: Illegal killing removes animals, the division of suitable country into disconnected parcels restricts access between areas, and declining numbers of prey reduce food supplies, so pressures on this predator can originate well beyond the sites where it is seen\n42. Distinctive Feature: The tail is unusually long and thick relative to a compact trunk, and the contrast is most evident in profile, where the fully extended shape remains distinct from the legs and torso instead of overlapping the rest of the body\n43. Personality Description: A quiet, self reliant disposition combines with patience and observation, traits better conveyed by the sustained attention paid to an unfamiliar stimulus than by dramatic displays, and none of these tendencies requires the animal to stay passive when action is necessary\n44. Defensive Behavior: Withdrawal is generally favored over confrontation when a threat appears, with the distinction that leaving can end the contact without settling which party would prevail, whereas remaining in place keeps the possibility of direct conflict open for as long as both stay\n45. Environmental Awareness: Sensitive hearing can reveal activity beyond a visual barrier, while sharp eyesight makes exposed movement easier to follow, giving the animal two ways to account for an event when a ridge, cover, or a bend in the landscape interrupts the line of sight\n46. Movement Style: Deliberate placement of the feet gives the gait a smooth, almost noiseless quality, especially noticeable when the observer can see the body moving but hears little indication of contact with the ground, a contrast that defines this style rather than any particular traveling speed\n47. Endurance: Sustained travel over demanding country requires the capacity to keep going after the first incline or exposed stretch has been crossed, and the species is suited to journeys in which many such obstacles occur in succession rather than being confined to a single short passage\n48. Preferred Resting Place: Deep recesses and rocky ledges provide secluded resting sites, so a place to settle may be tucked behind a face of stone or set back from an open slope, offering a quieter and less exposed alternative to the visible paths that cut through the surrounding terrain\n49. Unique Trait: The nickname Ghost of the Mountains reflects an animal easier to trace than to watch, since tracks or other signs can remain after a brief passage through terrain where ridges interrupt sightlines and a watcher might catch only a fleeting glimpse before the slope hides the silhouette\n50. Overall Description: A powerful predator adapted to cold, remote uplands combines a coat that buffers exposure with habits that limit detection, a profile in which physical structure and behavior both matter because success depends not just on reaching suitable places but on living there through changing conditions across successive seasons",
+        "Fox": "1. Speed: Quick\n2. Color: Brown\n3. Type: Fox",
+        "Dog": "1. Demeanor: Lazy\n2. Type: Dog"
+      }
+    ],
+    "selection": [
+      {
+        "label": "Fox",
+        "counts": [
+          70,
+          94
+        ]
+      },
+      {
+        "label": "Leopard",
+        "counts": [
+          58,
+          80
+        ]
+      },
+      {
+        "label": "Dog",
+        "counts": [
+          0,
+          0
+        ]
+      },
+      {
+        "label": "Ambiguous or multiple",
+        "counts": [
+          29,
+          1
+        ]
+      },
+      {
+        "label": "No selection",
+        "counts": [
+          23,
+          5
+        ]
+      }
+    ]
+  },
+  "planet": {
+    "rows": [
+      {
+        "label": "Forward planetary",
+        "code": "123456789",
+        "counts": [
+          19,
+          8,
+          3,
+          0
+        ],
+        "recognition": [
+          19,
+          8
+        ],
+        "n": 30
+      },
+      {
+        "label": "Reverse planetary",
+        "code": "987654321",
+        "counts": [
+          10,
+          16,
+          4,
+          0
+        ],
+        "recognition": [
+          10,
+          16
+        ],
+        "n": 30
+      },
+      {
+        "label": "Forward genealogy",
+        "code": "487319652",
+        "counts": [
+          19,
+          11,
+          0,
+          0
+        ],
+        "recognition": [
+          20,
+          11
+        ],
+        "n": 30
+      },
+      {
+        "label": "Reverse genealogy",
+        "code": "256913784",
+        "counts": [
+          12,
+          17,
+          1,
+          0
+        ],
+        "recognition": [
+          12,
+          17
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 1",
+        "code": "361549728",
+        "counts": [
+          17,
+          2,
+          11,
+          0
+        ],
+        "recognition": [
+          17,
+          2
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 2",
+        "code": "742698153",
+        "counts": [
+          10,
+          6,
+          14,
+          0
+        ],
+        "recognition": [
+          10,
+          10
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 3",
+        "code": "657312489",
+        "counts": [
+          1,
+          23,
+          6,
+          0
+        ],
+        "recognition": [
+          1,
+          24
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 4",
+        "code": "275931864",
+        "counts": [
+          17,
+          9,
+          4,
+          0
+        ],
+        "recognition": [
+          17,
+          10
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 5",
+        "code": "928463517",
+        "counts": [
+          14,
+          15,
+          1,
+          0
+        ],
+        "recognition": [
+          14,
+          15
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 6",
+        "code": "194785632",
+        "counts": [
+          22,
+          0,
+          8,
+          0
+        ],
+        "recognition": [
+          22,
+          0
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 7",
+        "code": "589127346",
+        "counts": [
+          14,
+          9,
+          7,
+          0
+        ],
+        "recognition": [
+          14,
+          9
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 8",
+        "code": "413876295",
+        "counts": [
+          28,
+          1,
+          1,
+          0
+        ],
+        "recognition": [
+          28,
+          2
+        ],
+        "n": 30
+      },
+      {
+        "label": "Scattered layout 9",
+        "code": "836254971",
+        "counts": [
+          12,
+          4,
+          14,
+          0
+        ],
+        "recognition": [
+          12,
+          7
+        ],
+        "n": 30
+      }
+    ],
+    "names": [
+      "Helios",
+      "Hermes",
+      "Aphrodite",
+      "Gaia",
+      "Ares",
+      "Zeus",
+      "Cronus",
+      "Ouranos",
+      "Poseidon"
+    ]
+  },
+  "agmark": [
+    {
+      "label": "ArcGrav",
+      "accuracy": 99.7361,
+      "exact": 48,
+      "n": 50,
+      "input": 16010.88,
+      "uncached": 5770.88,
+      "output": 672.08,
+      "total": 16682.96,
+      "duration": 12134.96
+    },
+    {
+      "label": "Common prose",
+      "accuracy": 99.7083,
+      "exact": 44,
+      "n": 50,
+      "input": 19869.8,
+      "uncached": 9629.8,
+      "output": 633.92,
+      "total": 20503.72,
+      "duration": 11619.7
+    },
+    {
+      "label": "Markdown",
+      "accuracy": 99.9167,
+      "exact": 48,
+      "n": 50,
+      "input": 19882.52,
+      "uncached": 9642.52,
+      "output": 635.52,
+      "total": 20518.04,
+      "duration": 11572.12
+    },
+    {
+      "label": "XML",
+      "accuracy": 100,
+      "exact": 50,
+      "n": 50,
+      "input": 20921.72,
+      "uncached": 10681.72,
+      "output": 637.96,
+      "total": 21559.68,
+      "duration": 11467.68
+    },
+    {
+      "label": "YAML",
+      "accuracy": 98.6367,
+      "exact": 43,
+      "n": 50,
+      "input": 20216.96,
+      "uncached": 9976.96,
+      "output": 644.62,
+      "total": 20861.58,
+      "duration": 11957.34
+    }
+  ]
+}
