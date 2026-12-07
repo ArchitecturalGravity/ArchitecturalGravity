@@ -5,47 +5,56 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Extended_Context_Triad.md
   url: ../../Context_Triad/Extended_Context_Triad.md
-  fingerprint: fnv1a32-3add379a
+  fingerprint: fnv1a32-e397a429
 section_aliases:
   paper-extended-context-triad: extended-context-triad
+  primary-dimensions: introduction
+  compound-dimensions: introduction
+  higher-order-dimensions: introduction
 sections:
   extended-context-triad: |-
     Six regional compound dimensions and three higher-order dimensions describe persistence, distribution, accumulation, attachment, progression and convergence.
   abstract: |-
-    Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration and Weight Momentum describe three pairwise relationships from their primary perspectives; Anchoring, Trajectory and Consolidation describe their higher-order interactions.
+    Six regional compound dimensions occupy the two halves of three shared compound types: Continuity, Concentration and Momentum. The two halves within each primary region compose Anchoring, Trajectory or Consolidation.
   introduction: |-
-    Each pair of primary dimensions has two complementary named perspectives at one shared diagram node. The first primary name identifies the organizing perspective, not an order-sensitive operation. Higher-order dimensions combine the two compound dimensions of one primary dimension. The compositions are conceptual, not independent mechanisms.
-  primary-dimensions: |-
-    Locality: placement relative to use. Shadow: subsequent context and order. Weight: coherent support relative to competitors.
-  compound-dimensions: |-
-    Six named perspectives describe three shared pairwise relationships; each participating primary dimension supplies one organizing perspective.
+    The three primary dimensions organize contextual influence. Each shared side has a midpoint node for its compound type and two regional halves; the primary name identifies the organizing perspective, not an arithmetic or order-sensitive operation. Higher-order constructs combine the two halves belonging to their primary region. These relationships are conceptual, not independent mechanisms.
+  locality-region: |-
+    The Locality region combines Locality Continuity and Locality Concentration into Anchoring; placement relative to use organizes the region.
+  semantic-locality: |-
+    Placement and distribution of representations relative to their points of use.
   locality-continuity: |-
     Locality + Shadow: persistence as distance and positional relationships to use change; existing representations or reintroduction can maintain or renew influence. Shared with Shadow Continuity.
   locality-concentration: |-
     Locality + Weight: placement of coherent support relative to operations; equal support amounts may be grouped or distributed near use. Shared with Weight Concentration.
+  anchoring: |-
+    Locality Continuity + Locality Concentration: persistent influence remains attached to the operations it should govern.
+  shadow-region: |-
+    The Shadow region combines Shadow Continuity and Shadow Momentum into Trajectory; subsequent context and ordering organize the region.
+  semantic-shadow: |-
+    Subsequent context and ordering affect earlier semantic influence.
   shadow-continuity: |-
     Shadow + Locality: persistence through intervening and subsequent exposure; later material may preserve, compete with, or redirect earlier influence. Shared with Locality Continuity.
   shadow-momentum: |-
     Shadow + Weight: directional development through ordered exposure; successive representations reinforce, weaken, or redirect influence. Shared with Weight Momentum.
+  trajectory: |-
+    Shadow Continuity + Shadow Momentum: influence retains, gains, loses, or changes direction across successive operations.
+  weight-region: |-
+    The Weight region combines Weight Concentration and Weight Momentum into Consolidation; relative coherent support organizes the region.
+  semantic-weight: |-
+    Balance of coherent support among competing semantic objects.
   weight-concentration: |-
     Weight + Locality: organization of coherent support across contextual locations; equal support totals can differ in distribution. Shared with Locality Concentration.
   weight-momentum: |-
     Weight + Shadow: accumulation and changing balance of supporting and competing representations through contextual history. Shared with Shadow Momentum.
-  higher-order-dimensions: |-
-    Each primary dimension's two compound perspectives combine into a distinct composition encompassing all three primary dimensions.
-  anchoring: |-
-    Locality Continuity + Locality Concentration: persistent influence remains attached to the operations it should govern.
-  trajectory: |-
-    Shadow Continuity + Shadow Momentum: influence retains, gains, loses, or changes direction across successive operations.
   consolidation: |-
     Weight Concentration + Weight Momentum: distributed support accumulates around a shared interpretation or constraint.
   everyday-examples-of-the-extended-context-triad: |-
     Three paired compound cases and three higher-order cases are hypothetical illustrations, not empirical tests of the dimensions.
-  software-development--locality-continuity-and-shadow-continuity: |-
+  example-software-development: |-
     Placement of a fixed-interface constraint beside the edit illustrates Locality Continuity; replacing a later conflicting example with a compatible one illustrates Shadow Continuity.
-  preparing-a-packing-list--locality-concentration-and-weight-concentration: |-
+  example-preparing-a-packing-list: |-
     Reminders near itinerary and checklist steps illustrate Locality Concentration; their coherent repeated support for the jacket requirement illustrates Weight Concentration.
-  writing-an-announcement--shadow-momentum-and-weight-momentum: |-
+  example-writing-an-announcement: |-
     Later promotional or neutral examples establish a direction through Shadow Momentum; the accumulation of their competing or reinforcing support illustrates Weight Momentum.
   preparing-a-survey-report--anchoring: |-
     Distribute anonymity reminders near excerpt selection and reporting so the requirement keeps governing both operations.
@@ -54,4 +63,4 @@ sections:
   organizing-family-photos--consolidation: |-
     Align folder, editing and export guidance around preserving originals rather than editing in place.
   conclusion: |-
-    Three primary, six named compound and three higher-order dimensions describe nine geometric positions, not twelve independent mechanisms.
+    Three primary dimensions, six regional compound dimensions distributed across three shared compound types, and three higher-order dimensions describe conceptual relationships rather than independent mechanisms.
