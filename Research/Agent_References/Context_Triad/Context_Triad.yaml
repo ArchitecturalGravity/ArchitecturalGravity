@@ -5,7 +5,7 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Context_Triad.md
   url: ../../Context_Triad/Context_Triad.md
-  fingerprint: fnv1a32-168ac44d
+  fingerprint: fnv1a32-d77563f2
 section_aliases:
   paper-context-triad: context-triad
 sections:
@@ -64,6 +64,6 @@ sections:
   conclusion: |-
     Measure influence through position–response profiles, semantic-continuation contrasts, and support–response contrasts, separately and in combination.
   research-atlas: |-
-    The Atlas maps prior research and engineering practices to primary and derived constructs; map associations are not independent validation.
+    The [canonical Research Atlas JSON](https://huggingface.co/spaces/ArchitecturalGravity/Contextual-Behavior-Research/resolve/main/assets/research-atlas-points.json) maps prior research and engineering practices to primary and derived constructs; map associations are not independent validation. The [interactive Atlas](https://architecturalgravity-contextual-behavior-research.hf.space/#triad-atlas) renders that dataset.
   related-papers: |-
     Related work connects the illustrative model and extended constructs to representation, efficiency, capacity, and operational leverage.
