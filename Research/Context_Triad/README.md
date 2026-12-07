@@ -21,7 +21,7 @@ The Context Triad is a research framework for examining how the placement, subse
 | Document | Role |
 | --- | --- |
 | [Extended Context Triad](./Extended_Context_Triad.md#paper-extended-context-triad) | Develops six regional compound dimensions and three higher-order dimensions from the primary dimensions: Locality Continuity, Locality Concentration, Shadow Continuity, Shadow Momentum, Weight Concentration, Weight Momentum, Anchoring, Trajectory, and Consolidation |
-| [Context Triad Research Atlas](./Research_Atlas.md#context-triad-research-atlas) | Maps established external research and engineering practices onto the primary and proposed derived constructs, distinguishing direct factor research, related evidence, and applied engineering |
+| [Context Triad Research Atlas](https://architecturalgravity-contextual-behavior-research.hf.space/#triad-atlas) | Maps established external research and engineering practices onto the primary and proposed derived constructs, distinguishing direct factor research, related evidence, and applied engineering |
 
 ## Interactive Model
 
