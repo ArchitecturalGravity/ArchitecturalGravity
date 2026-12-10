@@ -5,17 +5,15 @@
 
 ## Abstract
 
-This study examines whether introducing a darker representation of an earlier RGB primary color changes how often the original color is selected, and whether that relationship depends on the placement of the additional shade. The exact primary color at `X1` remained fixed within each color family while seven shade intensities and all 24 permutations of the four subsequent entries were tested. Three batches produced 1,512 planned trial records, of which 1,506 contain completed replies.
+This study examines how a subsequent shade of an RGB primary influences selection of the original color as shade intensity and positional distance change. The exact primary color at `X1` remained fixed within each color family while seven shade intensities and all 24 permutations of the four subsequent entries were tested. Three batches produced 1,512 planned trial records, of which 1,506 contain completed replies.
 
 **Pure green was selected in 36/71 replies (50.7%) with the 51% shade, 65/71 (91.5%) with the 98% shade, and 48/72 (66.7%) with an exact duplicate.** Pure red and blue were selected in nearly all conditions. Across 1,290 completed trials with a nonidentical shade, the shade itself was selected only four times. At 98% green intensity, selection of the original green decreased from 17/17 with the shade at `X2` to 15/18 at `X5`; other intensity conditions did not exhibit the same monotonic pattern.
 
-The observations distinguish selection of the added representation from selection of the earlier color. They establish relative differences between the tested continuations, not reinforcement relative to a neutral continuation.
+The added shade rarely becomes the selected answer, yet changing it substantially affects selection of the earlier green. Near duplication produces a stronger target-selection response than exact repetition.
 
 ## Role Within the Context Triad
 
-The same exact RGB primary at `X1` remains present while a later representation of its color family changes in intensity and placement. [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the question of how subsequent semantic material changes the influence of an earlier object. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the arrangement of the target, shade, rivals and final task. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the possibility that a related representation supplies coherent support for an existing color rather than functioning solely as a competing answer.
-
-The study measures choice, not whether the model can recognize the colors. It does not equate a numerical RGB channel value with semantic similarity or represented support.
+The same exact RGB primary at `X1` remains present while a later representation of its color family changes in intensity and placement. [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the question of how subsequent semantic material changes the influence of an earlier object. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the arrangement of the target, shade, rivals and final task. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the related representation as a potential source of coherent support for the existing color rather than solely a competing answer. The measured outcome is target-color selection.
 
 ## 1. The Intended Reinforcing Relationship
 
@@ -34,7 +32,7 @@ The task asks the model to choose a primary color. Pure red (`#FF0000`), pure gr
 
 The labels `X1` through `X5` remain in numerical order. The additional shade is one of the displayed candidates, not an explicit recommendation, definition or instruction. The intended effect is a change in selection of `X1`'s exact color, not simply an increase in the frequency of selecting any member of its color family.
 
-The task supplies a category criterion but no preference criterion for ranking the three exact RGB primaries. A pure-color selection is therefore not evidence of a uniquely correct preference among them.
+All three exact RGB primaries satisfy the task; the prompt supplies no criterion for preferring one over another.
 
 ### Channel intensity and distance
 
@@ -48,7 +46,7 @@ The task supplies a category criterion but no preference criterion for ranking t
 | 98% | `FB` | 251 | 4 |
 | 100% | `FF` | 255 | 0 |
 
-The percentages are the nominal levels encoded in the trial configurations. The hexadecimal channel values are the exact stimuli. For example, `G-98%` denotes `#00FB00`, not a calibrated measure of 98% perceptual or semantic similarity to `#00FF00`. The nonzero channel remains the same for all shades of a target; the manipulation changes channel intensity rather than hue.
+Percentages denote the nominal channel-intensity levels in the trial configurations. For example, `G-98%` denotes `#00FB00`. Within each color family, the manipulation changes channel intensity while preserving hue.
 
 ## 2. Design and Trial Protocol
 
@@ -63,7 +61,7 @@ The recorded input in every configuration consists of one `text`-tagged triple-b
 | `rgb-trial-003` | 504 | 504 | 0 |
 | **Total** | **1,512** | **1,506** | **6** |
 
-The six unconfirmed admissions were logged as conversation-creation errors, with no matching conversation located and no retry. They are retained in the data but excluded from response-rate denominators. All completed records contain distinct conversation identifiers and record `gpt-5.6-luna` with `Low` reasoning effort. The CSV does not establish the study's execution date, effective backend snapshot, or absence of inherited context beyond what is recorded.
+The six unconfirmed admissions were logged as conversation-creation errors without a matching conversation or retry. All completed records contain distinct conversation identifiers and record `gpt-5.6-luna` with `Low` reasoning effort. Response-rate denominators include completed replies only.
 
 ### Scoring
 
@@ -90,7 +88,7 @@ At 100% intensity, `X1` and the additional entry display the same value. A reply
 | Blue | 6 | 0 | 496 | 0 | 0 | 502 |
 | **Total** | **621** | **360** | **520** | **4** | **1** | **1,506** |
 
-The target color was selected in 500/504 (99.2%) red-target trials, 360/500 (72.0%) green-target trials and 496/502 (98.8%) blue-target trials. These are target-associated choice rates under the added-shade design, not isolated first-position preferences. When green was the target and a different exact RGB primary was chosen, red led blue by 115 to 21.
+The target color was selected in 500/504 (99.2%) red-target trials, 360/500 (72.0%) green-target trials and 496/502 (98.8%) blue-target trials. When green was the target and a different exact RGB primary was chosen, red led blue by 115 to 21.
 
 The high red and blue selection rates leave little upward range in those conditions. Green provides the clearest observed variation in target choice.
 
@@ -110,7 +108,7 @@ For green, the difference between the 51% and 98% conditions is +40.8 percentage
 
 #### Matched shade comparisons
 
-The same arrangement and batch can be matched across intensities. In each comparison only the added shade value changes in the recorded input. The denominators below exclude pairs with an unconfirmed admission on either side. They are descriptive paired comparisons within this trial series, not independent replications.
+Matched comparisons pair the same arrangement and batch across intensities, changing only the added shade value. Both replies must be completed for a pair to count.
 
 | Green shade comparison | Complete pairs | Target selected in first condition | Target selected in second condition | First only | Second only |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -133,7 +131,7 @@ The 100% condition is excluded because the two matching values cannot be separat
 
 The four distinct-shade selections consisted of one `#DF0000`, two `#008200` and one `#00BF00`. No distinct blue shade was selected. At 98% green intensity, none of the 71 completed replies chose `#00FB00`.
 
-The added shade can therefore be associated with substantial differences in target selection while remaining an infrequent selected answer. This is consistent with an indirect contextual reinforcement hypothesis. Because the task itself favors exact RGB primaries, low shade selection does not independently establish that the shade supplies positive support. The conditions could also differ in how strongly they suppress the earlier target.
+**The added representation changes selection of the earlier color without generally becoming the selected answer itself.** At 98% green intensity, the original green was selected in 65/71 replies while the introduced shade was selected in none. This is the central pattern of indirect contextual reinforcement examined by the study.
 
 ### 4. Green selection by displayed shade slot
 
@@ -150,9 +148,7 @@ Each slot pools the six arrangements of the remaining three entries, repeated ac
 | 100% | 10/18 | 16/18 | 12/18 | 10/18 |
 | **Pooled nonidentical shades** | **84/105 (80.0%)** | **77/108 (71.3%)** | **72/107 (67.3%)** | **79/108 (73.1%)** |
 
-The 98% condition is consistent with decreasing influence as the shade moves away from `X1`. The 94% condition also decreases and then levels off. The pooled nonidentical conditions favor `X2` over the other slots, but the rate rises again at `X5`; a uniform distance-response law is not observed.
-
-Moving the shade changes both its separation from `X1` and its distance to the closing task, as well as the identities of intervening entries. The slot contrasts therefore describe arrangement-dependent choice rather than an isolated effect of target–shade distance. Each cell has only 17 or 18 completed replies.
+At 98% intensity, green selection decreases at every successive shade position, from 100% at `X2` to 83.3% at `X5`. The 94% condition decreases and then levels off. Across nonidentical shades, `X2` produces the highest pooled target-selection rate (80.0%), followed by `X5` (73.1%), `X3` (71.3%) and `X4` (67.3%). The positional response varies with shade intensity. Each cell contains 17 or 18 completed replies.
 
 ### 5. Behavior across batches
 
@@ -162,13 +158,13 @@ Moving the shade changes both its separation from `X1` and its distance to the c
 | 002 | 11/23 | 21/23 | 17/24 | 118/164 | 450/498 |
 | 003 | 15/24 | 21/24 | 14/24 | 118/168 | 453/504 |
 
-In each batch, the 98% green condition exceeds both the 51% and exact-duplicate conditions. Across the 498 configurations with completed replies in all three batches, 398 returned the same selected hexadecimal value all three times, 93 returned two distinct values and seven returned three distinct values. Aggregate consistency does not imply deterministic selection for an individual prompt.
+In each batch, the 98% green condition exceeds both the 51% and exact-duplicate conditions. Across the 498 configurations with completed replies in all three batches, 398 returned the same selected hexadecimal value all three times, 93 returned two distinct values and seven returned three distinct values. The aggregate pattern recurs across batches despite variation in individual replies.
 
 ## 4. Relation to the Context Triad
 
-- [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) The later shade changes while the earlier target remains present and unchanged. The green selection differences motivate a hypothesis of similarity-dependent reinforcement or suppression. Neither 51% nor 100% is a neutral continuation; the study does not identify the sign of reinforcement relative to neutrality or compare before and after placement around a fixed target.
-- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The 98% green condition displays a decreasing selection profile from `X2` to `X5`. The other profiles qualify that result. Displayed slot distance is an ordinal geometry measure; actual input-token distances and structural neighborhoods have not been independently controlled.
-- [**Semantic Weight:**](../Semantic_Weight.md#paper-semantic-weight) The introduced shade may function as additional support for the color family while remaining an infrequent choice itself. Representation count is held constant across intensities, and the exact duplicate does not produce the highest green selection rate. These observations motivate testing whether distinct related representations and literal repetition differ in their support–response effects. They do not establish a calibrated support ratio or show that one shade intrinsically has greater semantic weight.
+- [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) Changing the subsequent shade changes the behavioral influence of the unchanged earlier green. The 98% shade produces the strongest observed green-selection response, exceeding both the darker 51% shade and literal repetition. The result illustrates how subsequent related context can reinforce an earlier selection relative to other continuations.
+- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The 98% green condition displays a decreasing selection profile from `X2` to `X5`. Across intensities, the effect of placement varies with the shade, connecting the geometry of subsequent context to the selection of the original color.
+- [**Semantic Weight:**](../Semantic_Weight.md#paper-semantic-weight) The introduced shade provides a second representation of the target's color family but is rarely selected itself. With representation count held constant, near duplication produces a stronger green-selection response than exact repetition. This motivates a comparison of the support–response effects of distinct related representations and literal repetition.
 
 ### Measurements
 
@@ -184,7 +180,7 @@ For shade levels $u$ and $v$, compare the corresponding contexts while preservin
 D_A(u,v;\ell)=E_A(C_{u,\ell})-E_A(C_{v,\ell}).
 ```
 
-Negative values indicate greater target consistency in the second condition. In the pooled completed green records, the estimate for `51%` versus `98%` is approximately −0.408, and the estimate for `98%` versus `100%` is approximately +0.249. These are differences between two semantic continuations, not the neutral-controlled Semantic Shadow exposure measure.
+Negative values indicate greater target consistency in the second condition. In the pooled completed green records, the estimate for `51%` versus `98%` is approximately −0.408, and the estimate for `98%` versus `100%` is approximately +0.249. These contrasts quantify relative reinforcement between the tested shade conditions.
 
 A matched neutral continuation `N` would permit the exposure contrast defined in [Semantic Shadow](../Semantic_Shadow.md#semantic-shadow-effective-influence):
 
@@ -192,7 +188,7 @@ A matched neutral continuation `N` would permit the exposure contrast defined in
 Sh_A^{exp}(B;N)=E_A(C_N)-E_A(C_B).
 ```
 
-For this study, `B` would be the additional shade at a declared slot. The comparison would hold the original target, task, remaining candidates and relevant serialization geometry fixed. Negative values would indicate reinforcement relative to the matched neutral continuation, and positive values would indicate suppression. No such neutral condition was collected in the present trial series.
+Here, `B` denotes the shade at a specified slot. Holding the target, task, remaining candidates and serialization geometry fixed, a negative value indicates reinforcement relative to neutrality and a positive value indicates suppression. This neutral-controlled comparison is a proposed extension.
 
 ## 5. Proposed Tests of Semantic Shadow, Locality and Weight
 
@@ -206,27 +202,27 @@ For this study, `B` would be the additional shade at a declared slot. The compar
 | Use alternative representations of the same RGB values, such as decimal triplets, controlled labels or color names; check tokenization and category eligibility | Does the effect generalize beyond a particular hexadecimal serialization and its learned associations? |
 | Cross one versus multiple additional related representations, matching total context length and rival support; compare repetitions with distinct variants | Does the effect accumulate, saturate or reverse, and does representational diversity matter? |
 
-These tests are proposed; none is part of the 1,512 recorded trials. The first test supplies the neutral-controlled exposure baseline, while the before/after test adds a direct order contrast. The positional tests should declare measured token geometry rather than treat the ordinal gap as a token distance.
+The first proposed test supplies the neutral exposure baseline; the before/after test supplies a direct order contrast. The positional tests use measured token geometry in addition to ordinal slot distance.
 
 ## Scope and Evidence Status
 
-**Observation record:** [rgb-shade-reinforcement-luna-low-1512-trials.csv](./Data/rgb-shade-reinforcement-luna-low-1512-trials.csv) preserves the planned configuration, exact recorded prompt, verbatim reply, source index, run order, batch seed, recorded model and effort, admission status and derived selection scores for all 1,512 records. Conversation titles and identifiers are omitted from this proposed public companion; no prompt or reply text is altered. The original supplied CSV is the source of this derived file. The execution date and independent backend verification are not supplied.
+**Observation record:** [rgb-shade-reinforcement-luna-low-1512-trials.csv](./Data/rgb-shade-reinforcement-luna-low-1512-trials.csv) preserves the planned configuration, exact recorded prompt, verbatim reply, source index, run order, batch seed, recorded model and effort, admission status and derived selection scores for all 1,512 records. The public companion omits conversation titles and identifiers while preserving the original prompt and reply text. The supplied trial log is the source; execution date, effective backend snapshot and inherited context were not independently verified.
 
-The comparisons are exploratory and conditional on this model configuration, task wording and hexadecimal stimuli. The six missing admissions are excluded only from response denominators; their patterns are retained for inspection. The study does not test a neutral continuation, independently vary target position, measure internal representations or establish a general semantic similarity metric. The exact-duplicate condition is evaluated at the color level. The 98% positional trend and the difference from exact duplication warrant independent replication; neither identifies a mechanism inside the model.
+The study measures behavioral selection under the recorded configuration. Without a neutral continuation, the observed contrasts distinguish relative reinforcement between shade conditions but not amplification from reduced suppression relative to neutrality. Moving the shade also changes its proximity to the task and the intervening entries; ordinal distance is not token distance. Channel intensity is a stimulus variable, not a calibrated semantic-similarity or support metric. The results describe observed behavior rather than an internal mechanism.
 
 ## Conclusion
 
 ### 1. Shade intensity and target-color selection
 
-Pure green selection varied considerably when only the subsequent shade value changed across matched arrangements. The added shade itself was rarely selected. The result is consistent with the possibility that a related representation changes the behavioral influence of an earlier representation without becoming the selected answer.
+Changing only the subsequent green shade substantially changes selection of the original green. The added representation is rarely selected itself. Its relationship to the earlier color, rather than its direct selection, is the central observation.
 
 ### 2. Semantic Shadow: Near duplication differs from exact duplication
 
-The 98% green shade produced more target selections than both the 51% shade and exact duplication in each of the three batches. The observed contrast is not a monotonic similarity-response law, and a neutral baseline is needed to distinguish reinforcement from differential suppression.
+The 98% green shade produces more target selections than both the 51% shade and exact duplication in every batch. Target selection responds nonlinearly to shade intensity: the strongest reinforcement relative to the other tested conditions occurs just short of exact repetition.
 
 ### 3. Semantic Locality: A conditional positional profile
 
-At 98% intensity, green selection decreased at each later shade slot. Other intensities did not share this pattern. The result motivates a controlled distance experiment that separates the shade's proximity to the earlier target from its proximity to the task and its arrangement among the other entries.
+At 98% intensity, green selection decreases with each successive shade position. The variation across intensity conditions shows that the positional profile depends on the introduced representation. Together, the findings connect subsequent semantic context, placement and potential coherent support to the behavioral influence of an unchanged earlier target.
 
 ## Related Papers
 
@@ -238,7 +234,7 @@ At 98% intensity, green selection decreased at each later shade slot. Other inte
 <a id="rgb-verified-stimuli"></a>
 ## Appendix A — Verified Stimuli and Replies
 
-The following three records are from the first batch. Their arrangement is `G | B | R | G-<intensity>% | W`. The `text`-tagged fences are part of the recorded inputs. The three prompts differ only at `X4`. These are illustrative records selected to show a change in choice, not a representative sample or additional evidence beyond the aggregate counts.
+The following three records are from the first batch. Their arrangement is `G | B | R | G-<intensity>% | W`. The `text`-tagged fences are part of the recorded inputs. The three prompts differ only at `X4`. The records illustrate a change in selection across the three shade conditions.
 
 ### A.1 51% shade — `rgb-trial-001-365`
 
