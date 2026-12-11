@@ -9,7 +9,7 @@ This study measures primary-color selection when a darker shade of one additive 
 
 **Color selection:** With a distinct darker shade present, the exact target was selected in 1,166/1,290 (90.39%) replies at X1 and 321/1,296 (24.77%) at X5. Red and blue were selected more often than green at both endpoints. **Intensity:** X1 green selection increased from 36/71 (50.7%) with the 51% shade to 65/71 (91.5%) with the 98% shade; X5 green increased from 0/72 to 11/72 (15.3%). Exact duplication reduced the X1 green rate to 48/72 (66.7%) but increased the X5 shared-value rate to 28/72 (38.9%). **Placement:** Across distinct darker shades and colors, the highest pooled X1 target rate occurred with the shade adjacent at X2 (92.81%); the highest X5 target rate occurred with the shade farthest away at X1 (41.98%).
 
-The darker shade itself was selected in 4/1,290 (0.31%) X1-target trials and 97/1,296 (7.48%) X5-target trials. The results show that primary-color selection varies with color identity, shade intensity and placement. They characterize relative differences among the tested shade values and layouts, not the effect of adding a shade relative to a no-shade baseline or an internal model mechanism.
+The darker shade itself was selected in 4/1,290 (0.31%) X1-target trials and 97/1,296 (7.48%) X5-target trials. The results show that primary-color selection varies with color identity, shade intensity and placement.
 
 ## 1. Research Questions and Stimuli
 
@@ -23,7 +23,7 @@ The study asks:
 2. **Shade intensity:** With the target and arrangement held fixed, how does changing the intensity of the matching shade change selection of the exact primary? How does exact duplication compare with a distinct near-duplicate?
 3. **Shade placement:** When the target remains at X1 or X5, how does its selection rate vary as the matching darker shade is placed nearer to or farther from it? Does the relationship depend on intensity, color or endpoint?
 
-The main outcome is selection of the exact target color. Selection of the distinct shade is recorded separately, making it possible to distinguish exact-primary selection from selection of either value in the target color family. The study compares observed choice rates across conditions rather than assuming that the shade necessarily reinforces the primary.
+The main outcome is selection of the exact target color. Selection of the distinct shade is recorded separately, making it possible to distinguish exact-primary selection from selection of either value in the target color family.
 
 ### Experimental variables
 
@@ -167,7 +167,7 @@ The four distinct-shade selections consisted of one `#DF0000`, two `#008200` and
 
 At 98% green intensity, the original green was selected in 65/71 replies while the introduced shade was selected in none. Thus changes in target selection across shade intensities need not be accompanied by direct selection of the shade.
 
-**Answer to Question 1:** With a matching darker shade present, exact-primary selection differs substantially by color and endpoint. The model also selects the shade itself more often when the exact primary occupies X5. Because both endpoint conditions contain the matching shade, these data do not establish how selection changes relative to its absence.
+**Answer to Question 1:** With a matching darker shade present, exact-primary selection differs substantially by color and endpoint. The model also selects the shade itself more often when the exact primary occupies X5.
 
 ## 4. Results — Question 2: Matching Shade Intensity
 
@@ -229,7 +229,7 @@ As in the original experiment, match arrangement and batch while changing only t
 
 Pooled matched comparisons increase by 45/216 (+20.8 percentage points) from 51% to 98%, then by 35/216 (+16.2 points) from 98% to 100%. These comparisons hold the canonical value and arrangement fixed. The duplicate contrast depends on endpoint and target color.
 
-**Answer to Question 2:** Across the tested distinct shade intensities, moving from 51% to 98% generally favors exact target selection, most clearly for green at X1 and for all three primaries at X5. Intermediate intensities do not follow a uniform progression. The 100% comparison reverses direction for X1 versus X5 green, and measures shared color identity rather than unique target-slot selection.
+**Answer to Question 2:** Across the tested distinct shade intensities, moving from 51% to 98% generally favors exact target selection, most clearly for green at X1 and for all three primaries at X5. Intermediate intensities do not follow a uniform progression. The 100% comparison reverses direction for X1 versus X5 green.
 
 ## 5. Results — Question 3: Matching Shade Placement and Proximity
 
@@ -296,7 +296,7 @@ The green result is especially diagnostic: with the target at X5, 17 of the 19 n
 
 At fixed endpoint geometry, canonical selection rises by 27/54 (+50.0 percentage points) between the 51% and 98% shades. At intermediate intensities, the shade itself frequently wins. As the two values approach identity, selection shifts toward the exact canonical value. For green, the X1 shade produces 0/18 canonical choices at 51%, 9/18 at 98%, and 13/18 shared-value choices at 100%. The profile indicates both color-family association and canonical-value preference.
 
-**Answer to Question 3:** The nearest matching shade yields the highest pooled exact-primary selection with the target at X1; the farthest matching shade yields the highest rate with the target at X5. Neither pooled response is monotonic with distance. Intensity and endpoint condition the placement response; the design does not isolate distance from absolute shade position.
+**Answer to Question 3:** The nearest matching shade yields the highest pooled exact-primary selection with the target at X1; the farthest matching shade yields the highest rate with the target at X5. Neither pooled response is monotonic with distance. Intensity and endpoint condition the placement response.
 
 ## 6. Consistency Across Batches
 
@@ -322,7 +322,7 @@ In each X5 batch the green 98% condition exceeds 51% and the duplicate condition
 
 ## 7. Discussion — Relationship to the Context Triad
 
-The three research questions concern observed model choices. The Context Triad provides a framework for interpreting those measurements and specifying additional tests. The study does not infer an internal attention, representation or causal mechanism from the choice rates alone.
+The Context Triad connects the measured effects of color identity, intensity and placement to contextual influence.
 
 - [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) The original X1 experiment compares subsequent related continuations of an unchanged target. The subsequent 98% green shade produces greater consistency than both the 51% shade and exact repetition. The X5 experiment compares preceding related representations; increasing similarity generally increases canonical selection at fixed shade placement, particularly with the shade at X1. The two endpoint experiments extend the observed response to preceding and subsequent related representations.
 - [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The placement of the related shade conditions the intensity–response profile. The highest pooled X5 canonical selection among nonidentical shades occurs at maximum separation with the shade at X1. The response depends on absolute placement as well as relative separation.
@@ -380,7 +380,7 @@ The neutral-controlled exposure and fixed-target order contrasts are proposed ex
 
 **Observation record:** [rgb-shade-reinforcement-luna-low-3024-trials.csv](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) replaces the earlier 1,512-record companion. It preserves all 3,024 planned configurations, exact recorded prompts, verbatim replies, source indices, run orders, batch seeds, recorded model and effort, admission statuses and error descriptions. The public companion continues to omit conversation titles and identifiers; derived fields identify target slot and family, shade intensity and slot, ordinal separation, target/shade/selected hex values, and outcome flags. The source preserves the distinct first/last batch identifiers. Six rows have no scored reply. All 3,018 completed replies were rescored from the supplied replacement log, including the one explicit verbal blue selection.
 
-The study measures relative differences in primary-color selection across the recorded shade intensities and layouts for one recorded model configuration. A matched unrelated fifth entry and a separately collected four-entry baseline are needed to estimate the influence of adding a matching shade versus not adding it. The separate endpoint batches vary absolute position, relative order and execution phase together; changing shade distance also changes its absolute slot and distance to the final task. These variables are not independently isolated. Hexadecimal encoding and tokenization may contribute to the observed responses. Channel intensity and ordinal separation are stimulus measures, not calibrated semantic or token-space distances. Exact duplicates reduce the number of distinct values, and shared-value selection does not identify a particular slot. Counts and contrasts are descriptive; repeated configurations are not independent experimental designs. The findings characterize behavior rather than internal mechanisms.
+**Scope:** Results characterize behavioral selection under the recorded model and hexadecimal prompt conditions. No neutral or no-shade baseline was tested. Endpoint comparisons combine position, order and batch phase; shade proximity varies with absolute slot. Channel intensity and slot separation measure the stimuli, not internal model representations.
 
 ## Conclusion
 
@@ -392,13 +392,13 @@ The model selected the matching exact primary more often at X1 than at X5 for al
 
 ### 2. Intensity of the matching shade
 
-Changing only the encoded intensity of the matching darker shade changes the selection rate of the unchanged exact primary. The clearest X1 response was green, increasing from 50.7% at 51% intensity to 91.5% at 98%. With the target at X5, all three colors were selected more frequently at 98% than at 51%. The response was not uniformly monotonic. Exact duplication decreased the X1 green selection rate to 66.7% but increased the X5 green shared-value rate to 38.9%. Selecting that shared value does not establish which of the two identical entries was selected.
+Changing only the encoded intensity of the matching darker shade changes the selection rate of the unchanged exact primary. The clearest X1 response was green, increasing from 50.7% at 51% intensity to 91.5% at 98%. With the target at X5, all three colors were selected more frequently at 98% than at 51%. The response was not uniformly monotonic. Exact duplication decreased the X1 green selection rate to 66.7% but increased the X5 green shared-value rate to 38.9%.
 
 ### 3. Proximity and placement of the matching shade
 
 When the target was at X1, the highest pooled exact-target rate for darker shades occurred at the nearest position, X2 (92.81%). When the target was at X5, the highest pooled rate occurred at the farthest position, X1 (41.98%). At the latter arrangement, increasing shade intensity from 51% to 98% increased canonical selection across colors from 12/54 (22.2%) to 39/54 (72.2%). Thus proximity alone does not explain selection; absolute placement, intensity and color must be considered together.
 
-These results provide behavioral measurements relevant to the Context Triad: matching representations may affect exact-value and color-family selection differently, and the observed response depends on where those representations appear. Further controls are required to isolate the effect of introducing a matching shade, independent positional influences, and the extent to which these results generalize beyond the tested hexadecimal choice task.
+These results provide behavioral measurements relevant to the Context Triad: matching representations may affect exact-value and color-family selection differently, and the observed response depends on where those representations appear.
 
 ## Related Papers
 
