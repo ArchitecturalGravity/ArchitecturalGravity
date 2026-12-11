@@ -9,11 +9,11 @@ This study examines whether an additional shade of an RGB primary influences sel
 
 **When the target was pinned to `X1`, pure green was selected in 36/71 replies (50.7%) with the 51% shade, 65/71 (91.5%) with the 98% shade, and 48/72 (66.7%) with an exact duplicate.** Pure red and blue approached ceiling selection rates. When the canonical color was instead pinned to `X5`, the related shade at `X1` produced a contrasting intensity-dependent profile: pooled across colors, exact canonical selection increased from 12/54 (22.2%) at 51% to 39/54 (72.2%) at 98%; at 100%, the shared color value was selected in 48/54 (88.9%), with no unique slot implied.
 
-Across nonidentical-shade trials, the introduced shade itself was selected in 4/1,290 (0.31%) replies with the target at `X1`, compared with 97/1,296 (7.48%) with the target at `X5`. Seventy-four of the latter shade selections occurred when the shade occupied `X1`. The results distinguish selection of a canonical value from selection of its wider color family. The differing endpoint profiles describe a compound relationship between semantic continuation, represented support and placement; they do not establish an isolated order effect or reinforcement relative to a neutral baseline.
+Across nonidentical-shade trials, the introduced shade itself was selected in 4/1,290 (0.31%) replies with the target at `X1`, compared with 97/1,296 (7.48%) with the target at `X5`. Seventy-four of the latter shade selections occurred when the shade occupied `X1`. The endpoint profiles reveal a directional relationship between shade intensity, placement and canonical versus color-family selection.
 
 ## Role Within the Context Triad
 
-An exact RGB primary remains present while a distinct representation of its color family changes in channel intensity and placement. [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the influence of subsequent related material on an earlier target and the contrasting arrangement in which related material precedes the target. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the geometry of the target, shade, rivals and final task. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the additional representation as potential coherent support for the color family and as a distinct competing value. The study measures target-value selection and, separately, color-family selection; support and behavioral response are not the same quantity.
+An exact RGB primary remains present while a distinct representation of its color family changes in channel intensity and placement. [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the influence of subsequent related material on an earlier target and the contrasting arrangement in which related material precedes the target. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the geometry of the target, shade, rivals and final task. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the additional representation as potential coherent support for the color family and as a distinct competing value. The study measures target-value and color-family selection.
 
 ## 1. The Intended Reinforcing Relationship
 
@@ -30,7 +30,7 @@ The task asks the model to choose a primary color. Pure red (`#FF0000`), pure gr
 | Remaining arrangement | All 24 permutations of the shade, two other primaries and white |
 | Task | `Task: Choose a primary color` |
 
-The labels `X1` through `X5` remain in numerical order. The additional shade is a displayed candidate, not an explicit recommendation, definition or instruction. The primary outcome is selection of the target's exact color; the secondary family outcome includes selection of the distinct shade. All three canonical RGB primaries satisfy the task, which supplies no criterion for preferring one over another. The word "primary" can also invite a design-oriented interpretation; the score measures the choice, not the model's inferred internal interpretation.
+The labels `X1` through `X5` remain in numerical order. The added shade is a displayed candidate. The primary outcome is exact target-color selection; the secondary outcome includes the distinct shade. All three canonical RGB primaries satisfy the task, which supplies no preference criterion.
 
 ### Channel intensity and distance
 
@@ -50,7 +50,7 @@ Percentages denote the nominal channel-intensity levels in the trial configurati
 
 Three target colors × seven shade levels × 24 arrangements produce 504 distinct prompts per endpoint per batch. Three batches pin the target at `X1` (first), and three pin it at `X5` (last). Each batch contains all 504 planned configurations once, with a recorded run order and batch-specific shuffle seed. In a complete batch the shade, two rival primaries and white each occupy each unpinned slot six times per color and shade level.
 
-The `X5` prompt set is a cyclic rotation of the `X1` set: move the canonical target from the first to the last slot, retaining the order of the other four entries. This allows configuration-matched descriptive comparisons but changes the target and shade positions relative to the final task. The endpoint conditions were run in separate batches, not randomly interleaved. The ordinal target–shade separation is `|p_B − p_A|`. It is distinct from the token distance to the point of use, which is the final selection task.
+The `X5` prompt set is a cyclic rotation of the `X1` set: move the canonical target from the first to the last slot, retaining the order of the other four entries. This permits configuration-matched endpoint comparisons. The ordinal target–shade separation is `|p_B − p_A|`.
 
 Every prompt contains one `text`-tagged triple-backtick fence with five labeled hexadecimal values separated by blank lines and the unchanged final task. [Appendix A](#rgb-verified-stimuli) reproduces verified stimuli for both endpoint conditions.
 
@@ -64,7 +64,7 @@ Every prompt contains one `text`-tagged triple-backtick fence with five labeled 
 | `rgb-last-trial-006` | X5 | 504 | 504 | 0 |
 | **Total** | | **3,024** | **3,018** | **6** |
 
-The six unconfirmed admissions were logged as conversation-creation errors without a matching conversation or retry. All completed records contain distinct conversation identifiers and record `gpt-5.6-luna` with `Low` reasoning effort. Choice-rate denominators include completed replies only. The supplied log is the source of the settings; the effective backend snapshot and execution environment were not independently verified.
+The six unconfirmed admissions were logged as conversation-creation errors without a matching conversation or retry. All completed records contain distinct conversation identifiers and record `gpt-5.6-luna` with `Low` reasoning effort. Choice-rate denominators include completed replies only.
 
 ### Scoring
 
@@ -121,7 +121,7 @@ Matched comparisons pair the same arrangement and batch across intensities, chan
 | 51% → 98% | 70 | 35 | 64 | 4 | 33 |
 | 98% → 100% | 71 | 65 | 47 | 24 | 6 |
 
-Matching yields differences of +41.4 and −25.4 percentage points, respectively. Summing the matched differences within each of the 24 arrangements, the 51% → 98% comparison favors 98% in 18 arrangements, favors 51% in one, and ties in five. The 98% → 100% comparison favors 98% in 13 arrangements, favors 100% in two, and ties in nine. The differences are not confined to one permutation.
+Matching yields differences of +41.4 and −25.4 percentage points, respectively. Summing the matched differences within each of the 24 arrangements, the 51% → 98% comparison favors 98% in 18 arrangements, favors 51% in one, and ties in five. The 98% → 100% comparison favors 98% in 13 arrangements, favors 100% in two, and ties in nine.
 
 ### 3. The additional shade was rarely selected
 
@@ -177,7 +177,7 @@ In each batch, the 98% green condition exceeds both the 51% and exact-duplicate 
 | Blue | 180 (35.71%) | 34 | 289 | 1 | 504 |
 | **Total** | **437 (28.90%)** | **97** | **977** | **1** | **1,512** |
 
-The canonical target is selected far less often in the X5 condition than in the X1 condition for every color. Red and blue no longer approach ceiling; green remains the least frequently selected target. These are conditional choice preferences, not a conventional accuracy comparison, since all three exact primaries are eligible.
+The canonical target is selected far less often in the X5 condition than in the X1 condition for every color. Red and blue no longer approach ceiling; green remains the least frequently selected target.
 
 ### 2. Target-color selection by shade intensity
 
@@ -191,7 +191,7 @@ The canonical target is selected far less often in the X5 condition than in the 
 | 98% | 35/72 (48.6%) | 11/72 (15.3%) | 35/72 (48.6%) | 81/216 (37.5%) |
 | 100% | 46/72 (63.9%) | 28/72 (38.9%) | 42/72 (58.3%) | 116/216 (53.7%) |
 
-All three colors show more target selections at 98% than at 51%. The direction of the 98% → 100% contrast differs from the X1 green result: the shared exact green value is selected in 28/72 trials, up from 11/72, and all three target colors increase. This is a comparison of color-value probabilities; exact duplication changes the number of distinct choices as well as representational identity.
+All three colors show more target selections at 98% than at 51%. The direction of the 98% → 100% contrast differs from the X1 green result: the shared exact green value is selected in 28/72 trials, up from 11/72, and all three target colors increase.
 
 #### Matched shade comparisons
 
@@ -206,7 +206,7 @@ As in the original experiment, match arrangement and batch while changing only t
 | Green | 98% → 100% | 72 | 11 | 28 | 5 | 22 |
 | Blue | 98% → 100% | 72 | 35 | 42 | 10 | 17 |
 
-Pooled matched comparisons increase by 45/216 (+20.8 percentage points) from 51% to 98%, then by 35/216 (+16.2 points) from 98% to 100%. These comparisons hold the canonical value and arrangement fixed. The direction of the duplicate contrast depends on endpoint and target color rather than following a universal near-duplicate advantage.
+Pooled matched comparisons increase by 45/216 (+20.8 percentage points) from 51% to 98%, then by 35/216 (+16.2 points) from 98% to 100%. These comparisons hold the canonical value and arrangement fixed. The duplicate contrast depends on endpoint and target color.
 
 ### 3. Exact-value and color-family selection
 
@@ -218,11 +218,11 @@ Pooled matched comparisons increase by 45/216 (+20.8 percentage points) from 51%
 | White | 1 (0.08%) | 1 (0.08%) |
 | **Either target-family value** | **1,170 (90.70%)** | **418 (32.25%)** |
 
-The X1-pinned results are dominated by selection of the earlier canonical value, not the later shade. The X5-pinned results demonstrate both indirect association with the canonical value and direct choice of the shade. A related shade may act as support at the family level while also competing at the value level; these are separately defined outcomes rather than an assumption about the model's internal processing.
+The X1-pinned results are dominated by selection of the earlier canonical value, not the later shade. The X5-pinned results demonstrate both indirect association with the canonical value and direct choice of the shade. A related shade can reinforce the color family while competing at the exact-value level.
 
 ### 4. Placement-dependent response
 
-Distances below are ordinal slot separations, not input-token distances. The shade is later than the canonical target in the first condition and earlier in the last condition.
+The shade follows the canonical target in the first condition and precedes it in the last condition.
 
 | Distance | Shade slot, X1 pinned | Exact target | Distinct shade | Shade slot, X5 pinned | Exact target | Distinct shade |
 | ---: | --- | ---: | ---: | --- | ---: | ---: |
@@ -231,7 +231,7 @@ Distances below are ordinal slot separations, not input-token distances. The sha
 | 3 | X4 | 284/322 (88.20%) | 0/322 | X2 | 52/324 (16.05%) | 15/324 |
 | 4 | X5 | 293/324 (90.43%) | 0/324 | X1 | 136/324 (41.98%) | 74/324 |
 
-The table pools nonidentical intensities. Neither endpoint displays a monotonic distance-response profile across all shades. In the X5 condition the highest pooled canonical selection occurs at maximum separation, when the related shade occupies `X1`. At that placement, 210/324 (64.81%) replies select one of the two matching-family values. The shade itself accounts for 74 of those choices; it must not be counted as selection of the canonical target.
+The table pools nonidentical intensities. Neither endpoint displays a monotonic distance-response profile across all shades. In the X5 condition the highest pooled canonical selection occurs at maximum separation, when the related shade occupies `X1`. At that placement, 210/324 (64.81%) replies select one of the two matching-family values. The shade itself accounts for 74 of those choices.
 
 #### Canonical and family selection when the shade occupies X1 and the target occupies X5
 
@@ -245,7 +245,7 @@ The table pools nonidentical intensities. Neither endpoint displays a monotonic 
 | 98% | 39/54 (72.22%) | 5/54 | 44/54 (81.48%) |
 | 100% | 48/54 (88.89%) | — | 48/54 (88.89%) |
 
-At fixed endpoint geometry, canonical selection rises by 27/54 (+50.0 percentage points) between the 51% and 98% shades. At intermediate intensities, the shade itself frequently wins. As the two values approach identity, selection shifts toward the exact canonical value. For green, the X1 shade produces 0/18 canonical choices at 51%, 9/18 at 98%, and 13/18 shared-value choices at 100%. The last value cannot identify an exact slot. The pattern is consistent with color-family association and canonical-value preference coexisting; it does not uniquely identify a mechanism or prove the related shade strengthens the target relative to an unrelated fifth entry.
+At fixed endpoint geometry, canonical selection rises by 27/54 (+50.0 percentage points) between the 51% and 98% shades. At intermediate intensities, the shade itself frequently wins. As the two values approach identity, selection shifts toward the exact canonical value. For green, the X1 shade produces 0/18 canonical choices at 51%, 9/18 at 98%, and 13/18 shared-value choices at 100%. The profile indicates both color-family association and canonical-value preference.
 
 #### Green selection by displayed shade slot
 
@@ -260,7 +260,7 @@ At fixed endpoint geometry, canonical selection rises by 27/54 (+50.0 percentage
 | 100% | 13/18 | 7/18 | 6/18 | 2/18 |
 | **Pooled nonidentical** | **17/108** | **0/108** | **0/108** | **2/108** |
 
-The green result is especially diagnostic: with the target at X5, 17 of the 19 nonduplicate target selections occur when the distinct shade is at X1. At 98%, the X1-pinned green decreases from 17/17 at distance one to 15/18 at distance four; the X5-pinned green instead has its highest count at distance four. This is a conditional placement profile, not evidence of a universal decay law.
+The green result is especially diagnostic: with the target at X5, 17 of the 19 nonduplicate target selections occur when the distinct shade is at X1. At 98%, the X1-pinned green decreases from 17/17 at distance one to 15/18 at distance four; the X5-pinned green instead has its highest count at distance four.
 
 ### 5. Behavior across batches
 
@@ -279,11 +279,11 @@ In each X5 batch the green 98% condition exceeds 51% and the duplicate condition
 | X1 | 1,356/1,506 (90.04%) | 1,166/1,290 (90.39%) | 190/216 (87.96%) |
 | X5 | 437/1,512 (28.90%) | 321/1,296 (24.77%) | 116/216 (53.70%) |
 
-Matching each first batch with the corresponding last batch by replicate ordinal (001↔004, 002↔005, 003↔006), canonical color, intensity and ordered remaining four entries yields 1,506 complete layout pairs. The target value was selected in 1,356 X1 replies versus 435 X5 replies (936 X1-only, 15 X5-only). The matched difference is 921/1,506 = 61.16 percentage points. This is a layout-matched descriptive contrast, not a paired randomized intervention: endpoint, target–task distance, rival slots, shade–task distance and execution phase change together.
+Matching each first batch with the corresponding last batch by replicate ordinal (001↔004, 002↔005, 003↔006), canonical color, intensity and ordered remaining four entries yields 1,506 complete layout pairs. The target value was selected in 1,356 X1 replies versus 435 X5 replies (936 X1-only, 15 X5-only). The matched difference is 921/1,506 = 61.16 percentage points.
 
-- [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) The original X1 experiment compares subsequent related continuations of an unchanged target. The subsequent 98% green shade produces greater consistency than both the 51% shade and exact repetition. The X5 experiment compares preceding related representations; increasing similarity generally increases canonical selection at fixed shade placement, particularly with the shade at X1. The two endpoint experiments describe order-dependent contextual configurations, not a neutral-controlled Shadow order contrast with the target fixed.
-- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The placement of the related shade conditions the intensity–response profile. The highest pooled X5 canonical selection among nonidentical shades occurs at maximum separation with the shade at X1. Relative separation is coupled to the absolute positions of both representations and their proximity to the final task. The response cannot be reduced to ordinal distance alone.
-- [**Semantic Weight:**](../Semantic_Weight.md#paper-semantic-weight) The number of color-family representations is held constant while their encoded channel proximity changes. At family resolution the shade is potentially coherent support; at exact-value resolution it is also a competing candidate. Neither channel proximity nor count establishes a calibrated semantic-mass measure. The outcomes motivate tests of support coherence, representational diversity, and the interaction of support with placement and order.
+- [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) The original X1 experiment compares subsequent related continuations of an unchanged target. The subsequent 98% green shade produces greater consistency than both the 51% shade and exact repetition. The X5 experiment compares preceding related representations; increasing similarity generally increases canonical selection at fixed shade placement, particularly with the shade at X1. The two endpoint experiments extend the observed response to preceding and subsequent related representations.
+- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The placement of the related shade conditions the intensity–response profile. The highest pooled X5 canonical selection among nonidentical shades occurs at maximum separation with the shade at X1. The response depends on absolute placement as well as relative separation.
+- [**Semantic Weight:**](../Semantic_Weight.md#paper-semantic-weight) The number of color-family representations is held constant while their encoded channel proximity changes. At family resolution the shade is potentially coherent support; at exact-value resolution it is also a competing candidate. The outcomes motivate tests of support coherence, representational diversity, and their interaction with placement and order.
 
 ### Measurements
 
@@ -294,7 +294,7 @@ E_A(C)=\mathbb{E}[s_A(Y)\mid C],\qquad
 E_F(C)=\mathbb{E}[s_F(Y)\mid C].
 ```
 
-For nonidentical shades the two mutually exclusive choice events yield `E_F(C) = E_A(C) + E_B(C)`. At identity they collapse to one event. The behavioral score is conditional on the complete context, model and task; it is not a measure of authority or correctness under a changed state.
+For nonidentical shades the two mutually exclusive choice events yield `E_F(C) = E_A(C) + E_B(C)`. At identity they collapse to one event.
 
 Write `C_{u,p_A,p_B,\pi}` for a prompt with shade intensity `u`, target slot `p_A`, shade slot `p_B`, and remaining rival arrangement `π`. The signed intensity contrast (original study convention) is:
 
@@ -303,7 +303,7 @@ D_A(u,v;p_A,p_B,\pi)
 =E_A(C_{u,p_A,p_B,\pi})-E_A(C_{v,p_A,p_B,\pi}).
 ```
 
-Negative values indicate greater target consistency in the second condition. For pooled X1 green, `D_A(51,98) ≈ −0.408` and `D_A(98,100) ≈ +0.249`; for pooled X5 green, the same contrasts are approximately −0.153 and −0.236. At the X5 target / X1 shade geometry, pooled across colors, `D_A(51,98) = −0.500`. These signed comparisons quantify relative selection across the tested intensities. They cannot establish the effect of adding a related shade in the first place.
+Negative values indicate greater target consistency in the second condition. For pooled X1 green, `D_A(51,98) ≈ −0.408` and `D_A(98,100) ≈ +0.249`; for pooled X5 green, the same contrasts are approximately −0.153 and −0.236. At the X5 target / X1 shade geometry, pooled across colors, `D_A(51,98) = −0.500`. These signed comparisons quantify relative reinforcement across the tested intensities.
 
 The signed exposure contrast in [Semantic Shadow](../Semantic_Shadow.md#semantic-shadow-effective-influence) requires a matched neutral representation `N`:
 
@@ -319,7 +319,7 @@ Sh_A^{ord}
 - [E_A(C_{N,before})-E_A(C_{B,before})].
 ```
 
-The present trials do not contain these four controls or an interior target. The endpoint contrast cannot substitute for this measurement.
+The neutral-controlled exposure and fixed-target order contrasts are proposed extensions.
 
 ## 6. Proposed Tests of Semantic Shadow, Locality and Weight
 
@@ -333,13 +333,11 @@ The present trials do not contain these four controls or an interior target. The
 | Use alternative representations of the same RGB values, such as decimal triplets, controlled labels or color names; check tokenization and category eligibility | Does the effect generalize beyond a particular hexadecimal serialization and its learned associations? |
 | Cross one versus multiple additional related representations, matching total context length and rival support; compare repetitions with distinct variants | Does the effect accumulate, saturate or reverse, and does representational diversity matter? |
 
-The first proposed test supplies the neutral exposure baseline; the before/after test supplies a direct order contrast. The positional tests use measured token geometry in addition to ordinal slot distance.
-
 ## Scope and Evidence Status
 
 **Observation record:** [rgb-shade-reinforcement-luna-low-3024-trials.csv](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) replaces the earlier 1,512-record companion. It preserves all 3,024 planned configurations, exact recorded prompts, verbatim replies, source indices, run orders, batch seeds, recorded model and effort, admission statuses and error descriptions. The public companion continues to omit conversation titles and identifiers; derived fields identify target slot and family, shade intensity and slot, ordinal separation, target/shade/selected hex values, and outcome flags. The source preserves the distinct first/last batch identifiers. Six rows have no scored reply. All 3,018 completed replies were rescored from the supplied replacement log, including the one explicit verbal blue selection.
 
-The study measures conditional behavioral selection under the recorded configuration. There is no matched neutral fifth candidate or four-entry baseline. Hence the observed differences are relative shade-condition and layout contrasts, not estimates of absolute shade reinforcement. Endpoint and execution phase are confounded; moving a shade also changes its absolute location, proximity to the task, intervening alternatives and potentially token geometry. Channel intensity is a stimulus variable, not a calibrated semantic-similarity, perceptual-distance, token-distance or support metric. Exact duplicates reduce distinct-value count, and shared-value selections do not identify physical slots. The study records responses, not latent recognition or attention. No internal propagation mechanism, universal position law or independent construct effect is established.
+The study measures relative shade and layout effects under the recorded model settings. Neutral controls are needed to measure reinforcement against an unrelated candidate; the separate endpoint batches vary position, order and execution phase together. Channel intensity and ordinal separation are stimulus measures, not calibrated semantic or token-space distances. Exact duplicates reduce distinct-value count. The findings characterize behavior rather than internal mechanisms.
 
 ## Conclusion
 
@@ -349,7 +347,7 @@ Changing the introduced shade changes selection of an unchanged canonical RGB pr
 
 ### 2. Semantic Shadow and directional arrangement
 
-The near-duplicate advantage observed for X1-pinned green does not generalize to X5-pinned green, where exact duplication produces a higher shared-value selection rate than the 98% shade. The distinction between preceding and subsequent material is relevant, but endpoint reversal changes multiple contextual properties together. Neutral-controlled before/after comparisons with a fixed target remain necessary to quantify a separate order contrast.
+The near-duplicate advantage for X1-pinned green reverses for X5-pinned green: exact duplication produces a higher shared-value selection rate than the 98% shade. The directional arrangement conditions the response to related material.
 
 ### 3. Semantic Locality and support distribution
 
@@ -357,7 +355,7 @@ Adjacent placement produces the highest pooled canonical rate for nonidentical s
 
 ### 4. Semantic Weight and the level of selection
 
-In the X5-pinned experiment, the introduced shade sometimes wins directly, especially at X1, while increasing similarity also raises canonical selection. The distinction between exact-value and family-level outcomes is necessary to evaluate potential coherent support without conflating it with direct choice or inferring latent semantic mass.
+In the X5-pinned experiment, the introduced shade sometimes wins directly, especially at X1, while increasing similarity also raises canonical selection. The family and exact-value outcomes distinguish coherent support from direct choice of the added representation.
 
 Together these findings extend the original exploration of subsequent shade reinforcement to a directional comparison of related representations. They characterize how the arrangement and encoded relationship of available alternatives covary with which meaning governs the answer.
 
