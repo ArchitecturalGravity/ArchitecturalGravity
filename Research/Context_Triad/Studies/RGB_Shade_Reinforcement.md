@@ -54,9 +54,11 @@ Percentages denote the nominal channel-intensity levels in the trial configurati
 
 ## 2. Design and Trial Protocol
 
-Three target colors × seven shade levels × 24 arrangements produce 504 distinct prompts per endpoint per batch. Three batches pin the target at `X1` (first), and three pin it at `X5` (last). Each batch contains all 504 planned configurations once, with a recorded run order and batch-specific shuffle seed. In a complete batch the shade, two rival primaries and white each occupy each unpinned slot six times per color and shade level.
+Three target colors × seven shade levels × 24 arrangements produce 504 distinct prompts per endpoint per batch. Three batches pin the target at `X1` (first), and three pin it at `X5` (last). Each batch contains all 504 planned configurations once, with a recorded run order and batch-specific shuffle seed. Successive batches were separated by two hours. In a complete batch the shade, two rival primaries and white each occupy each unpinned slot six times per color and shade level.
 
-The `X5` prompt set is a cyclic rotation of the `X1` set: move the canonical target from the first to the last slot, retaining the order of the other four entries. This permits configuration-matched endpoint comparisons. The ordinal target–shade separation is `|p_B − p_A|`.
+The `X5` prompt set is a cyclic rotation of the `X1` set: move the canonical target from the first to the last slot, retaining the order of the other four entries. This permits configuration-matched endpoint comparisons without changing which three exact additive RGB primaries are available. Exhaustive permutation of the four unpinned entries balances their placement within each endpoint in the planned design; six missing admissions produce minor deviations from that balance in the completed X1 trials.
+
+Endpoint placement is the intended manipulation. For a target at slot `p_A` in the five-entry sequence, its ordinal distances from the first and last slots are `p_A − 1` and `5 − p_A`, respectively. The two endpoint configurations therefore place the target at distances `(0, 4)` and `(4, 0)`. They also determine whether the shade follows or precedes the target. These are properties of the tested sequence geometry, rather than independently varied factors. The ordinal target–shade separation is `|p_B − p_A|`.
 
 Every prompt contains one `text`-tagged triple-backtick fence with five labeled hexadecimal values separated by blank lines and the unchanged final task. [Appendix A](#rgb-verified-stimuli) reproduces verified stimuli for both endpoint conditions.
 
@@ -138,6 +140,8 @@ The canonical target is selected far less often in the X5 condition than in the 
 | X5 | 437/1,512 (28.90%) | 321/1,296 (24.77%) | 116/216 (53.70%) |
 
 Matching each first batch with the corresponding last batch by replicate ordinal (001↔004, 002↔005, 003↔006), canonical color, intensity and ordered remaining four entries yields 1,506 complete layout pairs. The target value was selected in 1,356 X1 replies versus 435 X5 replies (936 X1-only, 15 X5-only). The matched difference is 921/1,506 = 61.16 percentage points.
+
+The comparison measures the behavioral response to the specified endpoint relocation across the full set of planned rival arrangements. The relative ordering of the four non-target entries is preserved in each matched pair. The result is an endpoint-conditioned selection contrast, not an estimate of a separate effect of absolute position independent of sequence-boundary distances or target–shade order.
 
 ### 3.4 Exact-primary versus darker-shade and color-family selection
 
@@ -320,12 +324,18 @@ In each batch, the 98% green condition exceeds both the 51% and exact-duplicate 
 
 In each X5 batch the green 98% condition exceeds 51% and the duplicate condition exceeds 98%. Across the 504 configurations with three completed X5 replies, 247 returned the same selected hexadecimal value all three times, 226 returned two distinct values, and 31 returned three distinct values. Aggregate target selection is consistent across batches even though the individual configuration outcomes are less consistent than in the X1 condition (398 of 498 completely repeated configurations yield the same selected value three times).
 
+### 6.3 Temporal repeatability
+
+With two hours between successive batches, overall target-color selection (including the shared-value duplicate condition) ranges from 89.88% to 90.36% across the three X1 batches and from 28.37% to 29.37% across the three X5 batches. The respective within-endpoint ranges are 0.48 and 0.99 percentage points, compared with the 61.16-percentage-point matched endpoint contrast. The green intensity contrasts also recur in the same direction in all three batches at each endpoint.
+
+These results demonstrate aggregate repeatability across temporally separated runs under the recorded model and effort. The endpoint batches were conducted in separate phases rather than interleaved; the observed consistency does not independently rule out an unrecorded phase-specific change, but the batch results provide no affirmative evidence of such a change.
+
 ## 7. Discussion — Relationship to the Context Triad
 
 The Context Triad connects the measured effects of color identity, intensity and placement to contextual influence.
 
 - [**Semantic Shadow:**](../Semantic_Shadow.md#paper-semantic-shadow) The original X1 experiment compares subsequent related continuations of an unchanged target. The subsequent 98% green shade produces greater consistency than both the 51% shade and exact repetition. The X5 experiment compares preceding related representations; increasing similarity generally increases canonical selection at fixed shade placement, particularly with the shade at X1. The two endpoint experiments extend the observed response to preceding and subsequent related representations.
-- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The placement of the related shade conditions the intensity–response profile. The highest pooled X5 canonical selection among nonidentical shades occurs at maximum separation with the shade at X1. The response depends on absolute placement as well as relative separation.
+- [**Semantic Locality:**](../Semantic_Locality.md#paper-semantic-locality) The placement of the related shade conditions the intensity–response profile. The highest pooled X5 canonical selection among nonidentical shades occurs at maximum separation with the shade at X1. Relative target–shade separation alone does not describe the observed response; placement with respect to the sequence boundaries and the order of the related representations are also properties of the tested geometry.
 - [**Semantic Weight:**](../Semantic_Weight.md#paper-semantic-weight) The number of color-family representations is held constant while their encoded channel proximity changes. At family resolution the shade is potentially coherent support; at exact-value resolution it is also a competing candidate. The outcomes motivate tests of support coherence, representational diversity, and their interaction with placement and order.
 
 ### Measurements
@@ -362,7 +372,7 @@ Sh_A^{ord}
 - [E_A(C_{N,before})-E_A(C_{B,before})].
 ```
 
-The neutral-controlled exposure and fixed-target order contrasts are proposed extensions.
+The neutral-controlled exposure and fixed-target order contrasts are proposed extensions. A fixed interior target would address a different question about directional influence at a constant target location, rather than reproduce the endpoint comparison.
 
 ## 8. Proposed Follow-up Experiments
 
@@ -380,7 +390,7 @@ The neutral-controlled exposure and fixed-target order contrasts are proposed ex
 
 **Observation record:** [rgb-shade-reinforcement-luna-low-3024-trials.csv](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) replaces the earlier 1,512-record companion. It preserves all 3,024 planned configurations, exact recorded prompts, verbatim replies, source indices, run orders, batch seeds, recorded model and effort, admission statuses and error descriptions. The public companion continues to omit conversation titles and identifiers; derived fields identify target slot and family, shade intensity and slot, ordinal separation, target/shade/selected hex values, and outcome flags. The source preserves the distinct first/last batch identifiers. Six rows have no scored reply. All 3,018 completed replies were rescored from the supplied replacement log, including the one explicit verbal blue selection.
 
-**Scope:** Results characterize behavioral selection under the recorded model and hexadecimal prompt conditions. No neutral or no-shade baseline was tested. Endpoint comparisons combine position, order and batch phase; shade proximity varies with absolute slot. Channel intensity and slot separation measure the stimuli, not internal model representations.
+**Scope:** Results characterize behavioral selection under the recorded model and hexadecimal prompt conditions. No neutral or no-shade baseline was tested, so reinforcement and suppression relative to a neutral comparator remain unmeasured. The study measures endpoint-dependent selection across exhaustively permuted layouts, controlled shade intensities and temporally separated replications. Endpoint placement and its associated sequence geometry are the intended comparison; the results do not attribute that contrast to any single internal mechanism. Shade separation and shade slot are linked by the endpoint design. The separate batch phases and observed temporal repeatability are described in Section 6. Channel intensity and ordinal distances measure the stimuli, not internal model representations.
 
 ## Conclusion
 
