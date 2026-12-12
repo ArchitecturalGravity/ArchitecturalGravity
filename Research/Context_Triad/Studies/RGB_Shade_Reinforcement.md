@@ -134,6 +134,17 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 
 **Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Red and blue approach 99% exact-target selection at `X1`, while green reaches 73.15%. At `X5`, green falls to 4.40%, compared with 37.96% for red and 31.94% for blue. Across both endpoints, green's exact-target rate is 29.75 percentage points below red and 26.74 points below blue. Including distinct-shade selections preserves the same ordering.
 
+Including all seven intensities, including the identical-value 100% condition, gives the following exact-value selection rates across all 3,024 completed trials:
+
+| Target family | X1 exact value | X5 exact value | Combined exact value |
+| --- | ---: | ---: | ---: |
+| Red | 500/504 (99.21%) | 210/504 (41.67%) | 710/1,008 (70.44%) |
+| Green | 364/504 (72.22%) | 47/504 (9.33%) | 411/1,008 (40.77%) |
+| Blue | 498/504 (98.81%) | 180/504 (35.71%) | 678/1,008 (67.26%) |
+| **Total** | **1,362/1,512 (90.08%)** | **437/1,512 (28.90%)** | **1,799/3,024 (59.49%)** |
+
+The combined target-value ordering remains **Red > Blue > Green** when the identical-value condition is included. These all-intensity rates measure selection of the designated hexadecimal identity; at 100%, either occurrence of the duplicated value counts as an exact-value selection, without distinguishing the target slot from the duplicate slot. The distinct-shade comparisons above remain separate.
+
 The anomaly also appears when selections are counted by exact hexadecimal value across all 2,592 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,592 (44.64%), blue 943/2,592 (36.38%), and green 389/2,592 (15.01%). The remaining 103 selections are distinct shades or white.
 
 The three canonical primaries have equivalent status in additive RGB, yet the recorded selection frequencies follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity affects selection alongside shade intensity and placement.
@@ -217,6 +228,16 @@ Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
 ```
 
 Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials.
+
+For the complete color-bias analysis in §3.2, all seven intensities contribute equally, including 100%. Each color has 28 measured cells per endpoint and 56 across both endpoints. The equally weighted general mean across all 168 cells is therefore the pooled exact-value selection rate:
+
+```text
+All-intensity general mean = (710 + 411 + 678) / 3,024
+                           = 1,799 / 3,024
+                           = 59.49074074074074%
+```
+
+This all-intensity general mean is the shared X1/X5 calibration baseline for the study explorer's color-specific log-odds normalization. The calibration includes all 56 cells per color, irrespective of whether the identical-value condition is displayed in the interactive charts. It is distinct from the 57.60% mean used for the principal distinct-shade comparisons.
 
 ## 4. Relation to the Context Triad
 
