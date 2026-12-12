@@ -137,15 +137,7 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 
 **Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Across all seven intensities, green's combined exact-value rate is 29.66 percentage points below red and 26.49 points below blue. The general exact-value mean is 59.49% (1,799/3,024), which also equals the equally weighted mean of the 168 experimental cell rates because the design is complete and balanced.
 
-**Distinct-shade comparison (2,592 trials).** Excluding the identical-value 100% condition permits exact-target and distinct-shade selections to be distinguished.
-
-| Target family | X1 exact target | X5 exact target | Combined exact target | Combined target family |
-| --- | ---: | ---: | ---: | ---: |
-| Red | 428/432 (99.07%) | 164/432 (37.96%) | 592/864 (68.52%) | 637/864 (73.73%) |
-| Green | 316/432 (73.15%) | 19/432 (4.40%) | 335/864 (38.77%) | 357/864 (41.32%) |
-| Blue | 428/432 (99.07%) | 138/432 (31.94%) | 566/864 (65.51%) | 600/864 (69.44%) |
-
-In the distinct-shade subset, green's combined exact-target rate is 29.75 percentage points below red and 26.74 points below blue. Including distinct-shade selections in the family score preserves the same ordering. Including the 100% condition in the exact-value comparison also preserves that ordering.
+The same ordering is observed when the identical-value condition is excluded and when distinct-shade selections are included in the target-family score.
 
 The anomaly also appears when selections are counted by exact hexadecimal value across all 2,592 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,592 (44.64%), blue 943/2,592 (36.38%), and green 389/2,592 (15.01%). The remaining 103 selections are distinct shades or white.
 
