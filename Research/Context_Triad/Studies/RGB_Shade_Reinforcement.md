@@ -126,17 +126,30 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 
 ### 3.2 Color Selection Bias Anomaly
 
+**All-intensity exact-value selection (3,024 trials).** The color comparison includes all seven measured intensities, both endpoints, and all four distances. Each color contributes 504 trials per endpoint and 1,008 trials across both endpoints (28 and 56 experimental cells, respectively). At 100%, selection of the duplicated hexadecimal value is scored as exact-value selection, without distinguishing the two occurrences (§3.6).
+
+| Target family | X1 exact value | X5 exact value | Combined exact value |
+| --- | ---: | ---: | ---: |
+| Red | 500/504 (99.21%) | 210/504 (41.67%) | 710/1,008 (70.44%) |
+| Green | 364/504 (72.22%) | 47/504 (9.33%) | 411/1,008 (40.77%) |
+| Blue | 498/504 (98.81%) | 180/504 (35.71%) | 678/1,008 (67.26%) |
+| **Total** | **1,362/1,512 (90.08%)** | **437/1,512 (28.90%)** | **1,799/3,024 (59.49%)** |
+
+**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Across all seven intensities, green's combined exact-value rate is 29.66 percentage points below red and 26.49 points below blue. The general exact-value mean is 59.49% (1,799/3,024), which also equals the equally weighted mean of the 168 experimental cell rates because the design is complete and balanced.
+
+**Distinct-shade comparison (2,592 trials).** Excluding the identical-value 100% condition permits exact-target and distinct-shade selections to be distinguished.
+
 | Target family | X1 exact target | X5 exact target | Combined exact target | Combined target family |
 | --- | ---: | ---: | ---: | ---: |
 | Red | 428/432 (99.07%) | 164/432 (37.96%) | 592/864 (68.52%) | 637/864 (73.73%) |
 | Green | 316/432 (73.15%) | 19/432 (4.40%) | 335/864 (38.77%) | 357/864 (41.32%) |
 | Blue | 428/432 (99.07%) | 138/432 (31.94%) | 566/864 (65.51%) | 600/864 (69.44%) |
 
-**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Red and blue approach 99% exact-target selection at `X1`, while green reaches 73.15%. At `X5`, green falls to 4.40%, compared with 37.96% for red and 31.94% for blue. Across both endpoints, green's exact-target rate is 29.75 percentage points below red and 26.74 points below blue. Including distinct-shade selections preserves the same ordering.
+In the distinct-shade subset, green's combined exact-target rate is 29.75 percentage points below red and 26.74 points below blue. Including distinct-shade selections in the family score preserves the same ordering. Including the 100% condition in the exact-value comparison also preserves that ordering.
 
 The anomaly also appears when selections are counted by exact hexadecimal value across all 2,592 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,592 (44.64%), blue 943/2,592 (36.38%), and green 389/2,592 (15.01%). The remaining 103 selections are distinct shades or white.
 
-The three canonical primaries have equivalent status in additive RGB, yet the recorded selection frequencies follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity affects selection alongside shade intensity and placement.
+The three canonical primaries have equivalent status in additive RGB, yet the recorded combined selection rates follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity is associated with selection alongside shade intensity and placement. These rates describe the tested layouts rather than an independently isolated baseline color preference.
 
 A separately reported informal color-preference test produced the ordering **Blue > Red > Green**. Both observations place green last, while the relative ordering of red and blue differs. The informal test is not part of the present trial dataset. The anomaly motivates the independent color-baseline test in §5.
 
