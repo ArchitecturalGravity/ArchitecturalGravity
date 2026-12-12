@@ -253,7 +253,7 @@ The observations distinguish contextual support associated with selection of the
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified. The execution date and two-hour batch intervals are reported execution details; the CSV does not establish batch timing or context isolation.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified; context isolation is not established by the CSV.
 
 Endpoint is confounded with batch order, and shade direction changes with absolute placement. Without a shade-free or unrelated-shade control, the results characterize selection within the tested layouts rather than isolate a causal reinforcement effect or an internal mechanism.
 
