@@ -104,7 +104,7 @@ The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinc
 
 At 100%, a reply selecting the duplicated hexadecimal value is recorded as exact target selection regardless of which occurrence it denotes. The distinct-shade outcome is unavailable in that condition. The score does not distinguish selection of the original target slot from selection of the duplicate slot.
 
-The principal comparisons below exclude 100% and use pooled completed-trial counts. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% condition and the cell denominators. The companion explorer's equal-batch weighting is described separately in §3.7.
+The principal comparisons below exclude 100% and use pooled completed-trial counts. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% condition and the cell denominators. An equal-batch sensitivity comparison is reported separately in §3.7.
 
 ## 3. Central Observation: Directional Primary-Color Selection
 
@@ -209,7 +209,7 @@ Although this condition extends the numerical intensity sequence, it changes the
 
 ### 3.7 Measurements and batch weighting
 
-The [interactive study explorer](https://huggingface.co/spaces/ArchitecturalGravity/Contextual-Behavior-Research#triad-studies-rgb) uses an arithmetic mean of three within-batch rates for each cell. For a cell with completed counts `n1`, `n2`, `n3` and exact-target counts `t1`, `t2`, `t3`:
+To assess sensitivity to the six incomplete admissions, an alternative cell rate gives equal weight to the three batches. For a cell with completed counts `n1`, `n2`, `n3` and exact-target counts `t1`, `t2`, `t3`:
 
 ```text
 Pooled cell rate    = (t1 + t2 + t3) / (n1 + n2 + n3)
@@ -224,7 +224,7 @@ These rates coincide in complete cells. Four of the 168 cells have different dis
 | Green | 72.96% | 4.40% | 38.68% |
 | Blue | 99.03% | 31.94% | 65.49% |
 
-The grand mean across the 144 distinct-shade cells is 57.56%. This is not the pooled rate of 57.50% across the 2,586 completed distinct-shade trials. Both are descriptive summaries; the denominators and weighting should be identified when comparing the paper and the explorer. The paper reports untransformed recorded outcomes, not rates adjusted to remove aggregate color differences.
+The grand mean across the 144 distinct-shade cells is 57.56%. This is not the pooled rate of 57.50% across the 2,586 completed distinct-shade trials. Both are descriptive summaries with different weighting and denominators. The pooled completed-trial rates remain the primary measurements in this study.
 
 ## 4. Relation to the Context Triad
 
