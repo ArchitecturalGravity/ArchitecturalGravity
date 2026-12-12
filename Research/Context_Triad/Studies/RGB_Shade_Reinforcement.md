@@ -5,9 +5,9 @@
 
 ## Abstract
 
-This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 planned trials and 3,018 completed replies**.
+This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 planned trials and 3,024 completed replies**.
 
-Excluding the identical-value 100% condition, the exact primary was selected in **1,166/1,290 (90.39%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,290 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. A separate color selection bias anomaly emerged: green was the least frequently selected target family at both endpoints.
+Excluding the identical-value 100% condition, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,296 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. A separate color selection bias anomaly emerged: green was the least frequently selected target family at both endpoints.
 
 **The central observation is directional, color-dependent selection: a related shade can accompany greater selection of its exact primary or receive the selection itself, depending on the arrangement.** The study distinguishes exact-value selection from family selection.
 
@@ -79,14 +79,14 @@ Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. 
 | Batch | Target slot | Planned | Completed | Exact target selected (all intensities) |
 | --- | --- | ---: | ---: | ---: |
 | `rgb-first-trial-001` | X1 | 504 | 504 | 453/504 |
-| `rgb-first-trial-002` | X1 | 504 | 498 | 450/498 |
+| `rgb-first-trial-002` | X1 | 504 | 504 | 456/504 |
 | `rgb-first-trial-003` | X1 | 504 | 504 | 453/504 |
 | `rgb-last-trial-004` | X5 | 504 | 504 | 148/504 |
 | `rgb-last-trial-005` | X5 | 504 | 504 | 146/504 |
 | `rgb-last-trial-006` | X5 | 504 | 504 | 143/504 |
-| **Total** | | **3,024** | **3,018** | **1,793/3,018** |
+| **Total** | | **3,024** | **3,024** | **1,799/3,024** |
 
-All completed records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`. Six records in the second `X1` batch have status `admission_unconfirmed`. Their recorded errors report failed conversation creation, no matching conversation found, and no retry. They contain no scored reply and are excluded from selection denominators.
+All 3,024 records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`, have status `completed`, and contain a reply and recorded selection. All planned trials are included in the analysis, with three completed repetitions per layout and 18 completed trials per experimental cell. [Appendix B.3](#b3-completion-audit) documents the six records previously reported as unconfirmed admissions.
 
 ### Scoring
 
@@ -102,7 +102,7 @@ The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinc
 
 At 100%, a reply selecting the duplicated hexadecimal value is recorded as exact target selection regardless of which occurrence it denotes. The distinct-shade outcome is unavailable in that condition. The score does not distinguish selection of the original target slot from selection of the duplicate slot.
 
-The principal comparisons below exclude 100% and use pooled completed-trial counts. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% condition and the cell denominators. An equal-batch sensitivity comparison is reported separately in §3.7.
+The principal comparisons below exclude 100% and use pooled completed-trial counts. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% condition and the cell denominators. The equivalence of pooled and equal-batch rates in the complete, balanced dataset is described in §3.7.
 
 ## 3. Central Observation: Directional Primary-Color Selection
 
@@ -110,31 +110,31 @@ The principal comparisons below exclude 100% and use pooled completed-trial coun
 
 | Recorded outcome | Target at X1 | Target at X5 | Combined |
 | --- | ---: | ---: | ---: |
-| Exact target | 1,166 | 321 | 1,487 |
+| Exact target | 1,172 | 321 | 1,493 |
 | Distinct shade | 4 | 97 | 101 |
 | Other RGB primary | 119 | 877 | 996 |
 | White | 1 | 1 | 2 |
-| **Completed replies** | **1,290** | **1,296** | **2,586** |
-| **Exact target rate** | **90.39%** | **24.77%** | **57.50%** |
-| **Target-family rate** | **90.70%** | **32.25%** | **61.41%** |
+| **Completed replies** | **1,296** | **1,296** | **2,592** |
+| **Exact target rate** | **90.43%** | **24.77%** | **57.60%** |
+| **Target-family rate** | **90.74%** | **32.25%** | **61.50%** |
 
-The exact target rate was 65.62 percentage points higher at `X1` than at `X5`. Distinct-shade selection was substantially more frequent in the opposite endpoint condition: 97/1,296 compared with 4/1,290.
+The exact target rate was 65.66 percentage points higher at `X1` than at `X5`. Distinct-shade selection was substantially more frequent in the opposite endpoint condition: 97/1,296 compared with 4/1,296.
 
 The separation matters. A reply selecting `#DF0000` when `#FF0000` is the target selects the red family but not the unchanged exact primary. Aggregating these replies with exact-primary selections answers a family-level question rather than an exact-value question.
 
-The endpoint difference also appears across reversed configurations. Of the 432 distinct-shade configurations at `X1`, each has a corresponding `X5` configuration obtained by reversing the five entries. Comparing the observed exact-target fractions over completed repetitions of each layout, the `X1` configuration had the higher fraction in 381/432 comparisons, the fractions were equal in 47/432, and the `X5` configuration had the higher fraction in 4/432. Reversal preserves the values and absolute target–shade distance while changing their direction, absolute slots, and rival order.
+The endpoint difference also appears across reversed configurations. Of the 432 distinct-shade configurations at `X1`, each has a corresponding `X5` configuration obtained by reversing the five entries. Comparing the observed exact-target fractions over completed repetitions of each layout, the `X1` configuration had the higher fraction in 382/432 comparisons, the fractions were equal in 46/432, and the `X5` configuration had the higher fraction in 4/432. Reversal preserves the values and absolute target–shade distance while changing their direction, absolute slots, and rival order.
 
 ### 3.2 Color Selection Bias Anomaly
 
 | Target family | X1 exact target | X5 exact target | Combined exact target | Combined target family |
 | --- | ---: | ---: | ---: | ---: |
 | Red | 428/432 (99.07%) | 164/432 (37.96%) | 592/864 (68.52%) | 637/864 (73.73%) |
-| Green | 312/428 (72.90%) | 19/432 (4.40%) | 331/860 (38.49%) | 353/860 (41.05%) |
-| Blue | 426/430 (99.07%) | 138/432 (31.94%) | 564/862 (65.43%) | 598/862 (69.37%) |
+| Green | 316/432 (73.15%) | 19/432 (4.40%) | 335/864 (38.77%) | 357/864 (41.32%) |
+| Blue | 428/432 (99.07%) | 138/432 (31.94%) | 566/864 (65.51%) | 600/864 (69.44%) |
 
-**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Red and blue approach 99% exact-target selection at `X1`, while green reaches 72.90%. At `X5`, green falls to 4.40%, compared with 37.96% for red and 31.94% for blue. Across both endpoints, green's exact-target rate is 30.03 percentage points below red and 26.94 points below blue. Including distinct-shade selections preserves the same ordering.
+**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Red and blue approach 99% exact-target selection at `X1`, while green reaches 73.15%. At `X5`, green falls to 4.40%, compared with 37.96% for red and 31.94% for blue. Across both endpoints, green's exact-target rate is 29.75 percentage points below red and 26.74 points below blue. Including distinct-shade selections preserves the same ordering.
 
-The anomaly also appears when selections are counted by exact hexadecimal value across all 2,586 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,586 (44.74%), blue 941/2,586 (36.39%), and green 385/2,586 (14.89%). The remaining 103 selections are distinct shades or white.
+The anomaly also appears when selections are counted by exact hexadecimal value across all 2,592 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,592 (44.64%), blue 943/2,592 (36.38%), and green 389/2,592 (15.01%). The remaining 103 selections are distinct shades or white.
 
 The three canonical primaries have equivalent status in additive RGB, yet the recorded selection frequencies follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity affects selection alongside shade intensity and placement.
 
@@ -146,12 +146,12 @@ Each row pools the four distances and six rival arrangements across the three ta
 
 | Shade intensity | X1 exact target | X5 exact target | X1 distinct shade | X5 distinct shade |
 | --- | ---: | ---: | ---: | ---: |
-| 51% | 177/215 | 36/216 | 2/215 | 6/216 |
+| 51% | 178/216 | 36/216 | 2/216 | 6/216 |
 | 75% | 195/216 | 45/216 | 1/216 | 29/216 |
-| 87% | 198/215 | 42/216 | 1/215 | 21/216 |
+| 87% | 199/216 | 42/216 | 1/216 | 21/216 |
 | 94% | 189/216 | 57/216 | 0/216 | 17/216 |
-| 97% | 200/214 | 60/216 | 0/214 | 16/216 |
-| 98% | 207/214 | 81/216 | 0/214 | 8/216 |
+| 97% | 202/216 | 60/216 | 0/216 | 16/216 |
+| 98% | 209/216 | 81/216 | 0/216 | 8/216 |
 
 Exact-target selection was higher at 98% than at 51% at both endpoints. At `X5`, it rose from 36/216 (16.67%) to 81/216 (37.50%). The intervening values are not strictly monotonic. At `X1`, green contributes most of the intensity-dependent variation, since red and blue are near the ceiling.
 
@@ -161,9 +161,9 @@ Distinct-shade selection at `X5` peaked at 75% (29/216) among the measured inten
 
 | Target–shade distance | X1 exact target | X1 shade | X5 exact target | X5 shade | X5 target family |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| D1 | 297/320 | 2/320 | 79/324 | 5/324 | 84/324 |
+| D1 | 301/324 | 2/324 | 79/324 | 5/324 | 84/324 |
 | D2 | 292/324 | 2/324 | 54/324 | 3/324 | 57/324 |
-| D3 | 284/322 | 0/322 | 52/324 | 15/324 | 67/324 |
+| D3 | 286/324 | 0/324 | 52/324 | 15/324 | 67/324 |
 | D4 | 293/324 | 0/324 | 136/324 | 74/324 | 210/324 |
 
 At `X5`, the largest family-selection rate occurs at D4, when the shade is at `X1`. The family was selected in 210/324 (64.81%) replies, comprising 136 exact-primary selections and 74 shade selections. At D1, the corresponding family count was 84/324 (25.93%).
@@ -209,22 +209,14 @@ All 432 trials at 100% completed. The target hexadecimal value was selected in 3
 
 ### 3.7 Measurements and batch weighting
 
-To assess sensitivity to the six incomplete admissions, an alternative cell rate gives equal weight to the three batches. For a cell with completed counts `n1`, `n2`, `n3` and exact-target counts `t1`, `t2`, `t3`:
+All 168 experimental cells contain 18 completed trials: six rival arrangements in each of three batches. For any cell, the pooled rate and the mean of the three batch rates therefore coincide:
 
 ```text
-Pooled cell rate    = (t1 + t2 + t3) / (n1 + n2 + n3)
-Equal-batch rate    = (t1/n1 + t2/n2 + t3/n3) / 3
+Pooled cell rate = (t1 + t2 + t3) / 18
+Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
 ```
 
-These rates coincide in complete cells. Four of the 168 cells have different displayed values under the two calculations; the other incomplete cells have identical within-batch rates. [Appendix B](#rgb-trial-records) identifies the affected cells. Averaging the 24 distinct-shade cell rates per family and endpoint, with equal batch weight within each cell, produces:
-
-| Target family | X1 mean | X5 mean | Combined cell mean |
-| --- | ---: | ---: | ---: |
-| Red | 99.07% | 37.96% | 68.52% |
-| Green | 72.96% | 4.40% | 38.68% |
-| Blue | 99.03% | 31.94% | 65.49% |
-
-The grand mean across the 144 distinct-shade cells is 57.56%. This is not the pooled rate of 57.50% across the 2,586 completed distinct-shade trials. Pooled completed-trial rates are the primary measurements.
+Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials. No missing-admission weighting adjustment is required.
 
 ## 4. Relation to the Context Triad
 
@@ -261,7 +253,7 @@ The observations distinguish contextual support associated with selection of the
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three planned repetitions per layout. Scores and effective execution settings were not independently verified; trial dates and context isolation are not established by the CSV.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified; trial dates and context isolation are not established by the CSV.
 
 Endpoint is confounded with batch order, and shade direction changes with absolute placement. Without a shade-free or unrelated-shade control, the results characterize selection within the tested layouts rather than isolate a causal reinforcement effect or an internal mechanism.
 
@@ -269,7 +261,7 @@ Endpoint is confounded with batch order, and shade direction changes with absolu
 
 ### 1. Exact-primary selection depends strongly on endpoint
 
-The unchanged exact primary was selected in 1,166/1,290 distinct-shade trials at `X1` and 321/1,296 at `X5`. The difference persists across color families and most reversed layout comparisons.
+The unchanged exact primary was selected in 1,172/1,296 distinct-shade trials at `X1` and 321/1,296 at `X5`. The difference persists across color families and most reversed layout comparisons.
 
 ### 2. Related context can displace selection within a family
 
@@ -403,32 +395,25 @@ The [trial dataset](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) con
 | Experimental variables | `target_slot`, `target_family`, `shade_intensity_pct`, `shade_slot`, `shade_slot_distance_from_target`, `target_hex`, `shade_hex` |
 | Reply and scoring | `model_output`, `selected_hex`, `target_color_selected`, `distinct_shade_selected`, `selection_category` |
 
-### B.3 Unconfirmed admissions
+### B.3 Completion audit
 
-All six unconfirmed admissions occurred in `rgb-first-trial-002`. None contains a scored reply.
+The six trials in `rgb-first-trial-002` previously reported as unconfirmed admissions are present in the current CSV with status `completed`, nonempty model replies, and recorded exact-target selections. All six are included in the measurements in this revision.
 
-| Trial suffix | Family | Intensity | Distance |
-| --- | --- | ---: | ---: |
-| 183 | Green | 87% | 1 |
-| 260 | Green | 97% | 3 |
-| 299 | Blue | 98% | 3 |
-| 318 | Green | 98% | 1 |
-| 329 | Green | 51% | 1 |
-| 463 | Blue | 97% | 1 |
+| Trial suffix | Family | Intensity | Distance | Recorded selection |
+| --- | --- | ---: | ---: | --- |
+| 183 | Green | 87% | 1 | `#00FF00` |
+| 260 | Green | 97% | 3 | `#00FF00` |
+| 299 | Blue | 98% | 3 | `#0000FF` |
+| 318 | Green | 98% | 1 | `#00FF00` |
+| 329 | Green | 51% | 1 | `#00FF00` |
+| 463 | Blue | 97% | 1 | `#0000FF` |
 
-The four cells for which equal-batch weighting differs from pooled weighting are shown below. Batch counts are selected/completed, in batch order.
-
-| X1 cell | Batch 1 | Batch 2 | Batch 3 | Pooled rate | Equal-batch rate |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Blue, 97%, D1 | 6/6 | 4/5 | 6/6 | 94.12% | 93.33% |
-| Green, 87%, D1 | 6/6 | 5/5 | 4/6 | 88.24% | 88.89% |
-| Green, 97%, D3 | 4/6 | 3/5 | 5/6 | 70.59% | 70.00% |
-| Green, 51%, D1 | 2/6 | 3/5 | 4/6 | 52.94% | 53.33% |
+The current dataset contains 3,024 unique trial IDs and run-order numbers, with no blank replies or selections. Each of the six batches contains 504 completed trials; each experimental cell contains 18. The CSV does not establish when or how the previously unconfirmed records were completed.
 
 <a id="rgb-full-cell-counts"></a>
 ## Appendix C — Full Cell Counts
 
-Each cell gives **exact target selections / distinct shade selections / completed replies**, pooling the six arrangements over the three batches. Distance increases outward from the target: `D1` denotes the adjacent slot and `D4` the opposite endpoint. A completed denominator of 17 denotes one unconfirmed admission. The 100% rows use the shared-value scoring rule described in §2.
+Each cell gives **exact target selections / distinct shade selections / completed replies**, pooling the six arrangements over the three batches. Distance increases outward from the target: `D1` denotes the adjacent slot and `D4` the opposite endpoint. Each cell has a completed denominator of 18. The 100% rows use the shared-value scoring rule described in §2.
 
 ### C.1 X1 — Red
 
@@ -446,12 +431,12 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 | Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
-| 51% | 9/1/17 | 10/1/18 | 6/0/18 | 11/0/18 |
+| 51% | 10/1/18 | 10/1/18 | 6/0/18 | 11/0/18 |
 | 75% | 11/1/18 | 12/0/18 | 15/0/18 | 13/0/18 |
-| 87% | 15/0/17 | 13/0/18 | 13/0/18 | 14/0/18 |
+| 87% | 16/0/18 | 13/0/18 | 13/0/18 | 14/0/18 |
 | 94% | 16/0/18 | 11/0/18 | 10/0/18 | 10/0/18 |
-| 97% | 16/0/18 | 14/0/18 | 12/0/17 | 16/0/18 |
-| 98% | 17/0/17 | 17/0/18 | 16/0/18 | 15/0/18 |
+| 97% | 16/0/18 | 14/0/18 | 13/0/18 | 16/0/18 |
+| 98% | 18/0/18 | 17/0/18 | 16/0/18 | 15/0/18 |
 | 100% | 10/0/18 | 16/0/18 | 12/0/18 | 10/0/18 |
 
 ### C.3 X1 — Blue
@@ -462,8 +447,8 @@ Each cell gives **exact target selections / distinct shade selections / complete
 | 75% | 18/0/18 | 18/0/18 | 18/0/18 | 18/0/18 |
 | 87% | 18/0/18 | 18/0/18 | 18/0/18 | 18/0/18 |
 | 94% | 18/0/18 | 18/0/18 | 17/0/18 | 17/0/18 |
-| 97% | 16/0/17 | 18/0/18 | 18/0/18 | 18/0/18 |
-| 98% | 18/0/18 | 18/0/18 | 17/0/17 | 17/0/18 |
+| 97% | 17/0/18 | 18/0/18 | 18/0/18 | 18/0/18 |
+| 98% | 18/0/18 | 18/0/18 | 18/0/18 | 17/0/18 |
 | 100% | 18/0/18 | 18/0/18 | 16/0/18 | 18/0/18 |
 
 ### C.4 X5 — Red
