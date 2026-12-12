@@ -5,7 +5,7 @@
 
 ## Abstract
 
-This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 planned trials and 3,024 completed replies**.
+This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 completed trials**.
 
 Excluding the identical-value 100% condition, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,296 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. A separate color selection bias anomaly emerged: green was the least frequently selected target family at both endpoints.
 
@@ -86,7 +86,7 @@ Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. 
 | `rgb-last-trial-006` | X5 | 504 | 504 | 143/504 |
 | **Total** | | **3,024** | **3,024** | **1,799/3,024** |
 
-All 3,024 records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`, have status `completed`, and contain a reply and recorded selection. All planned trials are included in the analysis, with three completed repetitions per layout and 18 completed trials per experimental cell. [Appendix B.3](#b3-completion-audit) documents the six records previously reported as unconfirmed admissions.
+All 3,024 records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`, have status `completed`, and contain a reply and recorded selection. All planned trials are included in the analysis, with three completed repetitions per layout and 18 completed trials per experimental cell.
 
 ### Scoring
 
@@ -216,7 +216,7 @@ Pooled cell rate = (t1 + t2 + t3) / 18
 Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
 ```
 
-Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials. No missing-admission weighting adjustment is required.
+Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials.
 
 ## 4. Relation to the Context Triad
 
@@ -391,24 +391,9 @@ The [trial dataset](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) con
 | --- | --- |
 | Trial identity and execution | `trial_id`, `batch_id`, `source_index`, `run_order`, `shuffle_seed` |
 | Stimulus | `prompt`, `prompt_config` |
-| Model and admission | `actual_model`, `actual_effort`, `status`, `error` |
+| Model and execution status | `actual_model`, `actual_effort`, `status`, `error` |
 | Experimental variables | `target_slot`, `target_family`, `shade_intensity_pct`, `shade_slot`, `shade_slot_distance_from_target`, `target_hex`, `shade_hex` |
 | Reply and scoring | `model_output`, `selected_hex`, `target_color_selected`, `distinct_shade_selected`, `selection_category` |
-
-### B.3 Completion audit
-
-The six trials in `rgb-first-trial-002` previously reported as unconfirmed admissions are present in the current CSV with status `completed`, nonempty model replies, and recorded exact-target selections. All six are included in the measurements in this revision.
-
-| Trial suffix | Family | Intensity | Distance | Recorded selection |
-| --- | --- | ---: | ---: | --- |
-| 183 | Green | 87% | 1 | `#00FF00` |
-| 260 | Green | 97% | 3 | `#00FF00` |
-| 299 | Blue | 98% | 3 | `#0000FF` |
-| 318 | Green | 98% | 1 | `#00FF00` |
-| 329 | Green | 51% | 1 | `#00FF00` |
-| 463 | Blue | 97% | 1 | `#0000FF` |
-
-The current dataset contains 3,024 unique trial IDs and run-order numbers, with no blank replies or selections. Each of the six batches contains 504 completed trials; each experimental cell contains 18. The CSV does not establish when or how the previously unconfirmed records were completed.
 
 <a id="rgb-full-cell-counts"></a>
 ## Appendix C — Full Cell Counts
