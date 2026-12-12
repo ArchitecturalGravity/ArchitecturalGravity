@@ -5,15 +5,15 @@
 
 ## Abstract
 
-This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 completed trials**.
+This 3,024-trial study examines how primary-color selection varies with the intensity and placement of a related RGB shade. The three canonical additive primaries and white appear in every prompt alongside one variable shade. The corresponding exact primary occupies either the first (`X1`) or last (`X5`) slot.
 
-Excluding the identical-value 100% condition, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,296 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. A separate color selection bias anomaly emerged: green was the least frequently selected target family at both endpoints.
+Across the distinct-shade conditions, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. Distinct-shade selections increased from 4 to 97 across the same conditions. When the shade occupied `X1` and the exact primary occupied `X5`, the target family was selected in 210/324 replies, including 74 selections of the shade itself.
 
-**The central observation is directional, color-dependent selection: a related shade can accompany greater selection of its exact primary or receive the selection itself, depending on the arrangement.** The study distinguishes exact-value selection from family selection.
+Selection varied with placement, shade intensity, and color identity. Green had the lowest exact-primary selection rate at both endpoints.
 
 ## Role Within the Context Triad
 
-The study holds a candidate's hexadecimal value unchanged while varying the numerical proximity and placement of a related value. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the possible contribution of related contextual support. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the positions of the primary and its shade relative to each other and to the selection task. [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the directional comparison between a shade preceding and following its corresponding primary.
+The study varies the intensity and placement of a related value while preserving the exact primary. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the contribution of related support; [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the placement of the two values; [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the difference between a shade preceding and following its primary.
 
 ## 1. The Intended Color Relationship
 
@@ -225,23 +225,21 @@ Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Beca
 
 ### Semantic Locality — Absolute position and relative distance
 
-The target is much more frequently selected at `X1` than at `X5`, even when the same values are presented in reverse order. A first-slot advantage in this task contrasts with the late-slot concentration observed in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring). The contrasting patterns illustrate task-dependent positional influence.
+The first-slot advantage contrasts with the late-position preference observed in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring). The two studies show different placement profiles under different selection tasks.
 
-The D4 result with the target at `X5` highlights the relationship between relative distance and absolute prompt geometry: the greatest separation places the shade in the first slot.
+With the target at `X5`, the D4 result couples maximum separation with first-slot placement of the shade.
 
-### Semantic Shadow — Direction and competing entries
+### Semantic Shadow — Direction and competing context
 
-With the target at `X1`, the shade always follows it. With the target at `X5`, the shade always precedes it. Exact-value selection and direct shade selection differ sharply between those configurations.
+A matched reversal in [Appendix A](#rgb-verified-stimuli) changed selection from the exact green primary to its related shade while preserving green-family selection.
 
-A matched reversal in [Appendix A](#rgb-verified-stimuli) illustrates the distinction. Exact green at `X1` was selected in all three repetitions of one layout. With the same values reversed, the related green shade at `X1` was selected in all three repetitions, rather than exact green at `X5`. Family selection remained unchanged while exact-value selection changed completely.
+The fixed-target comparison in §3.5 shows that competing entries can change selection without moving either member of the related pair.
 
-The reversal illustrates directional contextual influence. The fixed-target rival-order comparison in §3.5 shows that competing entries can alter selection without moving either member of the related pair.
+### Semantic Weight — Related support and selection
 
-### Semantic Weight — Related support and selection competition
+Increasing shade intensity brings the related value numerically closer to the exact primary. Exact-primary selection was higher at 98% than at 51% at both endpoints, while direct shade selection followed a different intensity profile.
 
-The related value approaches the exact primary numerically as its active-channel intensity increases. Higher nominal intensity accompanies increased exact-primary selection in several conditions, but the relationship is not uniform across families or positions. Direct shade selection exhibits a different pattern.
-
-The observations distinguish contextual support associated with selection of the exact primary from family-level support associated with displacement toward its shade.
+Related context can accompany selection of the exact primary or receive the selection itself. These are distinct outcomes for testing contextual support.
 
 ## 5. Proposed Tests of Directional Shade Reinforcement
 
@@ -256,25 +254,25 @@ The observations distinguish contextual support associated with selection of the
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) records exact prompts, replies, and selection scores for all 3,024 completed trials under one model/effort configuration, with three repetitions per layout. Scores and effective execution settings were not independently verified.
 
-Endpoint is confounded with batch order, and shade direction changes with absolute placement. Without a shade-free or unrelated-shade control, the results characterize selection within the tested layouts rather than isolate a causal reinforcement effect or an internal mechanism.
+Endpoint and batch order coincide, while shade direction varies with absolute placement. A shade-free or unrelated-shade control is needed to isolate reinforcement from baseline color and position preferences.
 
 ## 7. Conclusion
 
-### 1. Exact-primary selection depends strongly on endpoint
+### 1. Directional selection
 
-The unchanged exact primary was selected in 1,172/1,296 distinct-shade trials at `X1` and 321/1,296 at `X5`. The difference persists across color families and most reversed layout comparisons.
+The exact primary was selected more often when it preceded its related shade. The opposite endpoint condition yielded fewer exact-primary selections and more direct shade selections.
 
-### 2. Related context can displace selection within a family
+### 2. Related context and displacement
 
-Distinct shades received 4 selections at the first-target endpoint and 97 at the last-target endpoint. When the shade was first and the exact primary last, family selection was substantially higher than at the other distances, but not all family selections selected the exact primary.
+With the exact primary at `X5`, family selection was highest when the shade occupied `X1`. Selection divided between the exact primary and its shade, distinguishing family-level selection from exact-value selection.
 
-### 3. Intensity and competing context are conditional variables
+### 3. Intensity and competing context
 
-Exact-target selection was higher at 98% than at 51% at both endpoints, without a strictly monotonic series. Color family and the arrangement of competing entries also affected observed selection frequencies. Green was consistently the least selected target family.
+Exact-primary selection was higher at 98% than at 51% at both endpoints. Selection also varied with color identity and rival arrangement, with green selected least often among the exact targets.
 
-The study identifies exact-value reinforcement, family-level selection, and directional displacement as distinct behavioral outcomes for further controlled testing.
+Related context can accompany selection of an unchanged value or displacement toward a related value, depending on their arrangement.
 
 ## Related Papers
 
