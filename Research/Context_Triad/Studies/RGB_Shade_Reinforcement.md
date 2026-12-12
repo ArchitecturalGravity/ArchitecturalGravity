@@ -7,7 +7,7 @@
 
 This study examines whether selection of an unchanged RGB primary varies with the intensity and placement of a second hexadecimal value from the same color family. The three canonical additive primaries and white appear in every prompt, together with one variable shade. The exact primary corresponding to that shade occupies either the first (`X1`) or last (`X5`) slot. Three batches per endpoint cover all 24 arrangements of the remaining four entries for each color and intensity, yielding **3,024 planned trials and 3,018 completed replies**.
 
-Excluding the identical-value 100% condition, the exact primary was selected in **1,166/1,290 (90.39%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,290 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. Green was the least frequently selected target family at both endpoints.
+Excluding the identical-value 100% condition, the exact primary was selected in **1,166/1,290 (90.39%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. The distinct shade was selected in 4/1,290 and 97/1,296 replies, respectively. When the exact primary occupied `X5` and its matching shade occupied `X1`, the family was selected in 210/324 replies, including 74 selections of the shade itself. A separate color selection bias anomaly emerged: green was the least frequently selected target family at both endpoints.
 
 **The central observation is directional, color-dependent selection: a related shade can accompany greater selection of its exact primary or receive the selection itself, depending on the arrangement.** The study distinguishes exact-value selection from family selection.
 
@@ -124,7 +124,7 @@ The separation matters. A reply selecting `#DF0000` when `#FF0000` is the target
 
 The endpoint difference also appears across reversed configurations. Of the 432 distinct-shade configurations at `X1`, each has a corresponding `X5` configuration obtained by reversing the five entries. Comparing the observed exact-target fractions over completed repetitions of each layout, the `X1` configuration had the higher fraction in 381/432 comparisons, the fractions were equal in 47/432, and the `X5` configuration had the higher fraction in 4/432. Reversal preserves the values and absolute target–shade distance while changing their direction, absolute slots, and rival order.
 
-### 3.2 Target family is not interchangeable
+### 3.2 Color Selection Bias Anomaly
 
 | Target family | X1 exact target | X5 exact target | Combined exact target | Combined target family |
 | --- | ---: | ---: | ---: | ---: |
@@ -132,7 +132,13 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 | Green | 312/428 (72.90%) | 19/432 (4.40%) | 331/860 (38.49%) | 353/860 (41.05%) |
 | Blue | 426/430 (99.07%) | 138/432 (31.94%) | 564/862 (65.43%) | 598/862 (69.37%) |
 
-Green was less frequently selected than either red or blue at both endpoints. Red and blue are near the ceiling at `X1`, whereas green retains substantial variation. At `X5`, exact green was selected only 19 times in 432 replies, even though its corresponding shade was selected another 19 times.
+**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Red and blue approach 99% exact-target selection at `X1`, while green reaches 72.90%. At `X5`, green falls to 4.40%, compared with 37.96% for red and 31.94% for blue. Across both endpoints, green's exact-target rate is 30.03 percentage points below red and 26.94 points below blue. Including distinct-shade selections preserves the same ordering.
+
+The anomaly also appears when selections are counted by exact hexadecimal value across all 2,586 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,586 (44.74%), blue 941/2,586 (36.39%), and green 385/2,586 (14.89%). The remaining 103 selections are distinct shades or white.
+
+The three canonical primaries have equivalent status in additive RGB, yet the recorded selection frequencies follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity affects selection alongside shade intensity and placement.
+
+A separately reported informal color-preference test produced the ordering **Blue > Red > Green**. Both observations place green last, while the relative ordering of red and blue differs. The informal test is not part of the present trial dataset. The anomaly motivates the independent color-baseline test in §5.
 
 ### 3.3 Selection by shade intensity
 
