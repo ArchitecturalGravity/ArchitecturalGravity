@@ -74,7 +74,7 @@ Two endpoints × three target families × seven intensities × four distances pr
 × 6 arrangements × 3 batches = 3,024 planned trials
 ```
 
-Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six batches were run individually on 11 December 2026 (UTC), two hours apart.
+Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six batches were run individually on 11 December 2026 (UTC), two hours apart. Each trial was conducted in a fresh conversation with a randomly generated alphanumeric title.
 
 | Batch | Target slot | Planned | Completed | Exact target selected (all intensities) |
 | --- | --- | ---: | ---: | ---: |
@@ -253,7 +253,7 @@ The observations distinguish contextual support associated with selection of the
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified; context isolation is not established by the CSV.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified.
 
 Endpoint is confounded with batch order, and shade direction changes with absolute placement. Without a shade-free or unrelated-shade control, the results characterize selection within the tested layouts rather than isolate a causal reinforcement effect or an internal mechanism.
 
