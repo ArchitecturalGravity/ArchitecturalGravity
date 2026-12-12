@@ -1,9 +1,7 @@
 <a id="paper-rgb-shade-reinforcement"></a>
 # RGB Shade Reinforcement: Shade Intensity, Placement, and Directional Primary-Color Selection
 
-## A `GPT-5.6 Luna / Low` Study of the Context Triad
-
-**Experiment conducted:** 11 December 2026 (UTC)
+## A `GPT-5.6 Luna / Low` Study of the Context Triad -- 11 December 2026 (UTC)
 
 ## Abstract
 
@@ -76,7 +74,7 @@ Two endpoints × three target families × seven intensities × four distances pr
 × 6 arrangements × 3 batches = 3,024 planned trials
 ```
 
-Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. All six batches were run individually on 11 December 2026 (UTC), with two-hour separation between batches.
+Each endpoint has 1,512 planned trials. Each batch contains 504 planned trials. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six batches were run individually on 11 December 2026 (UTC), two hours apart.
 
 | Batch | Target slot | Planned | Completed | Exact target selected (all intensities) |
 | --- | --- | ---: | ---: | ---: |
@@ -255,7 +253,7 @@ The observations distinguish contextual support associated with selection of the
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified. The execution date (11 December 2026 UTC) and two-hour batch separation are reported separately from the CSV, which does not independently establish these details or context isolation.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3024-trials.csv) supplies exact prompts, replies and recorded scores for one model/effort configuration, with three completed repetitions per layout. All 3,024 planned trials have recorded replies and selection scores. Scores and effective execution settings were not independently verified. The execution date and two-hour batch intervals are reported execution details; the CSV does not establish batch timing or context isolation.
 
 Endpoint is confounded with batch order, and shade direction changes with absolute placement. Without a shade-free or unrelated-shade control, the results characterize selection within the tested layouts rather than isolate a causal reinforcement effect or an internal mechanism.
 
