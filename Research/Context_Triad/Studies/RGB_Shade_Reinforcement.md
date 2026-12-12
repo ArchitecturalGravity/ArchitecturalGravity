@@ -126,7 +126,7 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 
 ### 3.2 Color Selection Bias Anomaly
 
-**All-intensity exact-value selection (3,024 trials).** The color comparison includes all seven measured intensities, both endpoints, and all four distances. Each color contributes 504 trials per endpoint and 1,008 trials across both endpoints (28 and 56 experimental cells, respectively). At 100%, selection of the duplicated hexadecimal value is scored as exact-value selection, without distinguishing the two occurrences (§3.6).
+The comparison includes all 3,024 trials across seven intensities, both endpoints, and four distances. At 100%, selection denotes the shared hexadecimal value (§3.6).
 
 | Target family | X1 exact value | X5 exact value | Combined exact value |
 | --- | ---: | ---: | ---: |
@@ -135,15 +135,11 @@ The endpoint difference also appears across reversed configurations. Of the 432 
 | Blue | 498/504 (98.81%) | 180/504 (35.71%) | 678/1,008 (67.26%) |
 | **Total** | **1,362/1,512 (90.08%)** | **437/1,512 (28.90%)** | **1,799/3,024 (59.49%)** |
 
-**Green exhibits a systematic selection deficit relative to red and blue at both endpoints.** Across all seven intensities, green's combined exact-value rate is 29.66 percentage points below red and 26.49 points below blue. The general exact-value mean is 59.49% (1,799/3,024), which also equals the equally weighted mean of the 168 experimental cell rates because the design is complete and balanced.
+**Green exhibits a systematic selection deficit at both endpoints.** The combined ordering is **Red > Blue > Green**, with green trailing red by 29.66 percentage points and blue by 26.49. This ordering persists when the 100% condition is excluded or distinct-shade selections are included in the target-family score.
 
-The same ordering is observed when the identical-value condition is excluded and when distinct-shade selections are included in the target-family score.
+Across the 2,592 distinct-shade trials, regardless of designated target, exact red was selected 44.64% of the time, blue 36.38%, and green 15.01%; the remainder were shades or white.
 
-The anomaly also appears when selections are counted by exact hexadecimal value across all 2,592 completed distinct-shade trials, regardless of which family is designated as the target: red 1,157/2,592 (44.64%), blue 943/2,592 (36.38%), and green 389/2,592 (15.01%). The remaining 103 selections are distinct shades or white.
-
-The three canonical primaries have equivalent status in additive RGB, yet the recorded combined selection rates follow **Red > Blue > Green**. This color selection bias anomaly is a distinct observation arising from the reinforcement study: color identity is associated with selection alongside shade intensity and placement. These rates describe the tested layouts rather than an independently isolated baseline color preference.
-
-A separately reported informal color-preference test produced the ordering **Blue > Red > Green**. Both observations place green last, while the relative ordering of red and blue differs. The informal test is not part of the present trial dataset. The anomaly motivates the independent color-baseline test in §5.
+A separate informal color-preference test reported **Blue > Red > Green**. Both results place green last, motivating the independent color-baseline test in §5.
 
 ### 3.3 Selection by shade intensity
 
