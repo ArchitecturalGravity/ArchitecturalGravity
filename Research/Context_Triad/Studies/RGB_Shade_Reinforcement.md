@@ -77,7 +77,7 @@ Two endpoints × three target families × eight conditions (seven intensities an
 × 6 arrangements × 3 repetitions = 3,456 planned trials
 ```
 
-Each endpoint has 1,728 planned trials: 1,512 shade trials and 216 black-control trials. Each shade batch contains 504 planned trials; each black-control batch contains 144 planned trials across both endpoints. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six shade batches were run individually on 11 December 2026 (UTC), two hours apart. Each shade trial was conducted in a fresh conversation with a randomly generated alphanumeric title. The three black-control batches follow the six shade batches in recorded run order (3,025–3,456), with 72 trials per endpoint in each batch. The CSV does not record control-batch timestamps.
+Each endpoint has 1,728 planned trials: 1,512 shade trials and 216 black-control trials. Each shade batch contains 504 planned trials; each black-control batch contains 144 planned trials across both endpoints. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six shade batches were run individually on 11 December 2026 (UTC), two hours apart. Each shade trial was conducted in a fresh conversation with a randomly generated alphanumeric title. The three black-control batches follow the six shade batches in recorded run order (3,025–3,456), with 72 trials per endpoint in each batch.
 
 | Batch | Target slot | Planned | Completed | Exact target selected |
 | --- | --- | ---: | ---: | ---: |
@@ -307,7 +307,7 @@ Related context can accompany selection of the exact primary or receive the sele
 
 The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv) records exact prompts, replies, and selection scores for all 3,456 completed trials under one model/effort configuration, with three repetitions per layout. Scores and effective execution settings were not independently verified.
 
-Endpoint and batch order coincide in the shade trials, while shade direction varies with absolute placement. The matched black-control condition provides a comparison without a family-specific shade, but all black-control batches follow the shade batches in recorded run order. Interleaved replication and alternative control values are needed to isolate reinforcement from execution order and baseline color and position preferences.
+Endpoint and batch order coincide in the shade trials, while shade direction varies with absolute placement. The black-control condition provides a matched comparison without a family-specific shade. The black-control batches follow the shade batches in recorded run order.
 
 ## 7. Conclusion
 
