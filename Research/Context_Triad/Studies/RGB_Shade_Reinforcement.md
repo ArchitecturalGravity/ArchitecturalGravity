@@ -108,7 +108,7 @@ The 144 designated black-control configurations correspond to 108 unique prompt 
 
 ### Scoring
 
-The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinct_shade_selected`, and `selection_category` fields in the [study dataset](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv). Outcomes refer to the recorded selection rather than every color mentioned in a reply.
+The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinct_shade_selected`, and `selection_category` fields (the CSV labels other-primary selections `other_rgb_primary` in related-value records and `other_primary` in control records) in the [study dataset](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv). Outcomes refer to the recorded selection rather than every color mentioned in a reply.
 
 | Outcome | Definition |
 | --- | --- |
@@ -131,7 +131,7 @@ The principal controlled comparisons use the 2,592 distinct-shade trials and the
 | --- | ---: | ---: | ---: | ---: |
 | Exact target | 1172 | 321 | 171 | 21 |
 | Distinct shade | 4 | 97 | — | — |
-| Other RGB primary | 0 | 0 | 45 | 194 |
+| Other RGB primary | 119 | 877 | 45 | 194 |
 | White | 1 | 1 | 0 | 0 |
 | Black | — | — | 0 | 1 |
 | **Completed replies** | 1296 | 1296 | 216 | 216 |
