@@ -1,7 +1,7 @@
 <a id="paper-rgb-shade-reinforcement"></a>
 # RGB Shade Reinforcement: Shade Intensity, Placement, and Directional Primary-Color Selection
 
-## A `GPT-5.6 Luna / Low` Study of the Context Triad -- December 2026 (UTC)
+## A `GPT-5.6 Luna / Low` Study of the Context Triad -- 11 December 2026 (UTC)
 
 ## Abstract
 
