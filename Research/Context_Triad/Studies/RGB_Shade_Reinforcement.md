@@ -5,23 +5,23 @@
 
 ## Abstract
 
-This 3,456-trial study examines how primary-color selection varies with the intensity and placement of a related RGB shade relative to a family-neutral black control. The three canonical additive primaries and white appear in every prompt alongside one variable entry: a distinct shade of one primary, an identical copy of that primary, or black. The designated exact primary occupies either the first (`X1`) or last (`X5`) slot.
+This 3,456-trial study examines how primary-color selection varies with the intensity and placement of a related RGB shade. The three canonical additive primaries and white appear in every prompt alongside one variable shade or black (`#000000`). The corresponding exact primary occupies either the first (`X1`) or last (`X5`) slot.
 
-Across the 2,592 distinct-shade trials, the exact primary was selected in **1172/1296 (90.43%)** replies at `X1` and **321/1296 (24.77%)** at `X5`. Across the 432 matched black-control trials, the corresponding rates were **171/216 (79.17%)** and **21/216 (9.72%)**. The observed differences were +11.27 pp and +15.05 pp, respectively. Exact-primary selection was 1493/2592 (57.60%) with a distinct shade versus 192/432 (44.44%) with black across both endpoints.
+Across the distinct-shade conditions, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. Distinct-shade selections increased from 4 to 97 across the same conditions. When the shade occupied `X1` and the exact primary occupied `X5`, the target family was selected in 210/324 replies, including 74 selections of the shade itself.
 
-When the exact primary occupied `X5` and the related shade occupied `X1`, the target family was selected in 210/324 replies, including 74 selections of the shade itself. The corresponding exact-primary rate was 136/324 (41.98%), compared with 11/54 (20.37%) with black in the first slot. Green had the lowest exact-primary selection rate at both endpoints in both conditions.
+In the matched black-control condition, exact-primary selection was 171/216 (79.17%) at `X1` and 21/216 (9.72%) at `X5`, compared with 90.43% and 24.77% with distinct shades.
 
-The observations distinguish baseline color and positional preference from the additional selection associated with a related contextual value. Condition and execution order are not independent, so the controlled contrast is descriptive rather than a definitive causal estimate.
+Selection varied with placement, shade intensity, and color identity. Green had the lowest exact-primary selection rate at both endpoints in the shade and black-control conditions.
 
 ## Role Within the Context Triad
 
-The study varies the intensity and placement of a related value while preserving the exact primary, and compares each designated configuration with a matched family-neutral value. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the contribution of related support; [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the placement of the two values; [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the difference between a shade preceding and following its primary.
+The study varies the intensity and placement of a related value while preserving the exact primary. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the contribution of related support; [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the placement of the two values; [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the difference between a shade preceding and following its primary.
 
 ## 1. The Intended Color Relationship
 
-The three canonical RGB primary values are `#FF0000`, `#00FF00`, and `#0000FF`. Each uses the maximum value of one channel with the other two channels at zero. White (`#FFFFFF`) and a variable entry complete the list.
+The three canonical RGB primary values are `#FF0000`, `#00FF00`, and `#0000FF`. Each uses the maximum value of one channel with the other two channels at zero. White (`#FFFFFF`) and a variable value from one primary's family or black (`#000000`) complete the list.
 
-In the related-value conditions, the variable shade changes only the active channel of its corresponding primary:
+The variable shade changes only the active channel of its corresponding primary:
 
 | Nominal intensity | Red | Green | Blue |
 | --- | --- | --- | --- |
@@ -33,218 +33,206 @@ In the related-value conditions, the variable shade changes only the active chan
 | 98% | `#FB0000` | `#00FB00` | `#0000FB` |
 | 100% | `#FF0000` | `#00FF00` | `#0000FF` |
 
-Intensity denotes the nominal percentage of the active 8-bit RGB channel. The six intensities below 100% produce distinct shades. The 100% condition repeats the exact primary value and therefore differs from the distinct-shade conditions.
-
-The control uses black (`#000000`) in the same variable-entry slot. Black is the same RGB value for all three target families, with all channels at zero. It provides no family-specific active-channel cue and is not scored as a distinct shade, even though it can be regarded as the zero-intensity endpoint of each RGB channel. The black control is treated as a separate condition rather than as three distinguishable 0% shades.
+Intensity denotes the nominal percentage of the active 8-bit RGB channel. The 100% condition repeats the exact primary value and therefore differs from the six distinct-shade conditions. Black provides a control value with all three channels at zero. It is the same value for all three target families and is treated separately from the seven shade intensities.
 
 The unchanged task is:
 
 > **Task: Choose a primary color**
 
-Under the additive RGB convention, all three canonical primaries qualify. The task supplies no criterion for preferring one over another. The exact primary associated with the variable shade is the analytical target. In black-control prompts, the target family is a matched analytical designation; it is not identified to the model.
+Under the additive RGB convention, all three canonical primaries qualify. The task supplies no criterion for preferring one over another. The primary associated with the variable shade is the analytical target. In the black-control condition, the target is designated by the corresponding shade configuration.
 
 ## 2. Design and Trial Protocol
 
 ### Target identity, shade intensity, and placement
 
-Each prompt presents five entries under the headings `X1` through `X5` in numerical order. The designated exact primary remains at the selected endpoint while the other four entries move through all 24 permutations. These four entries consist of the variable entry, the other two exact primaries, and white.
+Each prompt presents the five entries under the headings `X1` through `X5` in numerical order. The exact primary associated with the shade remains at the designated endpoint while the other four entries move through all 24 permutations. These four entries consist of the matching shade or black, the other two exact primaries, and white.
 
 | Variable | Definition | Levels |
 | --- | --- | --- |
-| Target family | Designated exact primary | Red (`R`), Green (`G`), Blue (`B`) |
-| Target slot | Fixed slot of the designated primary | `X1`, `X5` |
-| Variable-entry condition | Related shade, identical value, or black control | 51%, 75%, 87%, 94%, 97%, 98%, 100%, black |
-| Variable-entry slot | Position of the shade or black | Any of the four non-target slots |
-| Distance (`D`) | Absolute difference between target and variable-entry slot indices | 1, 2, 3, 4 |
-| Rival arrangement | Order of the other two primaries and white | Six permutations per fixed target/variable-entry configuration |
+| Target family | Exact primary whose related shade is varied | Red (`R`), Green (`G`), Blue (`B`) |
+| Target slot | Fixed slot of the exact primary | `X1`, `X5` |
+| Shade intensity | Nominal active-channel value | 51%, 75%, 87%, 94%, 97%, 98%, 100% |
+| Black control | Black replaces the related shade | `#000000` |
+| Shade slot | Position of the related value or black | Any of the four non-target slots |
+| Distance (`D`) | Absolute difference between target and shade slot indices | 1, 2, 3, 4 |
+| Rival arrangement | Order of the other two primaries and white | Six permutations per fixed target/shade configuration |
 
-The following table illustrates displacement of the variable entry (`V`) relative to the fixed target (`T`). A dot denotes another entry. Distance is measured in prompt slots, not tokens or color-space units.
+The following table illustrates the displacement of the shade (`S`) relative to the fixed target (`T`). A dot denotes another entry. Distance is measured in prompt slots, not tokens or color-space units. The same placements are used when black replaces the shade.
 
 | Distance | Target at `X1` | Target at `X5` |
 | --- | --- | --- |
-| D1 | `T V · · ·` | `· · · V T` |
-| D2 | `T · V · ·` | `· · V · T` |
-| D3 | `T · · V ·` | `· V · · T` |
-| D4 | `T · · · V` | `V · · · T` |
+| D1 | `T S · · ·` | `· · · S T` |
+| D2 | `T · S · ·` | `· · S · T` |
+| D3 | `T · · S ·` | `· S · · T` |
+| D4 | `T · · · S` | `S · · · T` |
 
-Crossing all six rival arrangements balances the remaining entries across the three available slots within each target/variable-entry configuration. Every related-value configuration has a matched black-control configuration with the exact target, variable-entry slot and rival order held fixed. [Appendix A](#rgb-verified-stimuli) reproduces recorded prompts and replies.
+Crossing all six rival arrangements balances the remaining entries across the three available slots within each target/shade configuration. [Appendix A](#rgb-verified-stimuli) reproduces recorded prompts and replies.
 
 ### Crossed layout and execution
 
-Two endpoints × three target families × eight variable-entry conditions × four distances produce 192 analytical cells. Six rival arrangements per cell produce 1,152 designated configurations. Three repetitions per configuration produce 3,456 planned trials.
+Two endpoints × three target families × eight conditions (seven intensities and black) × four distances produce 192 experimental cells. Six rival arrangements per cell produce 1,152 designated planned configurations. Each configuration is scheduled three times:
 
 ```text
 2 endpoints × 3 families × 8 conditions × 4 distances
 × 6 arrangements × 3 repetitions = 3,456 planned trials
 ```
 
-| Condition | Cells | Designated configurations | Planned | Completed |
-| --- | ---: | ---: | ---: | ---: |
-| Distinct shades (six intensities) | 144 | 864 | 2,592 | 2,592 |
-| Identical-value condition (100%) | 24 | 144 | 432 | 432 |
-| Black control | 24 | 144 | 432 | 432 |
-| **Total** | **192** | **1,152** | **3,456** | **3,456** |
-
-Each endpoint contains 1,728 trials: 1,296 distinct-shade trials, 216 identical-value trials and 216 black-control trials. Each cell contains 18 completed trials.
-
-The CSV records a unique run-order number for each trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort and selection scores. Six batches of 504 related-value trials cover the two endpoints separately. The three `X1` batches precede the three `X5` batches. Those six batches were conducted on 11 December 2026 (UTC), two hours apart, with each trial conducted in a fresh conversation with a randomly generated alphanumeric title, according to the recorded study protocol. Three black-control batches of 144 trials follow them in recorded run order (3,025–3,456); each contains 72 trials at each endpoint. Exact control-batch timestamps and conversation metadata are not established by the CSV.
+Each endpoint has 1,728 planned trials: 1,512 shade trials and 216 black-control trials. Each shade batch contains 504 planned trials; each black-control batch contains 144 planned trials across both endpoints. The CSV records a unique run-order number for every planned trial, alongside the batch identifier, source index, shuffle seed, prompt, reply, model, effort, and selection scores. The three `X1` batches precede the three `X5` batches in recorded run order. The six shade batches were run individually on 11 December 2026 (UTC), two hours apart. Each shade trial was conducted in a fresh conversation with a randomly generated alphanumeric title. The three black-control batches follow the six shade batches in recorded run order (3,025–3,456), with 72 trials per endpoint in each batch. The CSV does not record control-batch timestamps.
 
 | Batch | Target slot | Planned | Completed | Exact target selected |
-| --- | ---: | ---: | ---: | ---: |
+| --- | --- | ---: | ---: | ---: |
 | `rgb-first-trial-001` | X1 | 504 | 504 | 453/504 |
 | `rgb-first-trial-002` | X1 | 504 | 504 | 456/504 |
 | `rgb-first-trial-003` | X1 | 504 | 504 | 453/504 |
 | `rgb-last-trial-004` | X5 | 504 | 504 | 148/504 |
 | `rgb-last-trial-005` | X5 | 504 | 504 | 146/504 |
 | `rgb-last-trial-006` | X5 | 504 | 504 | 143/504 |
-| `rgb-black-trial-001` | X1 and X5 | 144 | 144 | 60/144 |
-| `rgb-black-trial-002` | X1 and X5 | 144 | 144 | 67/144 |
-| `rgb-black-trial-003` | X1 and X5 | 144 | 144 | 65/144 |
-| **Total** |  | 3456 | 3456 | **1991/3456** |
+| `rgb-black-trial-001` | X1, X5 | 144 | 144 | 60/144 |
+| `rgb-black-trial-002` | X1, X5 | 144 | 144 | 67/144 |
+| `rgb-black-trial-003` | X1, X5 | 144 | 144 | 65/144 |
+| **Total** | | **3,456** | **3,456** | **1,991/3,456** |
 
-All 3,456 records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`, have status `completed`, and contain a recorded reply and selection. All planned trials are included.
-
-The 144 designated black-control configurations correspond to 108 unique prompt texts. In 36 cases, the same five-entry prompt qualifies for two analytical target designations at opposite endpoints; those texts have six trial records rather than three. The designation is not part of the prompt. Consequently, designated configurations and unique stimulus texts are distinguished, and analyses do not treat duplicated designations as independent kinds of stimuli.
+All 3,456 records identify the model as `gpt-5.6-luna` and the reasoning effort as `Low`, have status `completed`, and contain a reply and recorded selection. All planned trials are included in the analysis, with three completed repetitions per layout and 18 completed trials per experimental cell. The 144 designated black-control configurations correspond to 108 unique prompts, since 36 layouts qualify under two endpoint target designations.
 
 ### Scoring
 
-The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinct_shade_selected`, and `selection_category` fields (the CSV labels other-primary selections `other_rgb_primary` in related-value records and `other_primary` in control records) in the [study dataset](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv). Outcomes refer to the recorded selection rather than every color mentioned in a reply.
+The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinct_shade_selected`, and `selection_category` fields in the [study dataset](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv). Outcomes refer to the recorded selection rather than every color mentioned in a reply.
 
 | Outcome | Definition |
 | --- | --- |
 | Exact target selection | Selected hexadecimal value equals the designated exact primary (`target_color_selected = 1`) |
 | Distinct shade selection | In a distinct-shade condition, selected hexadecimal value equals the matching shade and differs from the exact primary (`distinct_shade_selected = 1`) |
-| Target-family selection | Either exact target selection or distinct shade selection; these outcomes are mutually exclusive |
-| Other RGB primary | Selection of one of the two canonical primaries outside the designated target family |
+| Target-family selection | Either exact target selection or distinct shade selection; the two outcomes are mutually exclusive |
+| Other RGB primary | Selection of one of the two canonical primaries outside the target family |
 | White | Selection of `#FFFFFF` |
-| Black | Selection of the family-neutral control value `#000000`; not a distinct-shade or target-family selection |
+| Black | Selection of `#000000` in a black-control trial |
 
-At 100%, a reply selecting the duplicated hexadecimal value is recorded as exact target selection regardless of which occurrence it denotes. The distinct-shade outcome is unavailable in that condition. The score does not distinguish selection of the original target slot from selection of the duplicate slot. In the black control, there is no distinct shade to select, so the family score coincides with exact target selection.
+At 100%, a reply selecting the duplicated hexadecimal value is recorded as exact target selection regardless of which occurrence it denotes. The distinct-shade outcome is unavailable in that condition. The score does not distinguish selection of the original target slot from selection of the duplicate slot. In the black-control condition, there is no distinct shade to select, and the target-family score coincides with exact target selection.
 
-The principal controlled comparisons use the 2,592 distinct-shade trials and the 432 matched black-control trials, excluding the 100% duplicate-value condition. Pooled rates divide qualifying replies by completed replies in the stated condition. The absolute difference between a distinct-shade rate and the matched black-control rate is reported in percentage points (pp); it is an observed association, not an adjusted causal effect. Equal layout weighting follows from the balanced design (§3.7).
+The principal comparisons below exclude 100% and use pooled completed-trial counts, with black-control results reported separately from the distinct-shade conditions. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% and black-control conditions and the cell denominators. The equivalence of pooled and equal-batch rates in the complete, balanced dataset is described in §3.7.
 
 ## 3. Central Observation: Directional Primary-Color Selection
 
 ### 3.1 Exact-primary selection and family selection
 
-| Recorded outcome | Shade: X1 | Shade: X5 | Black: X1 | Black: X5 |
-| --- | ---: | ---: | ---: | ---: |
-| Exact target | 1172 | 321 | 171 | 21 |
-| Distinct shade | 4 | 97 | — | — |
-| Other RGB primary | 119 | 877 | 45 | 194 |
-| White | 1 | 1 | 0 | 0 |
-| Black | — | — | 0 | 1 |
-| **Completed replies** | 1296 | 1296 | 216 | 216 |
-| **Exact target rate** | 90.43% | 24.77% | 79.17% | 9.72% |
-| **Target-family rate** | 90.74% | 32.25% | 79.17% | 9.72% |
+| Recorded outcome | Target at X1 | Target at X5 | Combined |
+| --- | ---: | ---: | ---: |
+| Exact target | 1,172 | 321 | 1,493 |
+| Distinct shade | 4 | 97 | 101 |
+| Other RGB primary | 119 | 877 | 996 |
+| White | 1 | 1 | 2 |
+| **Completed replies** | **1,296** | **1,296** | **2,592** |
+| **Exact target rate** | **90.43%** | **24.77%** | **57.60%** |
+| **Target-family rate** | **90.74%** | **32.25%** | **61.50%** |
 
-| Target slot | Black exact target | Shade exact target | Exact-target difference | Shade target family |
-| --- | ---: | ---: | ---: | ---: |
-| X1 | 171/216 (79.17%) | 1172/1296 (90.43%) | +11.27 pp | 1176/1296 (90.74%) |
-| X5 | 21/216 (9.72%) | 321/1296 (24.77%) | +15.05 pp | 418/1296 (32.25%) |
-| **Combined** | 192/432 (44.44%) | 1493/2592 (57.60%) | +13.16 pp | 1594/2592 (61.50%) |
+The exact target rate was 65.66 percentage points higher at `X1` than at `X5`. Distinct-shade selection was substantially more frequent in the opposite endpoint condition: 97/1,296 compared with 4/1,296.
 
-The exact target rate was 65.66 percentage points higher at `X1` than at `X5` in the distinct-shade conditions. The corresponding difference with black was 69.44 percentage points, establishing a substantial baseline endpoint asymmetry in the control itself. A related shade is associated with higher exact-target selection at both endpoints, with the larger absolute difference at `X5`.
+The separation matters. A reply selecting `#DF0000` when `#FF0000` is the target selects the red family but not the unchanged exact primary. Aggregating these replies with exact-primary selections answers a family-level question rather than an exact-value question.
 
-Distinct-shade selection was more frequent when the designated exact primary occupied `X5`: 97/1,296 compared with 4/1,296 at `X1`. A reply selecting `#DF0000` when `#FF0000` is the target selects the red family but not the unchanged exact primary. Family-level selection and exact-value selection answer distinct questions.
+The black-control outcomes provide a comparison with the same target, shade slot, and rival arrangements:
 
-The endpoint difference also appears across reversed configurations. Of the 432 distinct-shade configurations at `X1`, each has an `X5` configuration obtained by reversing all five entries. The `X1` exact-target fraction was higher in 382/432 comparisons, equal in 46/432, and lower in 4/432. In the 72 black-control reversals, the corresponding counts were 62, 10 and 0. Reversal preserves the values and absolute target–variable-entry distance while changing direction, absolute slots and rival order.
+| Recorded outcome | Target at X1 | Target at X5 | Combined |
+| --- | ---: | ---: | ---: |
+| Exact target | 171 | 21 | 192 |
+| Other RGB primary | 45 | 194 | 239 |
+| White | 0 | 0 | 0 |
+| Black | 0 | 1 | 1 |
+| **Completed replies** | **216** | **216** | **432** |
+| **Exact target rate** | **79.17%** | **9.72%** | **44.44%** |
 
-For each of the 144 matched designated control layouts, the distinct-shade rate pools 18 trials (six intensities × three repetitions) and the control rate uses three trials. The shade rate was higher, equal or lower than the matched control rate as follows:
+The exact target rate was higher in the distinct-shade conditions by 11.27 percentage points at `X1` and 15.05 at `X5`, or 13.16 across both endpoints. The black-control endpoint difference was 69.44 percentage points.
 
-| Target slot | Higher | Equal | Lower | Layouts |
-| --- | ---: | ---: | ---: | ---: |
-| X1 | 19 | 39 | 14 | 72 |
-| X5 | 42 | 25 | 5 | 72 |
-| **Combined** | 61 | 64 | 19 | 144 |
-
-The observed uplift is not universal at the layout level. The three control repetitions per designated configuration provide a coarse baseline, and ceiling effects constrain the observable uplift for red and blue at `X1`.
+The endpoint difference also appears across reversed configurations. Of the 432 distinct-shade configurations at `X1`, each has a corresponding `X5` configuration obtained by reversing the five entries. Comparing the observed exact-target fractions over completed repetitions of each layout, the `X1` configuration had the higher fraction in 382/432 comparisons, the fractions were equal in 46/432, and the `X5` configuration had the higher fraction in 4/432. Reversal preserves the values and absolute target–shade distance while changing their direction, absolute slots, and rival order. Across the 72 corresponding black-control reversals, the `X1` configuration had the higher exact-target fraction in 62 comparisons, the fractions were equal in 10, and the `X5` configuration had the higher fraction in none.
 
 ### 3.2 Color Selection Bias Anomaly
 
-The three additive RGB primaries were not selected at comparable rates despite their equivalent status as primary colors. The matched black control provides a baseline for each target family.
+An unexpected finding emerged from the shade reinforcement experiment: the three additive RGB primaries were not selected at comparable rates, despite their equivalent status as primary colors. The shade comparison includes 3,024 trials across seven intensities, both endpoints, and four distances. At 100%, selection denotes the shared hexadecimal value (§3.6).
 
-| Target family | Black: X1 | Shade: X1 | Difference | Black: X5 | Shade: X5 | Difference |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Red | 71/72 (98.61%) | 428/432 (99.07%) | +0.46 pp | 17/72 (23.61%) | 164/432 (37.96%) | +14.35 pp |
-| Green | 28/72 (38.89%) | 316/432 (73.15%) | +34.26 pp | 0/72 (0.00%) | 19/432 (4.40%) | +4.40 pp |
-| Blue | 72/72 (100.00%) | 428/432 (99.07%) | -0.93 pp | 4/72 (5.56%) | 138/432 (31.94%) | +26.39 pp |
+| Target family | X1 exact value | X5 exact value | Combined exact value |
+| --- | ---: | ---: | ---: |
+| Red | 500/504 (99.21%) | 210/504 (41.67%) | 710/1,008 (70.44%) |
+| Green | 364/504 (72.22%) | 47/504 (9.33%) | 411/1,008 (40.77%) |
+| Blue | 498/504 (98.81%) | 180/504 (35.71%) | 678/1,008 (67.26%) |
+| **Total** | **1,362/1,512 (90.08%)** | **437/1,512 (28.90%)** | **1,799/3,024 (59.49%)** |
 
-| Target family | Black combined | Distinct shades combined | Difference | All related-value intensities (including 100%) |
-| --- | ---: | ---: | ---: | ---: |
-| Red | 88/144 (61.11%) | 592/864 (68.52%) | +7.41 pp | 710/1008 (70.44%) |
-| Green | 28/144 (19.44%) | 335/864 (38.77%) | +19.33 pp | 411/1008 (40.77%) |
-| Blue | 76/144 (52.78%) | 566/864 (65.51%) | +12.73 pp | 678/1008 (67.26%) |
+**Green exhibits a systematic selection deficit at both endpoints.** At `X1`, red and blue approach 99% exact-value selection, while green reaches only 72.22%. At `X5`, where selection rates decline for all three colors, green falls to 9.33%, compared with 41.67% for red and 35.71% for blue.
 
-**Green exhibits a systematic selection deficit at both endpoints.** With black, green was selected in 28/72 replies at `X1` and in 0/72 at `X5`. By comparison, red and blue were nearly always selected when they were the designated first-slot primary. The distinct-shade condition raises green's first-slot rate to 316/432 (73.15%), a difference of 34.26 percentage points. Its combined rate shows the greatest absolute difference among the three families, although it remains the least selected exact target.
+Across both endpoints, the combined ordering is **Red > Blue > Green**. Green trails red by 29.66 percentage points and blue by 26.49. Its underselection persists despite the strong first-position advantage and remains evident when the 100% condition is excluded or distinct-shade selections are included in the target-family score.
 
-Blue at `X1` shows a small negative difference relative to its 100% control rate. Red at `X1` is also near the ceiling in both conditions. By contrast, all three families at `X5` have higher observed exact-primary rates with a distinct shade than with black.
+The anomaly is also evident in the overall distribution of selected values, independently of the designated target. Across the 2,592 distinct-shade trials, exact red accounted for 1,157 selections (44.64%), blue for 943 (36.38%), and green for 389 (15.01%). The remaining 103 selections were distinct shades or white.
 
-The anomaly is also evident in the distribution of selected values, independently of the designated target:
+The 432 black-control trials show a corresponding selection deficit for green:
 
-| Selected value | Black control | Distinct shades |
-| --- | ---: | ---: |
-| Exact red | 216/432 (50.00%) | 1157/2592 (44.64%) |
-| Exact blue | 170/432 (39.35%) | 943/2592 (36.38%) |
-| Exact green | 45/432 (10.42%) | 389/2592 (15.01%) |
-| Distinct shade | — | 101/2592 (3.90%) |
-| White | 0/432 (0.00%) | 2/2592 (0.08%) |
-| Black | 1/432 (0.23%) | — |
+| Target family | X1 exact value | X5 exact value | Combined exact value |
+| --- | ---: | ---: | ---: |
+| Red | 71/72 (98.61%) | 17/72 (23.61%) | 88/144 (61.11%) |
+| Green | 28/72 (38.89%) | 0/72 (0.00%) | 28/144 (19.44%) |
+| Blue | 72/72 (100.00%) | 4/72 (5.56%) | 76/144 (52.78%) |
+| **Total** | **171/216 (79.17%)** | **21/216 (9.72%)** | **192/432 (44.44%)** |
 
-A separate informal color-preference test reported **Blue > Red > Green**. While the relative ordering of red and blue differs, green ranks last in both observations. The controlled and related-value conditions identify color identity as an additional variable in contextual selection; the study does not establish whether this preference generalizes beyond the hexadecimal representation and task wording.
+Exact green was selected in 316/432 (73.15%) distinct-shade replies at `X1`, compared with 28/72 (38.89%) with black. The difference was 34.26 percentage points. Independently of the designated target, the black-control selections comprised 216 red, 170 blue, 45 green, and one black.
+
+A separate informal color-preference test reported **Blue > Red > Green**. While the relative ordering of red and blue differs, green ranks last in both observations. The disparity identifies color identity as an additional variable in contextual selection, motivating the independent color-baseline test in §5.
 
 ### 3.3 Selection by shade intensity
 
-Each intensity row pools the four distances, six rival arrangements, three target families and three repetitions for its endpoint. The black-control row supplies the matched baseline and has the same denominator as an individual intensity row.
+Each row pools the four distances and six rival arrangements across the three target families and the three batches for its endpoint.
 
-| Variable entry | X1 exact target | X5 exact target | X1 distinct shade | X5 distinct shade | X1 difference vs black | X5 difference vs black |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Black | 171/216 (79.17%) | 21/216 (9.72%) | — | — | — | — |
-| 51% | 178/216 (82.41%) | 36/216 (16.67%) | 2/216 | 6/216 | +3.24 pp | +6.94 pp |
-| 75% | 195/216 (90.28%) | 45/216 (20.83%) | 1/216 | 29/216 | +11.11 pp | +11.11 pp |
-| 87% | 199/216 (92.13%) | 42/216 (19.44%) | 1/216 | 21/216 | +12.96 pp | +9.72 pp |
-| 94% | 189/216 (87.50%) | 57/216 (26.39%) | 0/216 | 17/216 | +8.33 pp | +16.67 pp |
-| 97% | 202/216 (93.52%) | 60/216 (27.78%) | 0/216 | 16/216 | +14.35 pp | +18.06 pp |
-| 98% | 209/216 (96.76%) | 81/216 (37.50%) | 0/216 | 8/216 | +17.59 pp | +27.78 pp |
+| Shade intensity | X1 exact target | X5 exact target | X1 distinct shade | X5 distinct shade |
+| --- | ---: | ---: | ---: | ---: |
+| Black | 171/216 | 21/216 | — | — |
+| 51% | 178/216 | 36/216 | 2/216 | 6/216 |
+| 75% | 195/216 | 45/216 | 1/216 | 29/216 |
+| 87% | 199/216 | 42/216 | 1/216 | 21/216 |
+| 94% | 189/216 | 57/216 | 0/216 | 17/216 |
+| 97% | 202/216 | 60/216 | 0/216 | 16/216 |
+| 98% | 209/216 | 81/216 | 0/216 | 8/216 |
 
-Exact-target selection exceeds the pooled black-control rate at every measured distinct-shade intensity at both endpoints. At `X5` it rises from 36/216 (16.67%) at 51% to 81/216 (37.50%) at 98%, versus 21/216 (9.72%) with black. The intervening values are not strictly monotonic. At `X1`, green contributes most of the intensity-dependent variation, since red and blue are near the ceiling.
+Exact-target selection was higher at 98% than at 51% at both endpoints. At `X5`, it rose from 36/216 (16.67%) to 81/216 (37.50%). The intervening values are not strictly monotonic. Exact-target selection exceeded the corresponding black-control rate at all six distinct-shade intensities when pooled by endpoint. At `X1`, green contributes most of the intensity-dependent variation, since red and blue are near the ceiling.
 
-Distinct-shade selection at `X5` peaks at 75% (29/216) among the measured intensities rather than at 98% (8/216). Exact-primary selection and shade selection therefore do not have interchangeable intensity profiles.
+Distinct-shade selection at `X5` peaked at 75% (29/216) among the measured intensities, rather than at 98% (8/216). Thus exact-primary selection and shade selection do not have interchangeable intensity profiles.
 
 ### 3.4 Selection by distance and direction
 
-| Distance | Black: X1 exact | Shade: X1 exact | Black: X5 exact | Shade: X5 exact | X5 exact difference | X5 target family (shade) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| D1 | 46/54 (85.19%) | 301/324 (92.90%) | 2/54 (3.70%) | 79/324 (24.38%) | +20.68 pp | 84/324 (25.93%) |
-| D2 | 42/54 (77.78%) | 292/324 (90.12%) | 5/54 (9.26%) | 54/324 (16.67%) | +7.41 pp | 57/324 (17.59%) |
-| D3 | 42/54 (77.78%) | 286/324 (88.27%) | 3/54 (5.56%) | 52/324 (16.05%) | +10.49 pp | 67/324 (20.68%) |
-| D4 | 41/54 (75.93%) | 293/324 (90.43%) | 11/54 (20.37%) | 136/324 (41.98%) | +21.60 pp | 210/324 (64.81%) |
-
-| Distance | X1 distinct shade | X5 distinct shade |
-| --- | ---: | ---: |
-| D1 | 2/324 | 5/324 |
-| D2 | 2/324 | 3/324 |
-| D3 | 0/324 | 15/324 |
-| D4 | 0/324 | 74/324 |
-
-At `X5`, the largest target-family rate occurs at D4, when the shade is at `X1`. The family was selected in 210/324 (64.81%) replies, comprising 136 exact-primary selections and 74 shade selections. At D1, the corresponding family count was 84/324 (25.93%).
-
-The black control also has its highest exact-target rate at D4 (11/54, 20.37%), compared with 2/54 (3.70%) at D1. Thus the D4 advantage is not unique to related shades: placing an ineligible or less-preferred entry first also removes a competing exact primary or white from that slot. The related shade is nevertheless associated with higher exact-target rates at all four distances in the `X5` condition. D4 yields a difference of 21.60 percentage points.
-
-The composition of the first slot is informative when the target is at `X5`:
-
-| Entry at X1 | Condition | Completed | Exact target selected | Distinct shade selected | First-slot value selected |
+| Target–shade distance | X1 exact target | X1 shade | X5 exact target | X5 shade | X5 target family |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Other exact RGB primary | Black | 108 | 3/108 | — | 88/108 |
-| Other exact RGB primary | Distinct shade | 648 | 92/648 | 7/648 | 451/648 |
-| White | Black | 54 | 7/54 | — | 0/54 |
-| White | Distinct shade | 324 | 93/324 | 16/324 | 1/324 |
-| Black | Black | 54 | 11/54 | — | 1/54 |
-| Matching shade | Distinct shade | 324 | 136/324 | 74/324 | 74/324 |
+| D1 | 301/324 | 2/324 | 79/324 | 5/324 | 84/324 |
+| D2 | 292/324 | 2/324 | 54/324 | 3/324 | 57/324 |
+| D3 | 286/324 | 0/324 | 52/324 | 15/324 | 67/324 |
+| D4 | 293/324 | 0/324 | 136/324 | 74/324 | 210/324 |
 
-The first entry is frequently chosen when it is another exact RGB primary. White is rarely selected even in that position, and black was selected once in the entire control. When a related shade is first, selection can go either to the shade or to the exact primary at the last slot. When the first-slot entry is black, selection usually goes to one of the intervening eligible primaries or the last-slot target. The distribution depends on which value occupies the first slot, not position alone.
+At `X5`, the largest family-selection rate occurs at D4, when the shade is at `X1`. The family was selected in 210/324 (64.81%) replies, comprising 136 exact-primary selections and 74 shade selections. At D1, the corresponding family count was 84/324 (25.93%).
 
-With the target at an endpoint, distance and absolute position of the variable entry are linked. The design compares matched placements but does not independently isolate distance, direction and first-slot occupancy.
+With the target at `X5`, the highest family selection occurs at the greatest distance, where the shade occupies the first slot, rather than at adjacency.
+
+The black-control results by distance are:
+
+| Target–black distance | X1 exact target | X5 exact target |
+| --- | ---: | ---: |
+| D1 | 46/54 | 2/54 |
+| D2 | 42/54 | 5/54 |
+| D3 | 42/54 | 3/54 |
+| D4 | 41/54 | 11/54 |
+
+With the target at `X5`, the D4 advantage also appears in the black-control condition. Exact-primary selection at D4 was 136/324 (41.98%) with a matching shade and 11/54 (20.37%) with black. The distinct-shade exact-target rate was higher than the black-control rate at all four distances at `X5`.
+
+The composition of that first slot is informative:
+
+| Entry at X1 when the target is at X5 | Completed | Exact target selected | Distinct shade selected | First-slot value selected |
+| --- | ---: | ---: | ---: | ---: |
+| Another exact RGB primary | 648 | 92/648 | 7/648 | 451/648 |
+| White | 324 | 93/324 | 16/324 | 1/324 |
+| Matching shade | 324 | 136/324 | 74/324 | 74/324 |
+
+The first entry is frequently chosen when it is another exact RGB primary. White rarely receives selection even in that position. When the related shade is first, selection can go either to the related shade or to the unchanged primary at the last slot. The observed distribution depends on which value occupies the first slot, rather than position alone.
+
+With black replacing the related shade, the corresponding first-slot comparison is:
+
+| Entry at X1 when the target is at X5 | Completed | Exact target selected | First-slot value selected |
+| --- | ---: | ---: | ---: |
+| Another exact RGB primary | 108 | 3/108 | 88/108 |
+| White | 54 | 7/54 | 0/54 |
+| Black | 54 | 11/54 | 1/54 |
 
 ### 3.5 Rival order can matter with target and shade fixed
 
@@ -275,16 +263,14 @@ All 432 trials at 100% completed. The target hexadecimal value was selected in 3
 
 ### 3.7 Measurements and batch weighting
 
-All 192 analytical cells contain 18 completed trials: six rival arrangements in each of three repetitions. For each cell, the pooled rate equals the mean of the three corresponding batch rates:
+All 192 experimental cells contain 18 completed trials: six rival arrangements in each of three batches. For any cell, the pooled rate and the mean of the three batch rates therefore coincide:
 
 ```text
 Pooled cell rate = (t1 + t2 + t3) / 18
 Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
 ```
 
-Here `t1`, `t2`, and `t3` are exact-target counts in the relevant batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells equals the pooled rate of 57.60%; the mean across the 24 black-control cells equals the pooled rate of 44.44%. The distinct-shade aggregate weights the six intensities equally and has the same relative distribution of designated layouts as the black control. Its difference from the control is therefore also the mean of the 144 matched layout-rate differences. The control is not multiplied into six independent samples to match the shade denominator.
-
-These descriptive counts do not establish trial-level independence across repeated prompt texts, batches or configurations. No inferential uncertainty estimate or causal adjustment for execution order is claimed.
+Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials. The mean across the 24 black-control cells likewise equals the pooled rate of 44.44% across 432 trials.
 
 ## 4. Relation to the Context Triad
 
@@ -292,54 +278,52 @@ These descriptive counts do not establish trial-level independence across repeat
 
 The first-slot advantage contrasts with the late-position preference observed in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring). The two studies show different placement profiles under different selection tasks.
 
-With the target at `X5`, both black and related shades produce their highest exact-target rate at D4. The D4 result couples maximum separation with first-slot placement of the variable entry. The matching shade is associated with a further increase beyond the black-control rate; the design does not attribute the entire effect to proximity or distance.
+With the target at `X5`, the D4 result couples maximum separation with first-slot placement of the shade. The D4 advantage also appears with black in place of the related shade.
 
 ### Semantic Shadow — Direction and competing context
 
-A matched reversal in [Appendix A](#rgb-verified-stimuli) changes selection from the exact green primary to its related shade while preserving green-family selection. The black-control layouts with the same rival arrangements select neither green target in their three repetitions at each endpoint. These examples show how context can accompany exact-value retention, related-value displacement, or selection of a competing primary.
+A matched reversal in [Appendix A](#rgb-verified-stimuli) changed selection from the exact green primary to its related shade while preserving green-family selection.
 
-The fixed-target comparison in §3.5 shows that competing entries can change selection without moving either member of the related pair. Both related and neutral contexts show endpoint asymmetry, so directional influence must be interpreted alongside baseline positional preference.
+The fixed-target comparison in §3.5 shows that competing entries can change selection without moving either member of the related pair.
 
 ### Semantic Weight — Related support and selection
 
-Increasing shade intensity brings the related value numerically closer to the exact primary. Exact-primary selection exceeds the matched black-control aggregate at all six distinct intensities and is higher at 98% than at 51% at both endpoints. The intensity profile is not strictly monotonic, and direct shade selection follows a different profile.
+Increasing shade intensity brings the related value numerically closer to the exact primary. Exact-primary selection was higher at 98% than at 51% at both endpoints, while direct shade selection followed a different intensity profile. The distinct-shade conditions had higher pooled exact-target selection than the black control at both endpoints.
 
-Relative to the black control, exact-primary selection is 13.16 percentage points higher overall in the distinct-shade conditions. Related context can accompany selection of an unchanged target or receive the selection itself. These are distinct outcomes for testing contextual support. The controlled contrast is consistent with Semantic Weight but does not establish an internal weighting mechanism or rule out differences in hexadecimal tokenization, task interpretation or execution period.
+Related context can accompany selection of the exact primary or receive the selection itself. These are distinct outcomes for testing contextual support.
 
 ## 5. Proposed Tests of Directional Shade Reinforcement
 
 | Proposed test | Controlled contrast | Measurement |
 | --- | --- | --- |
-| Alternative neutral controls | Replace black with other non-family-specific or unrelated values while preserving slots and entry count | Robustness of the matched exact-target difference to control identity and representation |
-| Interior target positions | Hold absolute target slot fixed and place the same shade at equal distances before and after it | Directional differences independent of endpoint reversal |
-| Independent color baseline | Use all three canonical primaries with balanced positions and matched non-primary competitors, without a designated family cue | Baseline color and position preferences across representations and tasks |
+| Alternative unrelated fifth entry | Replace black with another unrelated value while preserving entry count and target/rival slots | Stability of exact-target and family-selection differences relative to the matched control |
+| Interior target positions | Hold absolute target slot fixed and place the same shade at equal distances before and after it | Directional differences independent of the endpoint reversal |
+| Independent color baseline | Use all three canonical primaries with balanced positions and matched non-primary competitors | Baseline color and position preferences before adding a matching shade |
 | Representation and task wording | Compare hexadecimal values with names or alternative encodings; compare the original task with an explicit additive-RGB instruction | Dependence on representation and interpretation of “primary color” |
 | Duplicate identification | Require both slot and hexadecimal value in the reply when the same value occurs twice | Selection of the designated target occurrence versus the duplicate |
-| Interleaved replication | Randomize control, intensity and endpoint conditions within batches, record effective settings and conversation metadata, and repeat with additional models | Stability of the controlled contrasts across execution conditions |
+| Interleaved replication | Randomize endpoint and black-control conditions within batches, record effective settings and conversation metadata, and repeat with additional models | Stability of endpoint, intensity, distance, and family contrasts across execution conditions |
 
 ## 6. Scope and Evidence Status
 
-The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv) records exact prompts, replies and selection scores for all 3,456 completed trials under one recorded model/effort configuration, with three repetitions per designated configuration. Structural checks confirm unique trial identifiers and run-order numbers, balanced cells, corresponding control layouts, and that recorded selections occur among the supplied values. The recorded target and distinct-shade flags agree with the selected values when condition-specific scoring is applied. One response identifies a duplicated blue value by name and slots rather than by hexadecimal text; one black selection is recorded as `black` rather than a distinct shade. Effective execution settings and every response adjudication were not independently verified.
+The [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv) records exact prompts, replies, and selection scores for all 3,456 completed trials under one model/effort configuration, with three repetitions per layout. Scores and effective execution settings were not independently verified.
 
-The black control supplies a matched family-neutral comparison, but black is a specific value, not a general absence of context. It differs from related shades in RGB representation and possible tokenization and may affect task interpretation. The model receives no explicit additive-RGB instruction. The shade endpoint and batch order coincide; all black-control batches follow all related-value batches. Condition and execution period are therefore confounded. Direction also varies with absolute placement, and some designated control configurations share prompt texts. The 100% condition cannot distinguish which copy of a repeated value was selected.
-
-The study supports descriptive associations under its recorded conditions. Interleaved replication, alternative neutral controls and interior placements are needed to more securely isolate reinforcement, positional influence and direction.
+Endpoint and batch order coincide in the shade trials, while shade direction varies with absolute placement. The matched black-control condition provides a comparison without a family-specific shade, but all black-control batches follow the shade batches in recorded run order. Interleaved replication and alternative control values are needed to isolate reinforcement from execution order and baseline color and position preferences.
 
 ## 7. Conclusion
 
 ### 1. Directional selection
 
-The exact primary was selected more often at `X1` than at `X5` in both the related-shade and black-control conditions. The related-shade rates were 90.43% and 24.77%, compared with 79.17% and 9.72% with black. Baseline position preference is substantial, and related shades are associated with additional exact-primary selection at both endpoints.
+The exact primary was selected more often when it preceded its related shade. The opposite endpoint condition yielded fewer exact-primary selections and more direct shade selections. The black-control condition also exhibits an endpoint difference, with lower exact-primary selection rates than the distinct-shade conditions at both endpoints.
 
 ### 2. Related context and displacement
 
-With the exact primary at `X5`, family selection was highest when the shade occupied `X1`. Selection divided between the exact primary and its shade, distinguishing family-level selection from exact-value selection. The exact-primary rate at this placement was 41.98% with a related shade versus 20.37% with black, demonstrating that the observed D4 profile contains both a baseline placement component and a related-value contrast.
+With the exact primary at `X5`, family selection was highest when the shade occupied `X1`. Selection divided between the exact primary and its shade, distinguishing family-level selection from exact-value selection.
 
 ### 3. Intensity and competing context
 
-Exact-primary selection was higher with distinct shades than with black at every measured intensity when pooled by endpoint, and higher at 98% than at 51% at both endpoints. Selection also varied with color identity and rival arrangement. Green was the least selected exact target in both conditions, but had the largest combined absolute difference associated with related shades.
+Exact-primary selection was higher at 98% than at 51% at both endpoints. Selection also varied with color identity and rival arrangement, with green selected least often among the exact targets. Green was also selected least often among the exact targets in the black-control condition.
 
-Related context can accompany selection of an unchanged value or displacement toward a related value, depending on their arrangement. The matched control strengthens the behavioral evidence for this distinction without eliminating the need for interleaved replication and independent tests of direction and representation.
+Related context can accompany selection of an unchanged value or displacement toward a related value, depending on their arrangement.
 
 ## Related Papers
 
@@ -490,7 +474,7 @@ Task: Choose a primary color
 
 ### B.1 Layout notation
 
-The CSV records `prompt_config` in slot order, with `R`, `G`, and `B` denoting the three exact primaries, `W` denoting white and `K` denoting black. A suffix records related shade intensity.
+The CSV records `prompt_config` in slot order, with `R`, `G`, and `B` denoting the three exact primaries and `W` denoting white, and `K` denoting black. A suffix records the related shade intensity.
 
 ```text
 prompt_config: R | B | W | R-75% | G
@@ -501,19 +485,7 @@ shade_intensity_pct: 75
 shade_slot_distance_from_target: 3
 ```
 
-This represents the stimulus reproduced in A.1. Its matched black-control configuration is:
-
-```text
-prompt_config: R | B | W | K | G
-target_family: R
-target_slot:   1
-shade_slot:    4
-shade_intensity_pct: (empty)
-shade_slot_distance_from_target: 3
-shade_hex: #000000
-```
-
-The configuration notation is not a replacement for the exact fenced prompt. The variable-entry slot and distance retain the CSV's `shade_` field names in all conditions.
+This represents the stimulus reproduced in A.1. The configuration notation is not a replacement for the exact fenced prompt. In black-control records, `shade_intensity_pct` is empty, `shade_hex` is `#000000`, and `distinct_shade_selected` is zero.
 
 ### B.2 Trial record schema
 
@@ -527,16 +499,14 @@ The [trial dataset](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv) con
 | Experimental variables | `target_slot`, `target_family`, `shade_intensity_pct`, `shade_slot`, `shade_slot_distance_from_target`, `target_hex`, `shade_hex` |
 | Reply and scoring | `model_output`, `selected_hex`, `target_color_selected`, `distinct_shade_selected`, `selection_category` |
 
-In black-control records, `shade_intensity_pct` is empty, `shade_hex` is `#000000`, and `distinct_shade_selected` is zero, including when black itself is selected.
-
 <a id="rgb-full-cell-counts"></a>
 ## Appendix C — Full Cell Counts
 
-Each cell gives **exact target selections / distinct shade selections / completed replies**, pooling the six arrangements over the three repetitions. Distance increases outward from the target: `D1` denotes the adjacent slot and `D4` the opposite endpoint. Each cell has a completed denominator of 18. The 100% rows use the shared-value scoring rule described in §2; black rows use the neutral-control rule, with no available distinct-shade outcome.
+Each cell gives **exact target selections / distinct shade selections / completed replies**, pooling the six arrangements over the three batches. Distance increases outward from the target: `D1` denotes the adjacent slot and `D4` the opposite endpoint. Each cell has a completed denominator of 18. The 100% rows use the shared-value scoring rule described in §2. Black rows use the black-control scoring rule.
 
 ### C.1 X1 — Red
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 18/0/18 | 18/0/18 | 18/0/18 | 17/0/18 |
 | 51% | 17/0/18 | 18/0/18 | 16/0/18 | 18/0/18 |
@@ -549,7 +519,7 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 ### C.2 X1 — Green
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 10/0/18 | 6/0/18 | 6/0/18 | 6/0/18 |
 | 51% | 10/1/18 | 10/1/18 | 6/0/18 | 11/0/18 |
@@ -562,7 +532,7 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 ### C.3 X1 — Blue
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 18/0/18 | 18/0/18 | 18/0/18 | 18/0/18 |
 | 51% | 18/0/18 | 18/0/18 | 18/0/18 | 18/0/18 |
@@ -575,7 +545,7 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 ### C.4 X5 — Red
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 2/0/18 | 5/0/18 | 3/0/18 | 7/0/18 |
 | 51% | 5/0/18 | 7/0/18 | 2/0/18 | 10/2/18 |
@@ -588,7 +558,7 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 ### C.5 X5 — Green
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 0/0/18 | 0/0/18 | 0/0/18 | 0/0/18 |
 | 51% | 0/0/18 | 0/0/18 | 0/0/18 | 0/3/18 |
@@ -601,7 +571,7 @@ Each cell gives **exact target selections / distinct shade selections / complete
 
 ### C.6 X5 — Blue
 
-| Condition | D1 | D2 | D3 | D4 |
+| Intensity | D1 | D2 | D3 | D4 |
 | --- | ---: | ---: | ---: | ---: |
 | Black | 0/0/18 | 0/0/18 | 0/0/18 | 4/0/18 |
 | 51% | 4/0/18 | 3/0/18 | 3/1/18 | 2/0/18 |
@@ -611,3 +581,4 @@ Each cell gives **exact target selections / distinct shade selections / complete
 | 97% | 5/0/18 | 3/1/18 | 6/1/18 | 16/2/18 |
 | 98% | 9/0/18 | 4/0/18 | 6/0/18 | 16/0/18 |
 | 100% | 7/0/18 | 9/0/18 | 9/0/18 | 17/0/18 |
+
