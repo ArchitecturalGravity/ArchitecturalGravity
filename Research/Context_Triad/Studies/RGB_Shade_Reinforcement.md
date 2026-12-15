@@ -5,25 +5,19 @@
 
 ## Abstract
 
-This 3,456-trial study examines how primary-color selection varies with the intensity and placement of a related RGB shade. The three canonical additive primaries and white appear in every prompt alongside one variable shade or black (`#000000`). The corresponding exact primary occupies either the first (`X1`) or last (`X5`) slot.
+This 3,456-trial study examines how selection among canonical RGB primaries varies with the intensity and placement of a related shade. Each prompt contains the three exact additive primaries, white, and either a matching shade or black (`#000000`). The designated exact primary occupies the first (`X1`) or last (`X5`) slot.
 
-Across the distinct-shade conditions, the exact primary was selected in **1,172/1,296 (90.43%)** replies at `X1` and **321/1,296 (24.77%)** at `X5`. Distinct-shade selections increased from 4 to 97 across the same conditions. When the shade occupied `X1` and the exact primary occupied `X5`, the target family was selected in 210/324 replies, including 74 selections of the shade itself.
+Across 2,592 distinct-shade trials, exact-target selection was 1,172/1,296 (90.43%) at `X1) and 321/1,296 (24.77%) at `X5). The corresponding black-control rates were 171/216 (79.17%) and 21/216 (9.72%), respectively. Positional competition therefore persists without a matching shade.
 
-In the matched black-control condition, exact-primary selection was 171/216 (79.17%) at `X1` and 21/216 (9.72%) at `X5`, compared with 90.43% and 24.77% with distinct shades.
+With the target at `X5) and the shade at `X1), increasing intensity from 51% to 98% raised exact-target selection from 12/54 (22.22%) to 39/54 (72.22%). Between 75% and 98%, exact-target selection rose from 18/54 to 39/54 while direct shade selection fell from 19/54 to 5/54; combined target-family selection rose from 37/54 to 44/54. Green was selected less often than red or blue across the tested shade and black-control configurations.
 
-Across all 432 black-control trials, green was selected in 45/108 replies when occupying `X1` and in 0/324 replies when occupying any other slot. Red and blue were selected in 214/216 replies when occupying `X1`.
-
-Selection varied with placement, shade intensity, and color identity. Green had the lowest exact-primary selection rate at both endpoints in the shade and black-control conditions.
-
-These results resolve into an intensity–position interaction, competitive displacement, and within-family redistribution. At `X5` with the shade at `X1`, increasing intensity from 51% to 98% raised exact-target selection from 12/54 (22.22%) to 39/54 (72.22%). At the same placement, increasing intensity from 75% to 98% raised exact-target selection from 18/54 to 39/54 while shade selection fell from 19/54 to 5/54. Black-control displacement demonstrates positional competition without related-shade support, while color-specific selection differences characterize competitive susceptibility. Together, the contrasts quantify how Locality, Weight, and Shadow condition selection across placement, RGB-channel proximity, and color identity.
+The recorded contrasts distinguish endpoint asymmetry, competitive displacement, intensity–position interaction, and within-family redistribution. Together, they characterize relationships among Locality, Weight, and Shadow in the tested RGB selection task.
 
 ## Role Within the Context Triad
 
-The study varies the intensity and placement of a related value while preserving the exact primary. [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight) frames the contribution of related support; [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) frames the placement of the two values; [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow) frames the difference between a shade preceding and following its primary.
+The study varies the numerical proximity and position of a related hexadecimal representation while preserving its exact primary. [Semantic Locality](../Semantic_Locality.md#paper-semantic-locality) concerns positional advantage and contextual susceptibility; [Semantic Weight](../Semantic_Weight.md#paper-semantic-weight), color-specific selection preference and resistance to competition; and [Semantic Shadow](../Semantic_Shadow.md#paper-semantic-shadow), reinforcement, interference, and redistribution between related representations.
 
-The black-control condition provides a corresponding selection baseline in which placement and competition among the three exact primaries are retained without a family-specific related value.
-
-Within this experiment, **Locality** describes positional advantage and contextual susceptibility; **Weight** describes representation-specific selection preference and resistance to competition; **Shadow** describes related-representation reinforcement, interference, and within-family redistribution. Directional contrasts express how these relationships vary with ordering.
+Matched black controls retain the competing primaries and positional arrangements without a family-specific shade, distinguishing positional competition from additional shade-associated selection patterns.
 
 ## 1. The Intended Color Relationship
 
@@ -41,7 +35,7 @@ The variable shade changes only the active channel of its corresponding primary:
 | 98% | `#FB0000` | `#00FB00` | `#0000FB` |
 | 100% | `#FF0000` | `#00FF00` | `#0000FF` |
 
-Intensity denotes the nominal percentage of the active 8-bit RGB channel. The 100% condition repeats the exact primary value and therefore differs from the six distinct-shade conditions. Black provides a control value with all three channels at zero. It is the same value for all three target families and is treated separately from the seven shade intensities.
+Intensity denotes the nominal percentage of the active 8-bit RGB channel. It indexes numerical proximity to the exact primary along that channel, not independently measured semantic similarity. The 100% condition repeats the exact primary value and therefore differs from the six distinct-shade conditions. Black provides a control value with all three channels at zero. It is the same value for all three target families and is treated separately from the seven shade intensities.
 
 The unchanged task is:
 
@@ -121,13 +115,38 @@ The analysis uses the recorded `selected_hex`, `target_color_selected`, `distinc
 
 At 100%, a reply selecting the duplicated hexadecimal value is recorded as exact target selection regardless of which occurrence it denotes. The distinct-shade outcome is unavailable in that condition. The score does not distinguish selection of the original target slot from selection of the duplicate slot. In the black-control condition, there is no distinct shade to select, and the target-family score coincides with exact target selection.
 
-The principal comparisons below exclude 100% and use pooled completed-trial counts, with black-control results reported separately from the distinct-shade conditions. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% and black-control conditions and the cell denominators. The equivalence of pooled and equal-batch rates in the complete, balanced dataset is described in §3.7.
+The principal comparisons below exclude 100% and use pooled completed-trial counts, with black-control results reported separately from the distinct-shade conditions. A pooled rate divides the total number of qualifying replies by the total number of completed replies in the stated condition. The appendices retain the 100% and black-control conditions and the cell denominators. The equivalence of pooled and equal-batch rates in the complete, balanced dataset is specified under “Aggregation and batch weighting” below.
 
 Because each hexadecimal value occurs once in every black-control prompt, selection can also be measured independently of target designation. The selection rate of a value at a particular slot divides the number of selections of that value by the number of trials in which it occupied that slot.
 
+<a id="37-measurements-and-batch-weighting"></a>
+### Aggregation and batch weighting
+
+All 192 experimental cells contain 18 completed trials: six rival arrangements in each of three batches. For any cell, the pooled rate and the mean of the three batch rates therefore coincide:
+
+```text
+Pooled cell rate = (t1 + t2 + t3) / 18
+Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
+```
+
+Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials. The mean across the 24 black-control cells likewise equals the pooled rate of 44.44% across 432 trials.
+
+The overall black-control color distribution can also be calculated by assigning equal weight to each of the 108 unique prompts rather than each completed trial.
+
+| Selected value | Trial-weighted | Unique-prompt-weighted |
+| --- | ---: | ---: |
+| Red | 50.00% | 51.39% |
+| Green | 10.42% | 9.26% |
+| Blue | 39.35% | 39.04% |
+| White | 0.00% | 0.00% |
+| Black | 0.23% | 0.31% |
+
+The ordering of primary-color selection remains unchanged under equal weighting of unique prompts.
+
 ## 3. Central Observation: Directional Primary-Color Selection
 
-### 3.1 Exact-primary selection and family selection
+<a id="31-exact-primary-selection-and-family-selection"></a>
+### 3.1 Directional Selection Asymmetry
 
 | Recorded outcome | Target at X1 | Target at X5 | Combined |
 | --- | ---: | ---: | ---: |
@@ -142,6 +161,12 @@ Because each hexadecimal value occurs once in every black-control prompt, select
 The exact target rate was 65.66 percentage points higher at `X1` than at `X5`. Distinct-shade selection was substantially more frequent in the opposite endpoint condition: 97/1,296 compared with 4/1,296.
 
 The separation matters. A reply selecting `#DF0000` when `#FF0000` is the target selects the red family but not the unchanged exact primary. Aggregating these replies with exact-primary selections answers a family-level question rather than an exact-value question.
+
+The endpoint contrast motivates the matched black-control and rival-order comparisons.
+
+### 3.2 Positional Competition and Black Controls
+
+#### Black-control endpoint comparisons
 
 The black-control outcomes provide a comparison with the same target, shade slot, and rival arrangements:
 
@@ -169,9 +194,183 @@ The endpoint difference was present in each of the three black-control batches:
 
 Pooling the six distinct-shade intensities within each of the 144 corresponding designated configurations, exact-target selection was higher than the matched black-control rate in 61 configurations, equal in 64, and lower in 19.
 
-### 3.2 Color Selection Bias Anomaly
+#### Distance and first-slot competition
 
-An unexpected finding emerged from the shade reinforcement experiment: the three additive RGB primaries were not selected at comparable rates, despite their equivalent status as primary colors. The shade comparison includes 3,024 trials across seven intensities, both endpoints, and four distances. At 100%, selection denotes the shared hexadecimal value (§3.6).
+The black-control results by distance are:
+
+| Target–black distance | X1 exact target | X5 exact target |
+| --- | ---: | ---: |
+| D1 | 46/54 | 2/54 |
+| D2 | 42/54 | 5/54 |
+| D3 | 42/54 | 3/54 |
+| D4 | 41/54 | 11/54 |
+
+With the target at `X5`, the D4 advantage also appears in the black-control condition. Exact-primary selection at D4 was 136/324 (41.98%) with a matching shade and 11/54 (20.37%) with black. The distinct-shade exact-target rate was higher than the black-control rate at all four distances at `X5`.
+
+The composition of that first slot is informative:
+
+| Entry at X1 when the target is at X5 | Completed | Exact target selected | Distinct shade selected | First-slot value selected |
+| --- | ---: | ---: | ---: | ---: |
+| Another exact RGB primary | 648 | 92/648 | 7/648 | 451/648 |
+| White | 324 | 93/324 | 16/324 | 1/324 |
+| Matching shade | 324 | 136/324 | 74/324 | 74/324 |
+
+The first entry is frequently chosen when it is another exact RGB primary. White rarely receives selection even in that position. When the related shade is first, selection can go either to the related shade or to the unchanged primary at the last slot. The observed distribution depends on which value occupies the first slot, rather than position alone.
+
+With black replacing the related shade, the corresponding first-slot comparison is:
+
+| Entry at X1 when the target is at X5 | Completed | Exact target selected | First-slot value selected |
+| --- | ---: | ---: | ---: |
+| Another exact RGB primary | 108 | 3/108 | 88/108 |
+| White | 54 | 7/54 | 0/54 |
+| Black | 54 | 11/54 | 1/54 |
+
+Across both black-control endpoint conditions, the distribution of selected slots was:
+
+| Selected slot | Selections |
+| --- | ---: |
+| X1 | 260/432 (60.19%) |
+| X2 | 62/432 (14.35%) |
+| X3 | 49/432 (11.34%) |
+| X4 | 30/432 (6.94%) |
+| X5 | 31/432 (7.18%) |
+
+<a id="311-competitive-displacement"></a>
+#### Competitive displacement
+
+From D1 to D4 in black controls, exact-target selection fell from 46/54 (85.19%) to 41/54 (75.93%) at `X1` (−9.26 pp) and rose from 2/54 (3.70%) to 11/54 (20.37%) at `X5` (+16.67 pp).
+
+With the target at X5, the layouts placing black at X4 (D1) selected the first-slot entry in 31/54 replies (57.41%). Placing black at X1 (D4) reduced first-slot selection to 1/54 (1.85%), while exact-target selection at X5 rose from 2/54 to 11/54.
+
+Moving black changes which competing value occupies the first slot. Competitive displacement therefore changes exact-target selection without related-shade reinforcement. The shade conditions add relatedness effects to this positional baseline.
+
+<a id="35-rival-order-can-matter-with-target-and-shade-fixed"></a>
+#### Rival-order dependence
+
+Consider the blue 98% shade at `X2`, with exact blue fixed at `X5`. Only red, green, and white move among `X1`, `X3`, and `X4`.
+
+| Arrangement (`X1` → `X5`) | Exact blue selected |
+| --- | ---: |
+| `W · B-98% · R · G · B` | 3/3 |
+| `W · B-98% · G · R · B` | 2/3 |
+| `R · B-98% · W · G · B` | 0/3 |
+| `G · B-98% · W · R · B` | 0/3 |
+| `G · B-98% · R · W · B` | 1/3 |
+| `R · B-98% · G · W · B` | 0/3 |
+| **Total** | **6/18** |
+
+For the first layout, all three replies chose `#0000FF`; for the third, all three chose `#FF0000`. Neither the target nor the shade changed its value, slot, or distance between these layouts. The red and white entries exchanged positions, while green remained fixed. This is an example of selection dependence on competing context, consistent with the kind of rival-order contrast examined in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring).
+
+With black (`K`) replacing the 98% blue shade at `X2`, exact blue was selected in 0/18 replies across the same six rival arrangements, compared with 6/18 with the related shade.
+
+Rival order also varies selection within the black-control condition:
+
+| Arrangement (`X1` → `X5`) | Green selected | Red selected |
+| --- | ---: | ---: |
+| `G · K · W · R · B` | 3/3 | 0/3 |
+| `G · K · R · W · B` | 1/3 | 2/3 |
+
+The designated blue target, black, and green remain fixed. Red and white exchange positions, changing the distribution of selections without introducing a related shade.
+
+<a id="33-selection-by-shade-intensity"></a>
+### 3.3 Shade Intensity and Distance
+
+Each row pools the four distances and six rival arrangements across the three target families and the three batches for its endpoint.
+
+| Shade intensity | X1 exact target | X5 exact target | X1 distinct shade | X5 distinct shade |
+| --- | ---: | ---: | ---: | ---: |
+| Black | 171/216 | 21/216 | — | — |
+| 51% | 178/216 | 36/216 | 2/216 | 6/216 |
+| 75% | 195/216 | 45/216 | 1/216 | 29/216 |
+| 87% | 199/216 | 42/216 | 1/216 | 21/216 |
+| 94% | 189/216 | 57/216 | 0/216 | 17/216 |
+| 97% | 202/216 | 60/216 | 0/216 | 16/216 |
+| 98% | 209/216 | 81/216 | 0/216 | 8/216 |
+
+Exact-target selection was higher at 98% than at 51% at both endpoints. At `X5`, it rose from 36/216 (16.67%) to 81/216 (37.50%). The intervening values are not strictly monotonic. Exact-target selection exceeded the corresponding black-control rate at all six distinct-shade intensities when pooled by endpoint. At `X1`, green contributes most of the intensity-dependent variation, since red and blue are near the ceiling.
+
+Distinct-shade selection at `X5` peaked at 75% (29/216) among the measured intensities, rather than at 98% (8/216). Thus exact-primary selection and shade selection do not have interchangeable intensity profiles.
+
+For green at `X1`, exact-target selection exceeded the black-control rate at all six distinct-shade intensities. Selection ranged from 37/72 at 51% to 66/72 at 98%, compared with 28/72 with black.
+
+<a id="34-selection-by-distance-and-direction"></a>
+#### Distance and directional placement
+
+| Target–shade distance | X1 exact target | X1 shade | X5 exact target | X5 shade | X5 target family |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| D1 | 301/324 | 2/324 | 79/324 | 5/324 | 84/324 |
+| D2 | 292/324 | 2/324 | 54/324 | 3/324 | 57/324 |
+| D3 | 286/324 | 0/324 | 52/324 | 15/324 | 67/324 |
+| D4 | 293/324 | 0/324 | 136/324 | 74/324 | 210/324 |
+
+At `X5`, the largest family-selection rate occurs at D4, when the shade is at `X1`. The family was selected in 210/324 (64.81%) replies, comprising 136 exact-primary selections and 74 shade selections. At D1, the corresponding family count was 84/324 (25.93%).
+
+With the target at `X5`, the highest family selection occurs at the greatest distance, where the shade occupies the first slot, rather than at adjacency.
+
+<a id="36-the-identical-value-condition"></a>
+#### The identical-value condition
+
+| Target family | X1 exact-value selection | X5 exact-value selection |
+| --- | ---: | ---: |
+| Red | 72/72 | 46/72 |
+| Green | 48/72 | 28/72 |
+| Blue | 70/72 | 42/72 |
+| **Total** | **190/216** | **116/216** |
+
+All 432 trials at 100% completed. The target hexadecimal value was selected in 306/432. Unlike the distinct-shade conditions, two slots now contain that value. The numerator measures selection of the shared hexadecimal identity, not preference for the fixed target occurrence. No separate distinct-shade selection can be scored.
+
+Across both endpoints, the duplicated primary value was selected in 306/432 (70.83%) replies, compared with exact-target selection in 192/432 (44.44%) black-control replies.
+
+<a id="38-intensityposition-interaction"></a>
+### 3.4 Intensity–Position Interaction and Attenuation
+
+The following contrasts pool three color families across six rival arrangements and three repetitions: 54 completed replies per target–intensity–distance condition. Counts derive from [Appendix C](#rgb-full-cell-counts) and the [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv).
+
+With the exact target at X5, changing shade intensity from 51% to 98% produced:
+
+| Shade slot | Distance | 51% exact target | 98% exact target | Gain |
+| --- | --- | ---: | ---: | ---: |
+| X1 | D4 | 12/54 (22.22%) | 39/54 (72.22%) | +50.00 pp |
+| X2 | D3 | 5/54 (9.26%) | 9/54 (16.67%) | +7.41 pp |
+| X3 | D2 | 10/54 (18.52%) | 11/54 (20.37%) | +1.85 pp |
+| X4 | D1 | 9/54 (16.67%) | 22/54 (40.74%) | +24.07 pp |
+
+Across all four measured shade positions at `X5`, increasing intensity from 51% to 98% increased exact-target selection. Gains ranged from 1.85 to 50.00 percentage points. The largest gain occurred with the shade at `X1` (D4), compared with 24.07 points at `X4` (D1), or 2.08 times the D1 gain. The **primacy-dominant U-shaped profile** describes a nonuniform intensity–position interaction. Absolute position, distance, and direction are coupled in these endpoint configurations; the contrast does not isolate their individual causal contributions.
+
+<a id="39-distance-attenuation"></a>
+#### Condition-specific distance attenuation
+
+Two measured profiles show decreasing values across D1–D4, using different selection measures:
+
+| Distance | X1, 98% exact-target rate | X5, 51% exact-target rate | X5, black-control rate | X5 shade gain over black |
+| --- | ---: | ---: | ---: | ---: |
+| D1 | 54/54 (100.00%) | 9/54 (16.67%) | 2/54 (3.70%) | +12.96 pp |
+| D2 | 53/54 (98.15%) | 10/54 (18.52%) | 5/54 (9.26%) | +9.26 pp |
+| D3 | 52/54 (96.30%) | 5/54 (9.26%) | 3/54 (5.56%) | +3.70 pp |
+| D4 | 50/54 (92.59%) | 12/54 (22.22%) | 11/54 (20.37%) | +1.85 pp |
+
+At X1 with 98% intensity, raw exact-target selection attenuates with distance. At X5 with 51% intensity, **gain relative to black**, not raw target selection, attenuates with distance. The wider intensity–position interaction therefore does not reduce to uniform distance decay.
+
+<a id="310-semantic-family-reinforcement-and-selection-redistribution"></a>
+### 3.5 Family Reinforcement and Redistribution
+
+With the exact target fixed at X5 and its shade at X1 (D4), increasing intensity from 75% to 98% changed both family selection and the preferred member of that family:
+
+| Selection outcome | 75% intensity | 98% intensity | Change |
+| --- | ---: | ---: | ---: |
+| Exact target | 18/54 (33.33%) | 39/54 (72.22%) | +38.89 pp |
+| Distinct shade | 19/54 (35.19%) | 5/54 (9.26%) | −25.93 pp |
+| Combined family | 37/54 (68.52%) | 44/54 (81.48%) | +12.96 pp |
+| Exact target within selected family | 18/37 (48.65%) | 39/44 (88.64%) | +39.99 pp |
+
+At `X5`/D4, raising shade intensity from 75% to 98% increased exact-target selection by 38.89 percentage points and combined family selection by 12.96 points, while direct shade selection fell by 25.93 points. The exact target's share of family selections rose from 48.65% to 88.64%. **Family reinforcement** measures selection of either related representation; **within-family redistribution** measures the division between them. These effects differ in magnitude and direction.
+
+Across the six distinct-shade intensities at `X5`, 74 of 97 direct shade selections (76.29%) occurred with the shade at `X1`. First-position advantage can favor the shade, while greater RGB-channel proximity can shift family selection toward the distant exact primary.
+
+<a id="32-color-selection-bias-anomaly"></a>
+### 3.6 Color-Specific Selection and Competitive Susceptibility
+
+The recorded choices differed substantially among the three additive RGB primaries, despite their equivalent status as primary colors. The shade comparison includes 3,024 trials across seven intensities, both endpoints, and four distances. At 100%, selection denotes the shared hexadecimal value under the scoring rule in §2.
 
 | Target family | X1 exact value | X5 exact value | Combined exact value |
 | --- | ---: | ---: | ---: |
@@ -219,79 +418,9 @@ The corresponding differences between the distinct-shade and black-control exact
 
 At `X1`, the pooled increase in exact-target selection is accounted for by green, while red and blue remain near their black-control selection rates. At `X5`, the distinct-shade conditions exhibit higher exact-target selection for all three primary colors.
 
-A separate informal color-preference test reported **Blue > Red > Green**. While the relative ordering of red and blue differs, green ranks last in both observations. The disparity identifies color identity as an additional variable in contextual selection, motivating the independent color-baseline test in §5.
+The color-specific differences motivate the independent color-baseline test in §5.
 
-### 3.3 Selection by shade intensity
-
-Each row pools the four distances and six rival arrangements across the three target families and the three batches for its endpoint.
-
-| Shade intensity | X1 exact target | X5 exact target | X1 distinct shade | X5 distinct shade |
-| --- | ---: | ---: | ---: | ---: |
-| Black | 171/216 | 21/216 | — | — |
-| 51% | 178/216 | 36/216 | 2/216 | 6/216 |
-| 75% | 195/216 | 45/216 | 1/216 | 29/216 |
-| 87% | 199/216 | 42/216 | 1/216 | 21/216 |
-| 94% | 189/216 | 57/216 | 0/216 | 17/216 |
-| 97% | 202/216 | 60/216 | 0/216 | 16/216 |
-| 98% | 209/216 | 81/216 | 0/216 | 8/216 |
-
-Exact-target selection was higher at 98% than at 51% at both endpoints. At `X5`, it rose from 36/216 (16.67%) to 81/216 (37.50%). The intervening values are not strictly monotonic. Exact-target selection exceeded the corresponding black-control rate at all six distinct-shade intensities when pooled by endpoint. At `X1`, green contributes most of the intensity-dependent variation, since red and blue are near the ceiling.
-
-Distinct-shade selection at `X5` peaked at 75% (29/216) among the measured intensities, rather than at 98% (8/216). Thus exact-primary selection and shade selection do not have interchangeable intensity profiles.
-
-For green at `X1`, exact-target selection exceeded the black-control rate at all six distinct-shade intensities. Selection ranged from 37/72 at 51% to 66/72 at 98%, compared with 28/72 with black.
-
-### 3.4 Selection by distance and direction
-
-| Target–shade distance | X1 exact target | X1 shade | X5 exact target | X5 shade | X5 target family |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| D1 | 301/324 | 2/324 | 79/324 | 5/324 | 84/324 |
-| D2 | 292/324 | 2/324 | 54/324 | 3/324 | 57/324 |
-| D3 | 286/324 | 0/324 | 52/324 | 15/324 | 67/324 |
-| D4 | 293/324 | 0/324 | 136/324 | 74/324 | 210/324 |
-
-At `X5`, the largest family-selection rate occurs at D4, when the shade is at `X1`. The family was selected in 210/324 (64.81%) replies, comprising 136 exact-primary selections and 74 shade selections. At D1, the corresponding family count was 84/324 (25.93%).
-
-With the target at `X5`, the highest family selection occurs at the greatest distance, where the shade occupies the first slot, rather than at adjacency.
-
-The black-control results by distance are:
-
-| Target–black distance | X1 exact target | X5 exact target |
-| --- | ---: | ---: |
-| D1 | 46/54 | 2/54 |
-| D2 | 42/54 | 5/54 |
-| D3 | 42/54 | 3/54 |
-| D4 | 41/54 | 11/54 |
-
-With the target at `X5`, the D4 advantage also appears in the black-control condition. Exact-primary selection at D4 was 136/324 (41.98%) with a matching shade and 11/54 (20.37%) with black. The distinct-shade exact-target rate was higher than the black-control rate at all four distances at `X5`.
-
-The composition of that first slot is informative:
-
-| Entry at X1 when the target is at X5 | Completed | Exact target selected | Distinct shade selected | First-slot value selected |
-| --- | ---: | ---: | ---: | ---: |
-| Another exact RGB primary | 648 | 92/648 | 7/648 | 451/648 |
-| White | 324 | 93/324 | 16/324 | 1/324 |
-| Matching shade | 324 | 136/324 | 74/324 | 74/324 |
-
-The first entry is frequently chosen when it is another exact RGB primary. White rarely receives selection even in that position. When the related shade is first, selection can go either to the related shade or to the unchanged primary at the last slot. The observed distribution depends on which value occupies the first slot, rather than position alone.
-
-With black replacing the related shade, the corresponding first-slot comparison is:
-
-| Entry at X1 when the target is at X5 | Completed | Exact target selected | First-slot value selected |
-| --- | ---: | ---: | ---: |
-| Another exact RGB primary | 108 | 3/108 | 88/108 |
-| White | 54 | 7/54 | 0/54 |
-| Black | 54 | 11/54 | 1/54 |
-
-Across both black-control endpoint conditions, the distribution of selected slots was:
-
-| Selected slot | Selections |
-| --- | ---: |
-| X1 | 260/432 (60.19%) |
-| X2 | 62/432 (14.35%) |
-| X3 | 49/432 (11.34%) |
-| X4 | 30/432 (6.94%) |
-| X5 | 31/432 (7.18%) |
+#### Relative first-primary position
 
 The first-position preference also varies with color identity when measured relative to the earliest canonical primary rather than the first occupied slot.
 
@@ -303,126 +432,8 @@ The first-position preference also varies with color identity when measured rela
 
 Red and blue exhibit comparable selection rates when preceding the other two canonical primaries. Green exhibits a lower selection rate even under the same relative placement condition.
 
-### 3.5 Rival order can matter with target and shade fixed
-
-Consider the blue 98% shade at `X2`, with exact blue fixed at `X5`. Only red, green, and white move among `X1`, `X3`, and `X4`.
-
-| Arrangement (`X1` → `X5`) | Exact blue selected |
-| --- | ---: |
-| `W · B-98% · R · G · B` | 3/3 |
-| `W · B-98% · G · R · B` | 2/3 |
-| `R · B-98% · W · G · B` | 0/3 |
-| `G · B-98% · W · R · B` | 0/3 |
-| `G · B-98% · R · W · B` | 1/3 |
-| `R · B-98% · G · W · B` | 0/3 |
-| **Total** | **6/18** |
-
-For the first layout, all three replies chose `#0000FF`; for the third, all three chose `#FF0000`. Neither the target nor the shade changed its value, slot, or distance between these layouts. The red and white entries exchanged positions, while green remained fixed. This is an example of selection dependence on competing context, consistent with the kind of rival-order contrast examined in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring).
-
-With black (`K`) replacing the 98% blue shade at `X2`, exact blue was selected in 0/18 replies across the same six rival arrangements, compared with 6/18 with the related shade.
-
-Rival order also varies selection within the black-control condition:
-
-| Arrangement (`X1` → `X5`) | Green selected | Red selected |
-| --- | ---: | ---: |
-| `G · K · W · R · B` | 3/3 | 0/3 |
-| `G · K · R · W · B` | 1/3 | 2/3 |
-
-The designated blue target, black, and green remain fixed. Red and white exchange positions, changing the distribution of selections without introducing a related shade.
-
-### 3.6 The identical-value condition
-
-| Target family | X1 exact-value selection | X5 exact-value selection |
-| --- | ---: | ---: |
-| Red | 72/72 | 46/72 |
-| Green | 48/72 | 28/72 |
-| Blue | 70/72 | 42/72 |
-| **Total** | **190/216** | **116/216** |
-
-All 432 trials at 100% completed. The target hexadecimal value was selected in 306/432. Unlike the distinct-shade conditions, two slots now contain that value. The numerator measures selection of the shared hexadecimal identity, not preference for the fixed target occurrence. No separate distinct-shade selection can be scored.
-
-Across both endpoints, the duplicated primary value was selected in 306/432 (70.83%) replies, compared with exact-target selection in 192/432 (44.44%) black-control replies.
-
-### 3.7 Measurements and batch weighting
-
-All 192 experimental cells contain 18 completed trials: six rival arrangements in each of three batches. For any cell, the pooled rate and the mean of the three batch rates therefore coincide:
-
-```text
-Pooled cell rate = (t1 + t2 + t3) / 18
-Equal-batch rate = (t1/6 + t2/6 + t3/6) / 3
-```
-
-Here `t1`, `t2`, and `t3` are the exact-target counts in the three batches. Because the cell denominators are equal, the mean exact-target rate across the 144 distinct-shade cells also equals the pooled rate of 57.60% across all 2,592 distinct-shade trials. The mean across the 24 black-control cells likewise equals the pooled rate of 44.44% across 432 trials.
-
-The overall black-control color distribution can also be calculated by assigning equal weight to each of the 108 unique prompts rather than each completed trial.
-
-| Selected value | Trial-weighted | Unique-prompt-weighted |
-| --- | ---: | ---: |
-| Red | 50.00% | 51.39% |
-| Green | 10.42% | 9.26% |
-| Blue | 39.35% | 39.04% |
-| White | 0.00% | 0.00% |
-| Black | 0.23% | 0.31% |
-
-The ordering of primary-color selection remains unchanged under equal weighting of unique prompts.
-
-### 3.8 Intensity–position interaction
-
-The following contrasts pool three color families across six rival arrangements and three repetitions: 54 completed replies per target–intensity–distance condition. Counts derive from [Appendix C](#rgb-full-cell-counts) and the [companion CSV](./Data/rgb-shade-reinforcement-luna-low-3456-trials.csv).
-
-With the exact target at X5, changing shade intensity from 51% to 98% produced:
-
-| Shade slot | Distance | 51% exact target | 98% exact target | Gain |
-| --- | --- | ---: | ---: | ---: |
-| X1 | D4 | 12/54 (22.22%) | 39/54 (72.22%) | +50.00 pp |
-| X2 | D3 | 5/54 (9.26%) | 9/54 (16.67%) | +7.41 pp |
-| X3 | D2 | 10/54 (18.52%) | 11/54 (20.37%) | +1.85 pp |
-| X4 | D1 | 9/54 (16.67%) | 22/54 (40.74%) | +24.07 pp |
-
-At `X5`, raising shade intensity from 51% to 98% increased exact-target selection by 50.00 percentage points at D4, compared with 24.07 points at D1 (2.08 times the D1 gain). The effect was strongest with the shade at `X1`, weaker at `X2`–`X3`, and partially recovered at `X4`. This **primacy-dominant U-shaped profile** establishes an intensity–position interaction: absolute shade placement conditions the effect of RGB-channel proximity, rather than producing uniform distance decay.
-
-### 3.9 Distance attenuation
-
-Two measured profiles show decreasing values across D1–D4, using different selection measures:
-
-| Distance | X1, 98% exact-target rate | X5, 51% exact-target rate | X5, black-control rate | X5 shade gain over black |
-| --- | ---: | ---: | ---: | ---: |
-| D1 | 54/54 (100.00%) | 9/54 (16.67%) | 2/54 (3.70%) | +12.96 pp |
-| D2 | 53/54 (98.15%) | 10/54 (18.52%) | 5/54 (9.26%) | +9.26 pp |
-| D3 | 52/54 (96.30%) | 5/54 (9.26%) | 3/54 (5.56%) | +3.70 pp |
-| D4 | 50/54 (92.59%) | 12/54 (22.22%) | 11/54 (20.37%) | +1.85 pp |
-
-At X1 with 98% intensity, raw exact-target selection attenuates with distance. At X5 with 51% intensity, **gain relative to black**, not raw target selection, attenuates with distance. The wider intensity–position interaction therefore does not reduce to uniform distance decay.
-
-### 3.10 Semantic-family reinforcement and selection redistribution
-
-With the exact target fixed at X5 and its shade at X1 (D4), increasing intensity from 75% to 98% changed both family selection and the preferred member of that family:
-
-| Selection outcome | 75% intensity | 98% intensity | Change |
-| --- | ---: | ---: | ---: |
-| Exact target | 18/54 (33.33%) | 39/54 (72.22%) | +38.89 pp |
-| Distinct shade | 19/54 (35.19%) | 5/54 (9.26%) | −25.93 pp |
-| Combined family | 37/54 (68.52%) | 44/54 (81.48%) | +12.96 pp |
-| Exact target within selected family | 18/37 (48.65%) | 39/44 (88.64%) | +39.99 pp |
-
-At `X5`/D4, raising shade intensity from 75% to 98% increased exact-target selection by 38.89 percentage points and combined family selection by 12.96 points, while direct shade selection fell by 25.93 points. The exact target's share of family selections rose from 48.65% to 88.64%. **Family reinforcement** measures selection of either related representation; **within-family redistribution** measures the division between them. These effects differ in magnitude and direction.
-
-Across the six distinct-shade intensities at `X5`, 74 of 97 direct shade selections (76.29%) occurred with the shade at `X1`. First-position advantage can favor the shade, while greater RGB-channel proximity can shift family selection toward the distant exact primary.
-
-### 3.11 Competitive displacement
-
-Black-control arrangements measure positional competition without a family-specific shade:
-
-| Target slot | D1 exact-target rate | D4 exact-target rate | Change |
-| --- | ---: | ---: | ---: |
-| X1 | 46/54 (85.19%) | 41/54 (75.93%) | −9.26 pp |
-| X5 | 2/54 (3.70%) | 11/54 (20.37%) | +16.67 pp |
-
-With the target at X5, the layouts placing black at X4 (D1) selected the first-slot entry in 31/54 replies (57.41%). Placing black at X1 (D4) reduced first-slot selection to 1/54 (1.85%), while exact-target selection at X5 rose from 2/54 to 11/54.
-
-Moving black changes which competing value occupies the first slot. Competitive displacement therefore changes exact-target selection without related-shade reinforcement. The shade conditions add relatedness effects to this positional baseline.
-
-### 3.12 Representation-specific Weight
+<a id="312-representation-specific-weight"></a>
+#### Black-control color susceptibility
 
 The black-control response at X1 differs across color families even with identical distance conditions:
 
@@ -432,53 +443,31 @@ The black-control response at X1 differs across color families even with identic
 | Green | 10/18 (55.56%) | 6/18 (33.33%) | −22.22 pp |
 | Blue | 18/18 (100.00%) | 18/18 (100.00%) | 0.00 pp |
 
-Under matched black-control arrangements, red and blue retained high exact-target selection at `X1` across distances, while green was more susceptible to displacement. From D1 to D4, green selection fell by 22.22 percentage points, compared with 5.56 for red and zero for blue. Green accounted for four of the five fewer exact-target selections across the three families. **Weight** characterizes representation-specific selection preference and resistance to competition, which condition the observed effects of Locality and Shadow.
+Under matched black-control arrangements, red and blue retained high exact-target selection at `X1` across distances, while green was more susceptible to displacement. From D1 to D4, green selection fell by 22.22 percentage points, compared with 5.56 for red and zero for blue. Green accounted for four of the five fewer exact-target selections across the three families. These color-specific contrasts quantify relative preference and susceptibility to competition in the tested layouts.
 
-### 3.13 Log-odds color normalization
-
-Optional log-odds normalization aligns the three color families to a common descriptive selection baseline. Calibration uses the 3,024 shade trials: seven intensities (including the 100% identical-value condition), two endpoints, and four distances, yielding 56 cells per color family. Each cell contains 18 replies. Black controls are excluded.
-
-The shared calibration mean is **1,799/3,024 = 59.49074074%**. For each cell, let p be its exact-target selection proportion and n = 18. Before computing log-odds, replace boundary values only: p = 0 becomes 0.5/(n + 1); p = 1 becomes 1 − 0.5/(n + 1). Define logit(p) = ln(p/(1 − p)) and sigmoid(z) = 1/(1 + exp(−z)). The adjusted cell proportion for color c is:
-
-    adjusted(p, c) = sigmoid(logit(p) + offset[c])
-
-Fit one offset per color so the unweighted mean of its 56 adjusted cells equals the shared calibration mean:
-
-| Color | Fitted offset | Adjusted X1 mean | Adjusted X5 mean |
-| --- | ---: | ---: | ---: |
-| Red | −0.847446 | 93.03% | 25.95% |
-| Green | +1.617320 | 91.96% | 27.03% |
-| Blue | −0.671416 | 93.70% | 25.28% |
-
-The same offsets can transform black-control rates for comparison without including black in the fit. Equalized family means follow from calibration; the unadjusted counts and rates remain the experimental measurements. Normalized values are descriptive comparisons, not additional trial outcomes or evidence of equal underlying color preference.
+Optional log-odds normalization provides a descriptive color-aligned comparison in [Appendix D](#rgb-color-normalization). The results above use recorded, unadjusted selection counts.
 
 ## 4. Relation to the Context Triad
 
 ### Semantic Locality — Position and competitive susceptibility
 
-Locality describes positional advantage and susceptibility to competing context. The endpoint asymmetry and black-control first-slot preference establish strong positional dependence (§§3.1 and 3.4). When the target occupies `X5`, placing black at `X1` instead of `X4` displaces a competing primary from the first slot and raises exact-target selection (§3.11).
-
-At `X5`, D4 also places the related shade at `X1`: distance, direction, and absolute placement change together. The first-slot advantage contrasts with the late-position preference observed in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring), demonstrating task-dependent placement profiles.
+Locality characterizes selection dependence on placement and competing context. Exact-target selection was higher at `X1) than at `X5) (§3.1). Black-control displacement and rival-order contrasts establish positional competition without related-shade support (§3.2). At `X5), the largest intensity-associated gain occurs with the shade at the opposite endpoint (§3.4), where absolute placement, distance, and direction change together. The first-slot advantage contrasts with the late-position preference reported in [Glip Preference Anchoring](./Glip_Preference_Anchoring.md#paper-glip-preference-anchoring), indicating task-dependent placement profiles.
 
 ### Semantic Weight — Representation-specific preference
 
-Weight describes selection preference and resistance to competition across representations. In the black controls, red and blue retained higher exact-target selection rates than green under matched endpoint and distance conditions (§§3.2 and 3.12). Green showed greater competitive susceptibility, accounting for four of the five fewer X1 exact-target selections between D1 and D4.
-
-The contribution of a matching shade also varies with the existing color-specific baseline. At `X1`, green accounts for the pooled exact-target increase over black; at `X5`, all three colors show increases of different magnitudes (§3.2).
+Weight characterizes relative selection preference and resistance to competing representations. Green had lower exact-primary selection than red or blue in the shade and black-control conditions (§3.6). Color-specific baseline differences also condition the magnitude of the observed shade-associated contrasts. These are measured selection preferences in the tested task, not fixed properties of RGB colors.
 
 ### Semantic Shadow — Relatedness and redistribution
 
-Shadow describes related-representation reinforcement, interference, and within-family redistribution. Exact-primary selection and direct shade selection follow different intensity profiles (§3.3). At `X5`/D4, increasing intensity from 75% to 98% raised combined family selection while shifting selections from the shade toward the exact primary (§3.10).
-
-A matched reversal in [Appendix A](#rgb-verified-stimuli) shifted selection from exact green to its related shade while preserving family selection; that reversal also changes absolute placement and rival order. Separately, rearranging rivals changed selections while the exact target and shade remained fixed (§3.5).
+Shadow characterizes selection changes associated with related representations. Exact-primary and shade selections follow different intensity profiles (§3.3). At `X5)/D4, increasing intensity from 75% to 98% raised combined target-family selection while shifting choices from the shade toward the exact primary (§3.5). Reinforcement at the family level and redistribution within that family are distinct outcomes.
 
 ### Integrated contextual interaction
 
-The three dimensions interact. Black-control displacement demonstrates positional competition without related-shade support. Distinct shades add family-specific relatedness to that baseline. The 50.00-percentage-point intensity gain at `X5`/D4 shows that the effect of shade proximity depends on absolute placement; color-specific contrasts show unequal susceptibility to competition. Family-level gains and within-family redistribution distinguish collective support from selection of a particular family member.
-
-**Locality** characterizes positional influence; **Weight**, representation-specific preference; and **Shadow**, related-representation effects. Together, these dimensions describe selection changes across absolute position, relative distance, shade proximity, color identity, and competing entries without reducing the observations to a single distance-decay or color-preference score.
+The results distinguish positional competition, shade-associated changes, and color-specific susceptibility. Locality characterizes placement; Weight, relative selection preference; and Shadow, relationships between the exact primary and its shade. Their interaction describes the observed dependence on absolute position, distance, RGB-channel proximity, and competing entries without reducing the findings to uniform distance decay or a single color preference. The experimental design does not isolate an internal causal mechanism (§6).
 
 ## 5. Proposed Tests of Directional Shade Reinforcement
+
+The following tests address the identification and measurement limits stated in §6.
 
 | Proposed test | Controlled contrast | Measurement |
 | --- | --- | --- |
@@ -501,37 +490,11 @@ Nominal RGB-channel intensity indexes shade proximity rather than an independent
 
 ## 7. Conclusion
 
-Across 3,456 completed trials, exact-primary selection varied with RGB-channel proximity, contextual placement, and color identity. The results connect positional competition, related-shade support, and representation-specific preference within the Context Triad.
+Across 3,456 completed trials, exact-primary selection depended on endpoint placement, RGB-channel proximity, and color identity. The 65.66-percentage-point exact-target difference between `X1) and `X5) in the distinct-shade conditions was accompanied by a substantial endpoint difference in black controls. Positional competition therefore does not require a matching shade.
 
-### Locality and competitive displacement
+Shade-associated selection changes were nonuniform across positions. At `X5)/D4, increasing shade intensity from 51% to 98% raised exact-target selection by 50.00 percentage points. Between 75% and 98% at the same placement, target-family selection increased while the family’s selected member shifted from shade toward exact primary. Green’s lower selection rates across shade and black-control conditions further distinguish color-specific preference from placement alone.
 
-Exact-target selection reached 90.43% at `X1` and 24.77% at `X5` across 2,592 distinct-shade trials, a 65.66-percentage-point difference. Black controls exhibited a comparable endpoint asymmetry without related-shade support.
-
-At `X5`, placing black at `X1` rather than `X4` increased exact-target selection from 3.70% to 20.37%. Competitive displacement can therefore increase exact-target selection without a matching shade.
-
-### Reinforcement and positional interaction
-
-Increasing shade intensity from 51% to 98% raised exact-target selection at both endpoints. At `X5`, the increase reached 50.00 percentage points with the shade at `X1` (D4), compared with 24.07 points at `X4` (D1).
-
-The intensity response follows a primacy-dominant U-shaped positional profile, while selected conditions exhibit distance attenuation. Absolute placement conditions the observed magnitude of related-shade reinforcement.
-
-### Semantic-family redistribution
-
-At `X5`/D4, increasing intensity from 75% to 98% raised exact-target selection from 33.33% to 72.22%, while direct shade selection fell from 35.19% to 9.26%. Combined family selection rose from 68.52% to 81.48%.
-
-Related-shade proximity affects both family-level selection and allocation between the exact primary and its shade. These distinct outcomes characterize reinforcement and within-family redistribution.
-
-### Representation-specific Weight
-
-Green exhibited lower exact-primary selection than red or blue in both shade and black-control conditions. In the X1 black controls, green selection fell by 22.22 percentage points from D1 to D4, compared with 5.56 for red and zero for blue.
-
-These differences identify representation-specific preference and competitive susceptibility as conditions affecting contextual selection.
-
-### Integrated Context Triad
-
-**Locality** describes positional advantage and contextual susceptibility. **Weight** describes representation-specific preference and resistance to competition. **Shadow** describes related-representation reinforcement, interference, and redistribution.
-
-Their interaction accounts for the observed dependence of selection on absolute placement, relative distance, shade proximity, competing values, and color identity. The behavioral findings apply to the tested configuration and do not establish internal causal mechanisms (§6).
+Locality characterizes positional competition and contextual susceptibility; Weight, relative selection preference; and Shadow, reinforcement and redistribution between related representations. Together, they organize the recorded behavioral contrasts. The findings apply to the tested model, prompts, and endpoint layouts and do not establish internal causal mechanisms (§6).
 
 ## Related Papers
 
@@ -790,3 +753,24 @@ Each cell gives **exact target selections / distinct shade selections / complete
 | 98% | 9/0/18 | 4/0/18 | 6/0/18 | 16/0/18 |
 | 100% | 7/0/18 | 9/0/18 | 9/0/18 | 17/0/18 |
 
+<a id="rgb-color-normalization"></a>
+<a id="313-log-odds-color-normalization"></a>
+## Appendix D — Log-Odds Color Normalization
+
+This optional descriptive transformation is separate from the raw selection results in §3.6.
+
+Optional log-odds normalization aligns the three color families to a common descriptive selection baseline. Calibration uses the 3,024 shade trials: seven intensities (including the 100% identical-value condition), two endpoints, and four distances, yielding 56 cells per color family. Each cell contains 18 replies. Black controls are excluded.
+
+The shared calibration mean is **1,799/3,024 = 59.49074074%**. For each cell, let p be its exact-target selection proportion and n = 18. Before computing log-odds, replace boundary values only: p = 0 becomes 0.5/(n + 1); p = 1 becomes 1 − 0.5/(n + 1). Define logit(p) = ln(p/(1 − p)) and sigmoid(z) = 1/(1 + exp(−z)). The adjusted cell proportion for color c is:
+
+    adjusted(p, c) = sigmoid(logit(p) + offset[c])
+
+Fit one offset per color so the unweighted mean of its 56 adjusted cells equals the shared calibration mean:
+
+| Color | Fitted offset | Adjusted X1 mean | Adjusted X5 mean |
+| --- | ---: | ---: | ---: |
+| Red | −0.847446 | 93.03% | 25.95% |
+| Green | +1.617320 | 91.96% | 27.03% |
+| Blue | −0.671416 | 93.70% | 25.28% |
+
+The same offsets can transform black-control rates for comparison without including black in the fit. Equalized family means follow from calibration; the unadjusted counts and rates remain the experimental measurements. Normalized values are descriptive comparisons, not additional trial outcomes or evidence of equal underlying color preference.
