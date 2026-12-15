@@ -5,11 +5,11 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Studies/README.md
   url: ../../../Context_Triad/Studies/README.md
-  fingerprint: fnv1a32-eb4c9c5f
+  fingerprint: fnv1a32-a72578b6
 sections:
   context-triad-studies: |-
     This collection records individual Context Triad investigations and separates pilot observations, controlled experiments, attempted replications, and established empirical findings. Each report identifies its stimuli, outcomes, controls, and evidence limits.
   study-index: |-
-    Fox–Leopard Displacement examines pangram identification and animal choice in 360 scored trials across two prompt versions and six fixed-slot assignments. Planetary Order vs. Greek Genealogy examines how the order of nine names shifts interpretation in 390 scored trials across 13 layouts. Glip Preference Anchoring examines heading, description, position, and rival-order dependence in 360 trials across 36 layouts.
+    Fox–Leopard Displacement examines pangram identification and animal choice in 360 scored trials across two prompts and six assignments. Planetary Order vs. Greek Genealogy tests ordering of nine names across 390 trials and 13 layouts. Glip Preference Anchoring crosses labels and description positions across 360 trials. RGB Shade Reinforcement tests 3,456 RGB choices across shade intensity, endpoint placement and black controls; its position, direction and batch order are partly coupled.
   collection-conventions: |-
     Preserve exact experimental prompts, observed outputs when available, model/settings, dates, run counts, and reproducibility data. Distinguish reported categorical outcomes from supplied verbatim responses; classify proposed controls separately from executed trials and independent replications. Stable source anchors link summaries to original evidence.
