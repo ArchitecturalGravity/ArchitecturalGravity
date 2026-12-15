@@ -5,7 +5,7 @@ kind: research_reference
 source:
   path: Research/Context_Triad/Context_Triad.md
   url: ../../Context_Triad/Context_Triad.md
-  fingerprint: fnv1a32-d77563f2
+  fingerprint: fnv1a32-58909284
 section_aliases:
   paper-context-triad: context-triad
 sections:
@@ -60,7 +60,7 @@ sections:
   relationship-to-the-triad: |-
     Contextual configuration shapes interaction dynamics, which shape observable semantic influence. Keep the three levels distinct.
   scope-and-evidence-status: |-
-    The framework concerns active context and measured responses. It excludes absent or truncated context and does not infer mechanisms or causal effects from uncontrolled covariation.
+    The framework concerns behavioral influence within represented active context; absent or truncated information, training changes and tool execution are outside its scope. Four separate studies—Glip (360), Fox–Leopard (360), Planetary Order (390) and RGB Shade Reinforcement (3,456)—supply task-specific observations, not independent validation of internal causal mechanisms.
   conclusion: |-
     Measure influence through position–response profiles, semantic-continuation contrasts, and support–response contrasts, separately and in combination.
   research-atlas: |-
