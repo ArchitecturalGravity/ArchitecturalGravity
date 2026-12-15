@@ -43,13 +43,14 @@ references:
   research.swe_rebench_rights: swe_rebench_07_2026_trajectories/RIGHTS.yaml
   research.context_triad.extended: Context_Triad/Extended_Context_Triad.yaml
   research.context_triad.studies.glip: Context_Triad/Studies/Glip_Preference_Anchoring.yaml
+  research.context_triad.studies.rgb_shade_reinforcement: Context_Triad/Studies/RGB_Shade_Reinforcement.yaml
 groups:
   foundations: [research.program, research.model_native_structural_representation, research.instructional_representation]
   representation_efficiency: [research.representational_capacity_reclamation, research.syntax_efficiency, research.interpretive_efficiency]
   task_completion: [research.reasoning_interaction_substitution]
   operational_evidence: [research.operational_baseline, research.operational_leverage.index, research.operational_leverage.longitudinal, research.operational_leverage.single_workstream]
   context_triad_theory: [research.context_triad.portal, research.context_triad.index, research.context_triad.locality, research.context_triad.shadow, research.context_triad.weight, research.context_triad.context_triad_model, research.context_triad.extended]
-  context_triad_studies: [research.context_triad.studies.index, research.context_triad.studies.fox_leopard, research.context_triad.studies.planetary_chain, research.context_triad.studies.glip]
+  context_triad_studies: [research.context_triad.studies.index, research.context_triad.studies.fox_leopard, research.context_triad.studies.planetary_chain, research.context_triad.studies.glip, research.context_triad.studies.rgb_shade_reinforcement]
   methodology_and_style: [research.style_guide, research.prompt_performance.principles, research.prompt_performance.index, research.swe_rebench_csv_compatibility_plan]
   prompt_performance: [research.prompt_performance.overview, research.prompt_performance.principles, research.prompt_performance.studies.index, research.prompt_performance.agmark_runs, research.prompt_performance.index, research.prompt_performance.input_integrity, research.prompt_performance.binding, research.prompt_performance.predicates, research.prompt_performance.construction, research.prompt_performance.collections, research.prompt_performance.rendering, research.prompt_performance.composition, research.prompt_performance.checks]
   provenance_and_rights: [research.swe_rebench_rights]
@@ -104,6 +105,7 @@ routing:
   consolidation: research.context_triad.extended
   context_triad_research_atlas: research.context_triad.index
   glip_preference_anchoring: research.context_triad.studies.glip
+  rgb_shade_reinforcement: research.context_triad.studies.rgb_shade_reinforcement
 maintenance:
   path: ./README.yaml
   validator: ./validate_agent_references.py
