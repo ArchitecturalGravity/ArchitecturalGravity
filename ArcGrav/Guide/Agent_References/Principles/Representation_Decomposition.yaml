@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-ada312a1
+  fingerprint: fnv1a32-091ca569
 sections:
   ag-representation-decomposition: |-
     Separate distinct elements and consolidate wording shared by all affected elements in the nearest applicable parent. Preserve the original meaning. Apply Atomic Ideas in [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
@@ -22,11 +22,12 @@ sections:
     For one instruction, a single operand or up to three symbolic references may remain inline. Group four or more references. Group any other collection of multiple distinct operands, including mixed sets. A comma may replace “and” between atomic elements or references for simple membership. Preserve grouping requirements. Separate distinct actions even when each takes one reference. Preserve merge direction through “into” or grouped Source and Destination roles.
   ag-recognizing-structure: |-
     Inspect list items, section values, and operations for inline series, repeated verbs, and conjunctions even in correctly indented prompts. Commas and semicolons suggest possible boundaries. Determine structure from meaning:
-    - Independent criteria or constraints use unordered peers.
-    - Dependent operations use ordered steps with inputs and outputs preserved.
-    - Group only the elements governed by a condition.
-    - State the selection count above eligible choices.
-    - Rank competing criteria from P0 in decreasing precedence.
+    - Group operands beneath their shared operation.
+    - Use an unordered list for independent constraints that share a scope.
+    - Use an ordered list for dependent operations. Preserve each prerequisite result for the step that needs it.
+    - Group context beneath the condition that governs it.
+    - List eligible elements beneath the selection criteria. Preserve any specified selection count.
+    - Use a priority list in decreasing order of precedence, starting at P0. Preserve the original tie-breaking rules.
   ag-decomposition-boundary: |-
     Stop before losing or changing a relationship. Preserve roles, quantifiers, alternatives, negation, exceptions, modality, and conditions. A prerequisite creates no obligation to act. Preserve exact text, paths, identifiers, code, literal blocks, and intervals. Keep declarations before use and aliases bound to their intended source. Leave ambiguous scope unresolved until the governing context settles it.
   ag-arcgrav-applications: |-

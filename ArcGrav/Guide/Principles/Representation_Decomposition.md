@@ -235,12 +235,12 @@ Inspect the contents of each list item, section value, and operation when revisi
 
 | Mechanism | Original expression | Structural representation | Necessary condition |
 | --- | --- | --- | --- |
-| Shared operation | `Verify structure, coverage, and semantics` | Unordered children beneath `=> Verify:` | Each criterion can be verified independently |
-| Independent constraints | `Preserve headings; retain citations` | Peer items in `Constraint:` | Both requirements apply throughout the same scope |
-| Dependent operations | `Extract names; sort them; return the sorted names` | Ordered steps in `Task:` | Each dependent step receives its prerequisite result |
-| Conditional grouping | `If validation fails, report the rule and source line` | Report fields beneath the conditional operation | The condition governs both fields |
-| Selection | `Return exactly one of CSV, JSON, or XML` | Eligible values beneath `=> Return exactly one of:` | The selection count continues to govern the whole set |
-| Precedence | `Prefer fewer transfers, then shorter duration` | Ranked criteria beginning at `P0.` | The second criterion breaks a tie on the first |
+| Shared operation | `Verify structure, coverage, and semantics` | Grouped operands beneath shared operation | Each criterion can be verified independently |
+| Independent constraints | `Preserve headings; retain citations` | Unordered list | Both requirements apply throughout the same scope |
+| Dependent operations | `Extract names; sort them; return the sorted names` | Ordered list | Each dependent step receives its prerequisite result |
+| Conditional grouping | `If validation fails, report the rule and source line` | Grouped context beneath governing condition | The condition governs both fields |
+| Selection | `Return exactly one of CSV, JSON, or XML` | Eligible elements beneath selection criteria | The selection count continues to govern the whole set |
+| Precedence | `Prefer fewer transfers, then shorter duration` | Priority list | The second criterion breaks a tie on the first |
 
 A semicolon can separate either independent constraints or dependent operations. In `Extract names; sort them`, the pronoun `them` identifies the output of the first operation as the input to the second. Punctuation alone cannot determine the list type.
 
