@@ -1,7 +1,10 @@
 <a id="ag-representation-decomposition"></a>
 # Representation Decomposition
 
-**Decomposition** separates requirements, actions, or operands that need individual treatment. **Consolidation** puts their shared context in the nearest parent where it applies to every child.
+**Representation decomposition** is the convention for expressing distinct requirements individually and placing shared context in the nearest applicable parent.
+
+- **Decomposition** separates requirements, actions, or operands that need individual treatment.
+- **Consolidation** states shared context once, where it applies to every child.
 
 **Express what is shared once. Represent what is distinct individually.**
 
