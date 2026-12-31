@@ -4,30 +4,38 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-5281336c
+  fingerprint: fnv1a32-41cfad46
 sections:
   ag-representation-decomposition: |-
-    Express distinct requirements on separate lines. Keep shared context in the parent and preserve scope, order and quantity. For example, nest independent checks under each page inspection and place the single report after all inspections.
+    Apply Atomic Ideas from [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules). Represent distinct requirements individually under shared context. Preserve meaning through the original scope, membership, sequence, and precedence.
+  ag-purpose: |-
+    Inspect the contents of a single list item for multiple requirements. Express shared context once at the narrowest applicable scope. Distinguish independent values from dependent operations and competing priorities.
+  ag-linguistic-basis: |-
+    Coordinated elements may share a verb. Read each child with its parent to recover the intended expression. In “Check all headings and only the modified links,” share Check and keep each qualification with its own target.
   ag-semantic-atomicity: |-
-    Split independently verifiable responsibilities at the level the task requires. Keep the participants in a single relationship together, such as the two operands of a comparison. Length and punctuation only suggest where to inspect.
+    Keep one responsibility per element at the required level of detail. Separate individual inspections when each target can be inspected independently. Keep both operands of a comparison together and preserve merge direction. Expand a conventional operation only as required by the task.
   ag-recognizing-structure: |-
-    Inspect even correctly formatted items for comma-separated phrases, semicolon-separated clauses, repeated verbs and connecting words. Choose a structure at each level:
-    - Use unordered children for shared membership.
-    - Number dependent steps in execution order.
-    - Give P0 the highest precedence. Use P1, P2 and so on for lower priorities.
-    - Scope conditions, exceptions and targets to the narrowest common parent.
-    - State how many alternatives to choose above the eligible values.
-  ag-revising-existing-arcgrav: |-
-    Identify the outcome and governing context. Inspect items, values and operations. Reuse existing parents for shared wording. Indent children by two spaces per level. Use a colon for ordinary grouping or [explicit block binding](../../Syntax/Block_Binding.md) when a final symbol obscures ownership. Read each child with its ancestors and verify participants, conditions and frequency. Restore lost qualifications and remove added obligations.
-  ag-independent-constraints: |-
-    Use peer bullets for simultaneous constraints under the existing section. A semicolon alone establishes no sequence.
-  ag-conditional-scope: |-
-    Keep unconditional constraints outside the conditional block. In the draft example, preserve the draft in every case and report the rule identifier and source line together for each failure.
-  ag-selection-and-precedence: |-
-    State the selection count in the parent. Use priority items for the original tie-breaking rules. Preserve any choice left open by a complete tie.
+    Inspect list items, section values, and operations for inline series, repeated verbs, and conjunctions even in correctly indented prompts. Commas and semicolons suggest possible boundaries. Determine structure from meaning:
+    - Independent criteria or constraints use unordered peers.
+    - Dependent operations use ordered steps with inputs and outputs preserved.
+    - Group only the elements governed by a condition.
+    - State the selection count above eligible choices.
+    - Rank competing criteria from P0 in decreasing precedence.
   ag-decomposition-boundary: |-
-    Stop before splitting a relationship, duplicating a requirement or exposing unnecessary detail. Preserve intervals, choice counts, permissions and obligations. Passing a prerequisite alone creates no duty to act. Preserve exact text, literal blocks, identifiers, paths and code. Keep declarations before uses and aliases bound to their sources. Record ambiguous scope before choosing a hierarchy.
+    Stop before losing or changing a relationship. Preserve roles, quantifiers, alternatives, negation, exceptions, modality, and conditions. A prerequisite creates no obligation to act. Preserve exact text, paths, identifiers, code, literal blocks, and intervals. Keep declarations before use and aliases bound to their intended source. Leave ambiguous scope unresolved until the governing context settles it.
+  ag-arcgrav-applications: |-
+    Determine each level independently. The same instruction can require several list types.
+  ag-membership-and-sequence: |-
+    Nest independent defect types beneath the per-page inspection. Place the single report after all inspections as the next ordered step, outside the scope of each page.
+  ag-independent-constraints: |-
+    Reuse Constraint as the parent for simultaneous requirements. Keep quote preservation, citation retention, and heading order as peers.
+  ag-conditional-scope: |-
+    Preserve the draft on every outcome. Report rule and source line together for each failure only when failures exist. Use [Explicit Block Binding](../../Syntax/Block_Binding.md) to attach fields to the full reporting operation ending in [Results].
+  ag-selection-and-precedence: |-
+    Select one route. Rank by fewest transfers, then shortest duration, then lowest fare. Leave complete ties open when the original instruction supplies no further criterion.
+  ag-revising-existing-arcgrav: |-
+    Identify the contract, locate distinct elements, extract shared context, and select the relationship at each level. Indent two spaces per level. Use a colon for ordinary grouping or ↳ to disambiguate a trailing reference. Reconstruct each instruction with its ancestors. Repeat only while the added structure carries meaning.
   ag-verifying-representation-decomposition: |-
-    Compare original and revised behavior on cases that could reveal a change. Test multiple items with one output, simultaneous constraints, inactive conditions, per-failure details and conflicting preferences. Preserve obligations, permissions and choices.
+    Check structure separately from semantic equivalence. Compare forms on the same inputs, including multiple pages with one report, simultaneous constraints, success and failure paths, per-failure field associations, and tie-breaking. Line count alone cannot establish clarity or token savings.
   ag-relationship-to-other-principles: |-
-    [Lexical Representation](../../Principles/Lexical_Representation.md) guides word choice. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) omits recoverable wording. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Apply Atomic Ideas from [Listing](../../Syntax/Listing.md#ag-rules), parent binding from [Grouping](../../Syntax/Grouping.md#ag-rules) and one operation per line from [Context Operation](../../Syntax/Context_Operation.md#ag-rules).
+    [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and procedural compression. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. Decomposition preserves relationships within an instruction. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Follow [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for operational scope.

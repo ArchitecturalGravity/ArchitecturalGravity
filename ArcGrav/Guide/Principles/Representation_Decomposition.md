@@ -1,9 +1,135 @@
 <a id="ag-representation-decomposition"></a>
 # Representation Decomposition
 
-**Representation decomposition** is the practice of making the relationships inside a compound instruction explicit through lists and grouping. State shared context once in the parent. Give each distinct requirement its own line. Preserve the meaning of the original instruction.
+A single ArcGrav list item can contain several distinct instructions. One operation can apply to several values, each of which may have its own qualifications. The relationships among these elements are often expressed grammatically within the same line.
 
-Consider an existing ArcGrav instruction.
+**Representation decomposition** makes those relationships explicit by retaining the shared context in a parent and representing the distinct elements individually. The parent establishes the scope of the shared context. The list type expresses membership, sequence, or precedence among the children.
+
+The objective is to preserve **the same operative meaning** when changing how an instruction is represented. This principle applies the *Atomic Ideas* rule in [Listing](../Syntax/Listing.md#ag-rules) in conjunction with [Grouping](../Syntax/Grouping.md#ag-rules).
+
+---
+
+<a id="ag-purpose"></a>
+## Purpose
+
+- Identify distinct requirements embedded within a single context element
+- Express shared context once at its narrowest applicable scope
+- Distinguish independent values from dependent operations and competing priorities
+- Preserve the interpretation of an existing instruction when changing its structure
+
+**An element can be syntactically singular and semantically compound.** A single list prefix identifies the start of one item even when the item contains several independently verifiable requirements.
+
+---
+
+<a id="ag-linguistic-basis"></a>
+## Linguistic Basis
+
+**Coordination** allows words, phrases, or clauses to share a grammatical role. In `Verify structure, coverage, and semantics`, the verb `Verify` applies to each of the three criteria. Grouping the criteria beneath a common parent preserves that relationship.
+
+```text
+Scope:
+- Supplied pattern catalogue
+
+[ValidatePatterns]:
+- Verify:
+  - Structure
+  - Coverage
+  - Semantics
+
+Task:
+- Apply [ValidatePatterns] to each pattern
+```
+
+Reading `Coverage` with its parent recovers `Verify coverage`. The other two children can be interpreted in the same way.
+
+**Scope** determines how much of the expression a qualification governs. In `Check all headings and only the modified links`, the qualification `only the modified` applies to the links. Moving it to a parent shared by both elements would also restrict the headings.
+
+```text
+Scope:
+- Supplied guide
+
+[Review]:
+- Check:
+  - All headings
+  - Only the modified links
+
+Task:
+- Run [Review]
+```
+
+Both children inherit `Check`. Each retains its own qualification.
+
+---
+
+<a id="ag-semantic-atomicity"></a>
+## Semantic Atomicity
+
+An element is **semantically atomic** when it expresses one responsibility at the level of detail required by the task. An operation may require several participants and still be atomic.
+
+The following expressions use the same two symbolic references in different roles.
+
+| Expression | Interpretation | Decomposition |
+| --- | --- | --- |
+| `Inspect [Draft] and [Baseline] individually` | Each document receives an inspection | The two targets can be listed under a shared inspection instruction |
+| `Compare [Draft] and [Baseline]` | Both documents participate in one comparison | Retain the relationship between the operands |
+| `Merge [Draft] into [Baseline]` | One document supplies changes to the other | Preserve the direction established by `into` |
+
+One test for atomicity is to apply the shared instruction to each element separately and determine whether the results satisfy the original request. Inspecting each document individually satisfies the first expression. The second expression also requires relating the results to one another.
+
+An atomic operation may itself involve a conventional procedure. `Summarize each chapter` specifies the unit of work and the requested transformation. The internal steps of summarization need only be expressed when the task places requirements on them.
+
+---
+
+<a id="ag-recognizing-structure"></a>
+## Decomposition Mechanisms
+
+When examining an existing ArcGrav instruction, inspect the contents of each list item, section value, and operation. Look for comma-separated values, semicolon-separated clauses, repeated verbs, and conjunctions. An instruction can contain several distinct elements even when its surrounding hierarchy is correct.
+
+| Mechanism | Original expression | Structural representation | Necessary condition |
+| --- | --- | --- | --- |
+| Shared operation | `Verify structure, coverage, and semantics` | Unordered children beneath `Verify:` | Each criterion can be verified independently |
+| Independent constraints | `Preserve headings; retain citations` | Peer items in `Constraint:` | Both requirements apply throughout the same scope |
+| Dependent operations | `Extract names; sort them; return the sorted names` | Ordered steps in `Task:` | Each dependent step receives its prerequisite result |
+| Conditional grouping | `If validation fails, report the rule and source line` | Report fields beneath the conditional operation | The condition governs both fields |
+| Selection | `Return exactly one of CSV, JSON, or XML` | Eligible values beneath `Return exactly one of:` | The selection count continues to govern the whole set |
+| Precedence | `Prefer fewer transfers, then shorter duration` | Ranked criteria beginning at `P0.` | The second criterion breaks a tie on the first |
+
+A semicolon can separate either independent constraints or dependent operations. In `Extract names; sort them`, the pronoun `them` identifies the output of the first operation as the input to the second. Punctuation alone cannot determine the list type.
+
+---
+
+<a id="ag-decomposition-boundary"></a>
+## Semantic Preservation Boundary
+
+**The decomposition boundary is reached when separating an expression further changes its interpretation or leaves a required relationship implicit.**
+
+| Information | Preservation requirement |
+| --- | --- |
+| Shared and local scope | Retain a qualification on the parent only when it applies to every child |
+| Participant roles | Preserve the source, destination, subject, and standard of an operation |
+| Quantification | Keep `each`, `all`, `only`, and `exactly one` attached to the sets they govern |
+| Logical relationships | Preserve conjunction, alternatives, negation, exceptions, and conditions |
+| Modality | Retain the distinction between a requirement, a recommendation, and a permission |
+| Symbolic identity | Declare symbols before use and keep each `AS [Alias]` bound to its intended source |
+| Exact representation | Preserve quoted values, identifiers, paths, code fragments, and literal blocks |
+
+For example, `Do not publish unless validation passes` establishes a restriction. Rewriting it as `If validation passes, publish` introduces an instruction to publish. The two expressions behave differently on successful validation.
+
+Similarly, the comma in `"Portland, Oregon"` belongs to a single textual value. The two bounds in `between 10 and 20 inclusive` define one interval. Preserve each expression as a unit.
+
+When the original scope is ambiguous, preserve the uncertainty until the governing context resolves it. In `Check titles and captions in archived pages`, the final phrase could qualify both targets or only the captions. Indenting both beneath `Archived pages:` selects one interpretation.
+
+---
+
+<a id="ag-arcgrav-applications"></a>
+## ArcGrav Applications
+
+The same instruction may require more than one list type. The following examples illustrate how the scope of an operation determines the placement of its children.
+
+<a id="ag-membership-and-sequence"></a>
+### Membership Within a Sequence
+
+**Original representation**
 
 ```text
 Scope:
@@ -13,7 +139,7 @@ Task:
 1. Inspect each page for broken links, duplicate headings, and empty sections; then return one report listing every defect by page
 ```
 
-The instruction contains three independent checks and a reporting step that depends on their results.
+**Decomposed representation**
 
 ```text
 Scope:
@@ -27,54 +153,14 @@ Task:
 2. Return one report listing every defect by page
 ```
 
-The placement of *each* and *one* matters. All three checks apply to every page. The report belongs to the task as a whole. Nesting the reporting step under the page inspection could produce a separate report for each page.
+The three defect types form an unordered list because their relative order has no effect on coverage. The reporting operation depends on the completed inspection and occupies the next position in the ordered list.
 
----
-
-<a id="ag-semantic-atomicity"></a>
-## Semantic Atomicity
-
-**Semantic atomicity** is the criterion for deciding where to split. An element is atomic when it expresses one responsibility at the level of detail the task requires.
-
-Ask whether a reviewer could verify one part while another remains unverified. A page can have working links and still contain duplicate headings. Each check deserves its own line.
-
-Now consider `Compare the draft and the approved version`. The two documents participate in one comparison. Reviewing each document separately would lose the relationship the instruction asks the agent to examine.
-
-**Line length and punctuation are cues. Meaning determines the boundary.** A short instruction can contain several obligations. A long instruction can express one precise relationship.
-
-<a id="ag-recognizing-structure"></a>
-## Recognizing Structure
-
-When reviewing existing ArcGrav, inspect the content of each element even when the surrounding indentation and list markers are correct. Look for comma-separated phrases, semicolon-separated clauses, repeated verbs and connecting words such as `and`, `or` and `then`.
-
-| Relationship | Question | Representation |
-| --- | --- | --- |
-| Membership | Which items share the same action or context? | Unordered children using `-` |
-| Sequence | Which action must precede another? | Ordered steps using `1.`, `2.` and so on |
-| Precedence | Which criterion wins when preferences conflict? | Priority items beginning with `P0.` |
-| Scope | Which items share a condition, exception or target? | Children under the narrowest parent that governs them all |
-| Choice | How many alternatives may or must be selected? | An explicit selection rule above the eligible alternatives |
-
-A single instruction can express several of these relationships. Choose the structure separately at each level.
-
----
-
-<a id="ag-revising-existing-arcgrav"></a>
-## Revising Existing ArcGrav
-
-1. Identify the requested outcome and the context that governs it.
-2. Locate distinct requirements inside each list item, section value and operation.
-3. Extract wording shared by every child. Reuse an existing parent when it already carries that meaning.
-4. Preserve the relationship among siblings. Use two spaces for each level of nesting.
-5. Read each child together with its ancestors. Check that the combined instruction still says who does what, under which conditions and how often.
-6. Compare the revision with the original. Restore any lost qualification and remove any newly implied requirement.
-
-Use `:` for ordinary grouping. When a complete expression ends in a symbolic reference and a colon would obscure which expression owns the children, use [explicit block binding](../Syntax/Block_Binding.md).
+The scope of `each` ends with the first step. Moving the second step inside that scope could produce one report per page.
 
 <a id="ag-independent-constraints"></a>
 ### Independent Constraints
 
-A semicolon can separate requirements that hold simultaneously.
+**Original representation**
 
 ```text
 Scope:
@@ -84,10 +170,10 @@ Constraint:
 - Preserve quoted passages; retain all citations; keep the original heading order
 
 Task:
-- Shorten the article
+=> Shorten the article
 ```
 
-Each constraint applies throughout the edit. The existing section supplies the common parent.
+**Decomposed representation**
 
 ```text
 Scope:
@@ -99,107 +185,127 @@ Constraint:
 - Keep the original heading order
 
 Task:
-- Shorten the article
+=> Shorten the article
 ```
+
+The existing `Constraint:` section supplies the common context. All three requirements govern the same operation. Introducing an additional parent or prescribing an execution sequence would add no necessary distinction.
 
 <a id="ag-conditional-scope"></a>
 ### Conditional Scope
 
-Consider how a rewrite affects the case where a condition is false.
+**Original representation**
 
 ```text
 Scope:
-- Supplied draft and validation results
+- Supplied draft
+
+[Results]:
+- Validation results for the draft
 
 Task:
-- Leave the draft unchanged and, if validation fails, report the rule identifier and source line for each failure
+- Leave the draft unchanged and, if [Results] contains failures, report the rule identifier and source line for each failure
 ```
 
-The preservation requirement applies on both success and failure. The two report fields apply to each failure individually.
+**Decomposed representation**
 
 ```text
 Scope:
-- Supplied draft and validation results
+- Supplied draft
+
+[Results]:
+- Validation results for the draft
 
 Constraint:
 - Leave the draft unchanged
 
 Task:
-=> If validation fails:
-  => Report each failure with:
+=> If [Results] contains failures:
+  => Report the following for each failure in [Results] ↳
     - Rule identifier
     - Source line
 ```
 
+The constraint applies regardless of the validation outcome. The two fields belong to the same failure. The ` ↳` binds the two fields to the complete reporting operation and preserves `[Results]` as an invoked reference.
+
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
 
-Several preferences can govern a single decision.
+**Original representation**
 
 ```text
 Scope:
-- Available routes
+- Requested origin
+- Requested destination
+
+[Routes]:
+- Available routes between the two stops
 
 Task:
-- Choose one route with the fewest transfers, breaking ties by shortest duration and remaining ties by lowest fare
+=> Choose one route from [Routes] with the fewest transfers, breaking ties by shortest duration and remaining ties by lowest fare
 ```
 
-Keep the number of selections in the parent. The priority list expresses how to choose.
+**Decomposed representation**
 
 ```text
 Scope:
-- Available routes
+- Requested origin
+- Requested destination
+
+[Routes]:
+- Available routes between the two stops
 
 Task:
-=> Choose one route using these priorities:
+=> Choose one route from [Routes] using these priorities:
   P0. Fewest transfers
   P1. Shortest duration
   P2. Lowest fare
 ```
 
-A cheaper route with more transfers still loses. If two routes tie on all three criteria, the original instruction leaves the final choice open. Adding a fourth criterion would change the decision rule.
+The parent establishes the selection count. The priority list ranks the criteria used to make that selection. If two routes tie on all three criteria, the original instruction leaves the choice between them open. An additional tie-breaking rule would change the contract.
 
 ---
 
-<a id="ag-decomposition-boundary"></a>
-## Decomposition Boundary
+<a id="ag-revising-existing-arcgrav"></a>
+## Decomposition Guidance
 
-Stop when another split would change a relationship, duplicate a requirement or expose detail the task does not need.
+1. **Identify the existing contract.** Establish the operation, participants, governing conditions, and required output
+2. **Locate distinct elements.** Examine the content within each line for independent requirements, dependent actions, and alternatives
+3. **Isolate shared context.** Retain the common expression in the nearest applicable parent and leave local qualifications with their respective children
+4. **Select the representation.** Use membership, sequence, or precedence according to the relationship at each level
+5. **Preserve binding.** Indent children by two spaces per level. Use `:` for ordinary grouping and ` ↳` when a trailing reference makes ownership ambiguous
+6. **Reconstruct the instruction.** Read each element with its governing context and verify that the original relationships remain recoverable
 
-| Original expression | What must survive |
-| --- | --- |
-| `Return "Portland, Oregon"` | The comma is part of the exact text. |
-| `Accept values between 10 and 20 inclusive` | Both bounds define one interval. |
-| `Return exactly one of CSV, JSON or XML` | A grouped list must retain the requirement to choose exactly one format. |
-| `Do not publish unless validation passes` | Passing validation removes a restriction. It creates no obligation to publish. |
-| `Summarize each chapter` | Each chapter receives its own summary. The routine mechanics of summarization can remain implicit. |
+The process can be applied recursively where a child itself contains distinct requirements. Stop when further nesting obscures a relationship, duplicates existing context, or adds detail the task does not require.
 
-Preserve quoted values, literal source blocks, structural identifiers, paths and code fragments exactly. Keep symbol declarations before their uses and preserve the source of each inline alias.
-
-If the original instruction leaves scope ambiguous, record the ambiguity before choosing a structure. For example, `Check titles and captions in archived pages` may restrict both checks to archived pages or only the caption check. Indentation would commit the author to one reading.
+---
 
 <a id="ag-verifying-representation-decomposition"></a>
-## Verifying a Rewrite
+## Evaluation and Limitations
 
-Test the original and revised instructions against a case that could expose a change in meaning.
+Evaluate **structural correctness** and **semantic equivalence** independently. A correctly indented list can still assign an instruction to the wrong scope.
 
-| Test case | Expected behavior |
-| --- | --- |
-| Two guide pages, one with a broken link and one with an empty section | Inspect both pages for all three defect types. Return one report containing both defects under their respective pages. |
-| An article contains a long quotation with a citation | Shorten the surrounding prose while preserving the quotation, the citation and the heading order. |
-| A draft passes validation | Leave the draft unchanged. The failure-reporting condition is inactive. |
-| A draft has two failures | Preserve the association between each failure, its rule identifier and its source line. |
-| Two routes have equal transfers but different durations | Prefer the shorter route even when the longer one costs less. |
+Compare the original and decomposed forms on the same inputs. Choose cases where a change in structure would affect the result.
 
-A successful rewrite makes each requirement easier to inspect while preserving the original obligations, permissions and choices.
+| Application | Evaluation case | Expected behavior |
+| --- | --- | --- |
+| Membership within a sequence | Two pages contain different defects | All three checks apply to both pages. One report identifies the defects by page. |
+| Independent constraints | A long quotation contains a citation | Shorten the surrounding prose while preserving the passage, citation, and heading order. |
+| Conditional scope | Validation succeeds | The draft remains unchanged and the failure report is inapplicable. |
+| Conditional scope | Two rules fail on different lines | Each rule identifier remains associated with its own source line. |
+| Selection and precedence | Two routes have equal transfers and different durations | The route with the shorter duration takes precedence even if the longer route costs less. |
+
+Line count alone is an unreliable measure of clarity or token consumption. Retain the smallest structure that makes the required distinctions explicit.
 
 ---
 
 <a id="ag-relationship-to-other-principles"></a>
 ## Relationship to Other Principles
 
-- [Lexical Representation](./Lexical_Representation.md) guides the choice of names and action words.
-- [Grammatical Reduction](./Grammatical_Reduction.md) identifies wording that can be omitted without losing meaning.
-- [Multi-File Composition](./Multi_File_Composition.md) organizes responsibilities across files.
+- **[Lexical Representation](./Lexical_Representation.md)** supplies names and familiar operations that can express a responsibility concisely.
+- **[Grammatical Reduction](./Grammatical_Reduction.md)** removes wording whose contribution is recoverable from the remaining context.
+- **Representation Decomposition** expresses distinct requirements individually while retaining their shared context.
+- **[Multi-File Composition](./Multi_File_Composition.md)** distributes related responsibilities across files through explicit references and imports.
 
-This principle extends the *Atomic Ideas* guidance in [Listing](../Syntax/Listing.md#ag-rules) to the review of compound instructions. [Grouping](../Syntax/Grouping.md#ag-rules) defines how children bind to their parent. [Context Operation](../Syntax/Context_Operation.md#ag-rules) defines how to express one operation per line.
+[Listing](../Syntax/Listing.md#ag-rules) establishes the meaning of the list markers. [Grouping](../Syntax/Grouping.md#ag-rules) establishes parent-child scope. [Context Operation](../Syntax/Context_Operation.md#ag-rules) and [Explicit Block Binding](../Syntax/Block_Binding.md) preserve the ownership of operational context.
+
+**Decomposition principle** — Represent each distinct requirement at the level where it applies, and preserve the relationships that give the original instruction its meaning.
