@@ -1,7 +1,7 @@
-<a id="ag-representation-decomposition"></a>
-# Representation Decomposition
+<a id="ag-representation-factoring"></a>
+# Representation Factoring
 
-**Representation decomposition** is the convention for expressing distinct requirements individually and placing shared context in the nearest applicable parent.
+**Representation factoring** expresses distinct requirements individually and states shared context once in the nearest applicable parent. The structure must preserve the original instruction’s meaning, scope, and relationships.
 
 - **Decomposition** separates requirements, actions, or operands that need individual treatment.
 - **Consolidation** states shared context once, whether it governs the group as a whole or each member individually.
@@ -228,10 +228,10 @@ Duration breaks ties on transfers. Fare breaks remaining ties. If all three crit
 
 ---
 
-<a id="ag-verifying-representation-decomposition"></a>
+<a id="ag-verifying-representation-factoring"></a>
 ## Checking Scope and Relationships
 
-Read each child with its parent and any inherited conditions or qualifiers. For a collective operation, read the children together. Test the original and decomposed instructions on a case where a change in wording or grouping would affect the result.
+Read each child with its parent and any inherited conditions or qualifiers. For a collective operation, read the children together. Test the original and factored instructions on a case where separating requirements or moving shared context could change the result.
 
 | Authoring question | Test case | Expected behavior |
 | --- | --- | --- |
@@ -252,7 +252,7 @@ Read each child with its parent and any inherited conditions or qualifiers. For 
 <a id="ag-relationship-to-other-principles"></a>
 ## Relationship to Other Principles
 
-- **Representation Decomposition** determines which elements belong together and which need separate entries.
+- **Representation Factoring** determines which elements belong together and which need separate entries.
 - **[Lexical Representation](./Lexical_Representation.md)** gives participants precise names and uses familiar verbs for conventional procedures.
 - **[Grammatical Reduction](./Grammatical_Reduction.md)** omits wording when the remaining context supplies its meaning.
 - **[Multi-File Composition](./Multi_File_Composition.md)** distributes responsibilities across files through explicit references and imports.

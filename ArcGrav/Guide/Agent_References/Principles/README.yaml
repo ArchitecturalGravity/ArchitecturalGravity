@@ -4,14 +4,14 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/README.md
   url: ../../Principles/README.md
-  fingerprint: fnv1a32-ef2b91be
+  fingerprint: fnv1a32-3ad95c2e
 sections:
   ag-arcgrav-design-principles: |-
     Design clear, compact, reusable, deterministic, auditable ArcGrav workflows.
     - Notation: [Syntax](../../Syntax/)
     - Reusable structures: [Patterns](../../Patterns/README.md)
     - Wording: [Lexical Representation](../../Principles/Lexical_Representation.md) and [Grammatical Reduction](../../Principles/Grammatical_Reduction.md)
-    - Instruction structure: [Representation Decomposition](../../Principles/Representation_Decomposition.md)
+    - Instruction structure: [Representation Factoring](../../Principles/Representation_Factoring.md)
     - File boundaries: [Multi-File Composition](../../Principles/Multi_File_Composition.md#ag-using-multiple-arcgrav-instruction-files)
   ag-purpose: |-
     Maximize signal density, not compression alone. State material inputs and authority, scope and goals, assumptions and constraints, data and state shapes, operations and order, success and failure, uncertainty and conflicts, validation and publication. Keep the smallest precise, interpretable, operational, verifiable representation.

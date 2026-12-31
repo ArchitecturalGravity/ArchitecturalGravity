@@ -221,7 +221,7 @@ The safety of an abbreviated expression may vary with model, language, domain, c
 
 - **[Lexical Representation](./Lexical_Representation.md)** increases meaning carried by names and familiar procedural operators.
 - **Grammatical Reduction** reduces recoverable linguistic overhead without changing the intended operator or its contract.
-- **[Representation Decomposition](./Representation_Decomposition.md)** places shared wording in a parent and gives each distinct requirement its own line.
+- **[Representation Factoring](./Representation_Factoring.md)** places shared wording in a parent and gives each distinct requirement its own line.
 - **[Symbolic Referencing](../Syntax/Symbolic_Referencing.md)** avoids repeating established context through reusable identities.
 - **[Sectioning](../Syntax/Sectioning.md)** and **[Context Operation](../Syntax/Context_Operation.md)** provide explicit roles and operations that can make some grammatical material redundant.
 

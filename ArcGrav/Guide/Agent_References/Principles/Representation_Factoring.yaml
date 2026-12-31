@@ -1,0 +1,42 @@
+schema_version: 2
+id: arcgrav.representation_factoring
+kind: documentation_reference
+source:
+  path: ArcGrav/Guide/Principles/Representation_Factoring.md
+  url: ../../Principles/Representation_Factoring.md
+  fingerprint: fnv1a32-4aff7895
+sections:
+  ag-representation-factoring: |-
+    Separate requirements, actions, or operands that need individual treatment. State shared context once in the nearest applicable parent. Preserve the scope of shared context, whether it governs the group as a whole or each member individually.
+  ag-purpose: |-
+    Show which requirements apply to which targets. Combine [Atomic Ideas](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
+  ag-linguistic-basis: |-
+    Coordinated targets share an operation. Keep a local qualifier with its target. In the spelling example, limiting only captions to modified content leaves all headings in scope. Moving the restriction to the parent excludes unchanged headings too.
+  ag-semantic-atomicity: |-
+    An atomic element expresses one responsibility at the required level of detail. Give each instruction its own line. Never join instructions with a comma. Put each condition on its own line and nest the actions it governs beneath it. List independently verifiable checks separately under the same inspection step.
+  ag-shared-qualifier-extraction: |-
+    Give siblings that share a requirement their own parent when the requirement excludes other siblings. See [Narrowest Valid Scope](../../Principles/README.md#ag-place-information-at-the-narrowest-valid-scope).
+  ag-shared-standard: |-
+    Group [Draft] and [Baseline] under validation against [Schema]. A revision governed by another schema belongs in a separate block.
+  ag-partial-sharing: |-
+    Nest locations only under the check they restrict. Request handlers and import routines limit the missing-validation check. Naming and redundancy checks still cover the entire implementation.
+  ag-inline-and-grouped-operands: |-
+    Identify operand roles first. A target and its standard or destination may stay inline when clear. Group two or more targets beneath their shared standard or baseline. For simple collections of unqualified peers, two or three symbols may stay inline. Group four or more symbols. Give every member its own entry when a collection includes non-symbolic values, even in a mixed collection.
+  ag-membership-and-direction: |-
+    Commas or “and” can join peer operands of one operation. Preserve merge direction with “into” inline or explicit Source and Destination labels on separate lines.
+  ag-pairwise-comparison: |-
+    Place the pairing rule and criterion in the parent. Four peer documents yield six distinct pairs, three per document.
+  ag-comparison-against-a-baseline: |-
+    Name the baseline in the parent and list only the other documents. Four documents yield three comparisons, each involving the baseline.
+  ag-decomposition-boundary: |-
+    Separate elements when the distinction affects the work. Keep an exact value, interval, relationship, or familiar procedure together when it serves one purpose. Specify internal steps only when required. Keep negation and permissions attached to their actions. Requiring validation before publication creates no obligation to publish on success. A directive to publish on success does. State unresolved scope before grouping targets.
+  ag-membership-and-sequence: |-
+    Nest all independent checks beneath the per-page inspection. Return one report grouped by page after inspecting the whole guide.
+  ag-conditional-scope: |-
+    Nest the reporting action beneath its condition and both fields beneath the action. On validation failure, report each rule identifier with its own source line. Success requires no failure report.
+  ag-selection-and-precedence: |-
+    Put the selection count and its scope in the parent. One format for the batch applies to all reports. One per report allows different formats. Children may list eligible choices, such as CSV and JSON, or rank criteria for a named set. Select one route by fewest transfers, then shortest duration, then lowest fare. A complete tie leaves the choice open unless a further criterion is specified.
+  ag-verifying-representation-factoring: |-
+    Read each child with its parent and inherited conditions or qualifiers. For collective operations, consider the full set. Compare original and rewritten instructions on cases that expose changes in scope, standards, roles, pair membership, output counts, conditions, field associations, or tie-breaking.
+  ag-relationship-to-other-principles: |-
+    Representation factoring separates distinct requirements and groups them under shared context. [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and conventional verbs. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities through references and imports.

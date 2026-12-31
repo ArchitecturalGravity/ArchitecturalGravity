@@ -17,7 +17,7 @@ These strategies are utilized in **two distinct ways**:
 **Related principles**
 
 - [Grammatical Reduction](./Grammatical_Reduction.md) addresses contextual omission and grammatical simplification, independently of lexical naming and procedural compression.
-- [Representation Decomposition](./Representation_Decomposition.md) shows when a compact instruction contains distinct requirements that deserve separate lines.
+- [Representation Factoring](./Representation_Factoring.md) shows which parts of a compact instruction need separate lines and which wording they can share.
 
 ---
 

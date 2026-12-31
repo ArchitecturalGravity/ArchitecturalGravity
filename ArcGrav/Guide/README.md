@@ -5,7 +5,7 @@
 - [Design Principles](./Principles/README.md) — Principles for creating clear, compact, reusable, deterministic, and auditable systems using ArcGrav
 - [Lexical Representation](./Principles/Lexical_Representation.md) — Separate guidance for lexical naming and lexical instruction compression
 - [Grammatical Reduction](./Principles/Grammatical_Reduction.md) — Contextual omission and simplification of recoverable grammatical material
-- [Representation Decomposition](./Principles/Representation_Decomposition.md) — Splitting compound instructions into lists and groups while preserving meaning
+- [Representation Factoring](./Principles/Representation_Factoring.md) — Stating shared context once and expressing distinct requirements individually
 - [Multi-File Composition](./Principles/Multi_File_Composition.md) — Entry workflows, child imports, and supporting files loaded as needed
 - [Design Pattern Catalogue](./Patterns/README.md) — Overview of reusable ArcGrav design patterns organized by operational responsibility
 
@@ -29,7 +29,7 @@
 - [Design Principles](./Agent_References/Principles/README.yaml) — Design principles, integrity, and authoring guidance
 - [Lexical Representation](./Agent_References/Principles/Lexical_Representation.yaml) — Lexical naming, semantic roles, and instruction compression
 - [Grammatical Reduction](./Agent_References/Principles/Grammatical_Reduction.yaml) — Contextual omission, semantic preservation, and reduction evaluation
-- [Representation Decomposition](./Agent_References/Principles/Representation_Decomposition.yaml) — Semantic atomicity, grouping decisions, and checks for equivalent behavior
+- [Representation Factoring](./Agent_References/Principles/Representation_Factoring.yaml) — Semantic atomicity, grouping decisions, and checks for equivalent behavior
 - [Multi-File Composition](./Agent_References/Principles/Multi_File_Composition.yaml) — Child declarations, matching imports, and worked multi-file workflows
 - [Syntax Index](./Agent_References/Syntax/README.yaml) — Indexed syntax documentation, rules, constraints, and examples
 - [Design Pattern Index](./Agent_References/Patterns/README.yaml) — Indexed categories of reusable design patterns
