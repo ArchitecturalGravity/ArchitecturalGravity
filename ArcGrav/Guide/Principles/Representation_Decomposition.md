@@ -25,7 +25,7 @@ Task:
 
 Both children inherit `Check spelling in`. An unchanged heading still receives a spelling check. An unchanged caption falls outside the task.
 
-This convention combines the *Atomic Ideas* rule in [Listing](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Listing.md#ag-rules) with the parent-child relationships defined by [Grouping](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Grouping.md#ag-rules).
+This convention combines the *Atomic Ideas* rule in [Listing](../Syntax/Listing.md#ag-rules) with the parent-child relationships defined by [Grouping](../Syntax/Grouping.md#ag-rules).
 
 ---
 
@@ -74,7 +74,7 @@ One operation can still govern several operands. In a comparison, the documents 
 
 | Authoring decision | ArcGrav convention |
 | --- | --- |
-| Which context governs the work? | Use a descriptive [section](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Sectioning.md#ag-rules) for each responsibility. |
+| Which context governs the work? | Use a descriptive [section](../Syntax/Sectioning.md#ag-rules) for each responsibility. |
 | Which requirements apply independently? | Give each a `-` entry under the shared parent. |
 | Which step depends on an earlier result? | Use `1.`, `2.`, and subsequent steps in dependency order. Name the result when a later step needs it. |
 | Which criterion wins a conflict? | Start with `P0.` for the strongest criterion. Use `P1.` for the next strongest. |
@@ -97,7 +97,7 @@ Task:
 3. Return [SortedNames]
 ```
 
-The numbers establish sequence. The [aliases](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Inline_Aliasing.md) distinguish the extracted names from the sorted names. Step 3 returns the result of step 2.
+The numbers establish sequence. The [aliases](../Syntax/Inline_Aliasing.md) distinguish the extracted names from the sorted names. Step 3 returns the result of step 2.
 
 ---
 
@@ -132,7 +132,7 @@ Task:
 => Validate [Revision] against [AlternativeSchema]
 ```
 
-[Explicit block binding](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Block_Binding.md) attaches `[Draft]` and `[Baseline]` to the entire validation operation. `[Schema]` supplies their shared standard. The second operation names `[Revision]` and its own standard inline.
+[Explicit block binding](../Syntax/Block_Binding.md) attaches `[Draft]` and `[Baseline]` to the entire validation operation. `[Schema]` supplies their shared standard. The second operation names `[Revision]` and its own standard inline.
 
 <a id="ag-partial-sharing"></a>
 ### Nested Scope
@@ -251,7 +251,7 @@ Keep conditions, negation, and permissions with the actions they govern. `Do not
 
 A group also communicates a decision about scope. When scope is uncertain, state the open question explicitly. For example, `Should the link check include archived pages?`
 
-Keep exact identifiers, quoted values, paths, and literal blocks intact. [Declare symbolic references](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Symbolic_Referencing.md) before use. Bind each `AS [Alias]` to the expression that produces its value.
+Keep exact identifiers, quoted values, paths, and literal blocks intact. [Declare symbolic references](../Syntax/Symbolic_Referencing.md) before use. Bind each `AS [Alias]` to the expression that produces its value.
 
 ---
 
@@ -369,10 +369,10 @@ Read each child with its parent. For a collective operation, read the children t
 ## Relationship to Other Principles
 
 - **Representation Decomposition** determines which elements belong together and which need separate entries.
-- **[Lexical Representation](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Lexical_Representation.md)** gives participants precise names and uses familiar verbs for conventional procedures.
-- **[Grammatical Reduction](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Grammatical_Reduction.md)** omits wording when the remaining context supplies its meaning.
-- **[Multi-File Composition](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Multi_File_Composition.md)** distributes responsibilities across files through explicit references and imports.
+- **[Lexical Representation](./Lexical_Representation.md)** gives participants precise names and uses familiar verbs for conventional procedures.
+- **[Grammatical Reduction](./Grammatical_Reduction.md)** omits wording when the remaining context supplies its meaning.
+- **[Multi-File Composition](./Multi_File_Composition.md)** distributes responsibilities across files through explicit references and imports.
 
-The [Context Operation](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Context_Operation.md#ag-rules) and [Grouping](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Grouping.md#ag-rules) guides define how actions bind to their children.
+The [Context Operation](../Syntax/Context_Operation.md#ag-rules) and [Grouping](../Syntax/Grouping.md#ag-rules) guides define how actions bind to their children.
 
 **Express what is shared once. Represent what is distinct individually.**
