@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-41cfad46
+  fingerprint: fnv1a32-8e39aba8
 sections:
   ag-representation-decomposition: |-
     Apply Atomic Ideas from [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules). Represent distinct requirements individually under shared context. Preserve meaning through the original scope, membership, sequence, and precedence.
@@ -13,7 +13,10 @@ sections:
   ag-linguistic-basis: |-
     Coordinated elements may share a verb. Read each child with its parent to recover the intended expression. In “Check all headings and only the modified links,” share Check and keep each qualification with its own target.
   ag-semantic-atomicity: |-
-    Keep one responsibility per element at the required level of detail. Separate individual inspections when each target can be inspected independently. Keep both operands of a comparison together and preserve merge direction. Expand a conventional operation only as required by the task.
+    Keep one responsibility per element at the required level of detail. The parent determines how the operation applies to its children.
+    - Use `Compare [Draft], [Baseline]` for a compact comparison. For more operands, list them under `Compare:` as unordered children in one comparison. State any required criterion in the parent or governing context.
+    - Keep `individually` in the parent `Inspect individually:`. List [Draft] and [Baseline] as separate children for independent inspections.
+    Within `Task:`, prefix the operation with `=>` and indent children by two spaces. Preserve direction in `Merge [Draft] into [Baseline]`. Expand conventional procedures only when the task requires their internal steps.
   ag-recognizing-structure: |-
     Inspect list items, section values, and operations for inline series, repeated verbs, and conjunctions even in correctly indented prompts. Commas and semicolons suggest possible boundaries. Determine structure from meaning:
     - Independent criteria or constraints use unordered peers.

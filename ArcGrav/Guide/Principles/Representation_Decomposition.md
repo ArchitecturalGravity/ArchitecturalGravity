@@ -66,15 +66,45 @@ Both children inherit `Check`. Each retains its own qualification.
 
 An element is **semantically atomic** when it expresses one responsibility at the level of detail required by the task. An operation may require several participants and still be atomic.
 
-The following expressions use the same two symbolic references in different roles.
+**The parent instruction determines whether the operation applies to its children collectively or individually.**
 
-| Expression | Interpretation | Decomposition |
-| --- | --- | --- |
-| `Inspect [Draft] and [Baseline] individually` | Each document receives an inspection | The two targets can be listed under a shared inspection instruction |
-| `Compare [Draft] and [Baseline]` | Both documents participate in one comparison | Retain the relationship between the operands |
-| `Merge [Draft] into [Baseline]` | One document supplies changes to the other | Preserve the direction established by `into` |
+The following instruction fragments assume previously declared symbolic references.
 
-One test for atomicity is to apply the shared instruction to each element separately and determine whether the results satisfy the original request. Inspecting each document individually satisfies the first expression. The second expression also requires relating the results to one another.
+**Collective comparison**
+
+For two operands, replacing `and` with a comma gives a shorter inline expression for the same comparison.
+
+```text
+Compare [Draft], [Baseline]
+```
+
+For a longer list of operands, place `Compare` in the parent and represent each operand as an unordered child.
+
+```text
+Compare:
+- [Draft]
+- [Baseline]
+- [Something]
+- [Other]
+```
+
+All four references participate in one comparison. If the comparison requires a specific criterion, state it in the parent or the governing context.
+
+**Individual inspection**
+
+When a qualification applies to every member, retain it with the operation in the parent.
+
+```text
+Inspect individually:
+- [Draft]
+- [Baseline]
+```
+
+Both children inherit `Inspect individually`. The resulting two inspections can be completed independently. A comparison requires examining the relationship between the documents.
+
+Within a `Task:` section, prefix the operation with `=>` and indent any children by two spaces.
+
+A comma is appropriate only when the roles of the operands remain clear. In `Merge [Draft] into [Baseline]`, `into` identifies the destination. Replacing it with a comma would lose that direction.
 
 An atomic operation may itself involve a conventional procedure. `Summarize each chapter` specifies the unit of work and the requested transformation. The internal steps of summarization need only be expressed when the task places requirements on them.
 
