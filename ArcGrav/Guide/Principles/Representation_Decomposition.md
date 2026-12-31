@@ -1,177 +1,148 @@
 <a id="ag-representation-decomposition"></a>
 # Representation Decomposition
 
-**Representation decomposition** makes the parts of a compound instruction explicit. The rewrite must preserve the original meaning and the relationships among those parts.
+**Representation decomposition** is the ArcGrav convention for expressing distinct requirements individually and placing shared context in the nearest applicable parent.
 
-- **Decomposition** separates operands, requirements, or actions that need individual treatment.
-- **Consolidation** places shared wording in the nearest parent that governs exactly those elements.
+- **Decomposition** separates requirements, actions, or operands that need individual treatment.
+- **Consolidation** states shared context once, where it applies to every child.
 
 **Express what is shared once. Represent what is distinct individually.**
-
-This authoring principle combines the *Atomic Ideas* rule in [Listing](../Syntax/Listing.md#ag-rules) with [Grouping](../Syntax/Grouping.md#ag-rules).
-
----
 
 <a id="ag-purpose"></a>
 ## Purpose
 
-- Identify distinct requirements within one instruction
-- State shared context once at the narrowest applicable scope
-- Distinguish independent values, dependent operations, and competing priorities
-- Preserve meaning when restructuring an instruction
+Use the structure of an instruction to show what the agent should do, which elements participate, and how far each requirement applies.
 
-**One list item can contain several independently verifiable requirements.**
+```text
+Scope:
+- Supplied guide
+
+Task:
+=> Check spelling in:
+  - All headings
+  - Only modified captions
+```
+
+Both children inherit `Check spelling in`. An unchanged heading still receives a spelling check. An unchanged caption falls outside the task.
+
+This convention combines the *Atomic Ideas* rule in [Listing](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Listing.md#ag-rules) with the parent-child relationships defined by [Grouping](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Grouping.md#ag-rules).
 
 ---
 
 <a id="ag-linguistic-basis"></a>
 ## Linguistic Basis
 
-**Coordination** lets words, phrases, or clauses share a grammatical role. In `Verify structure, coverage, and semantics`, all three criteria share the verb `Verify`.
+**Coordination** lets several elements share a grammatical role. In the spelling example, headings and captions are both targets of the same operation. Write the operation once in the parent and list the targets as peers.
 
-```text
-Scope:
-- Supplied pattern catalogue
-
-[VerifyPattern]:
-=> Verify:
-  - Structure
-  - Coverage
-  - Semantics
-
-Task:
-=> Apply [VerifyPattern] to each pattern
-```
-
-Read each child with its parent. For example, `Verify` and `Coverage` reconstruct `Verify coverage`.
-
-**Scope** determines which elements a qualifier governs. In `Check all headings and only the modified links`, `only the modified` applies to links. Moving that phrase to the parent would also restrict the headings.
+**Scope** determines which elements a qualifier governs. Place `only modified` on the caption line when it applies to captions alone. If both targets must be restricted to modified content, place that restriction in the parent.
 
 ```text
 Scope:
 - Supplied guide
 
-[CheckGuide]:
-=> Check:
-  - All headings
-  - Only the modified links
-
 Task:
-=> Run [CheckGuide]
+=> Check spelling in modified elements only:
+  - Headings
+  - Captions
 ```
 
-Both children inherit `Check`. Each keeps its own qualifier.
-
----
+Here, the restriction applies to both children. An unchanged heading falls outside the task too.
 
 <a id="ag-semantic-atomicity"></a>
 ## Semantic Atomicity
 
-An element is **semantically atomic** when it expresses one responsibility at the level of detail the task requires. **One operation can govern several separately listed operands.** The parent specifies how they participate.
+An element is **semantically atomic** when it expresses one responsibility at the level of detail the task requires.
 
-In the `Task:` excerpts that follow, the enclosing prompt supplies the symbol declarations.
-
-**Comparison**
-
-Two documents form one pair.
+**Can one check pass while another fails?** A page can have working links and duplicate headings. Give the checks separate entries.
 
 ```text
+Scope:
+- Supplied page
+
 Task:
-=> Compare [Draft], [Baseline] by word count
+=> Inspect the page for:
+  - Broken links
+  - Duplicate headings
 ```
 
-With more documents, `by word count` leaves the pairing open. If every distinct pair matters, say so in the parent.
+One operation can still govern several operands. In a comparison, the documents participate together. State the pairing rule and the criterion in the parent.
+
+---
+
+<a id="ag-recognizing-structure"></a>
+## Choosing a Structure
+
+| Authoring decision | ArcGrav convention |
+| --- | --- |
+| Which context governs the work? | Use a descriptive [section](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Sectioning.md#ag-rules) for each responsibility. |
+| Which requirements apply independently? | Give each a `-` entry under the shared parent. |
+| Which step depends on an earlier result? | Use `1.`, `2.`, and subsequent steps in dependency order. Name the result when a later step needs it. |
+| Which criterion wins a conflict? | Start with `P0.` for the strongest criterion. Use `P1.` for the next strongest. |
+| Which elements share an action or condition? | Put the action or condition in the parent. Indent its children two spaces. |
+| Which actions are separate operations? | Give each `=>` operation its own line and identify its operands. |
+| How many items should the agent select? | Put the count in the parent and list the eligible choices beneath it. |
+
+Use one list type for each purpose. Keep `=>` separate from list markers. Align peers and indent each nested level by two spaces.
+
+<a id="ag-dependent-steps"></a>
+### Dependent Steps
 
 ```text
+Scope:
+- Supplied attendance sheet
+
 Task:
-=> Compare every distinct pair of documents by word count:
-  - [Draft]
-  - [Baseline]
-  - [Revision]
-  - [Proof]
+1. Extract participant names AS [Names]
+2. Sort [Names] alphabetically AS [SortedNames]
+3. Return [SortedNames]
 ```
 
-Four documents yield six distinct pairs. For a comparison against one baseline, keep the baseline in the parent.
-
-```text
-Task:
-=> Compare each document by word count against [Baseline] ↳
-  - [Draft]
-  - [Revision]
-  - [Proof]
-```
-
-The same four documents now yield three comparisons, each against `[Baseline]`. Grouping identifies the participants. The parent defines their relationship. If the original instruction leaves the pairing open, preserve that uncertainty.
-
-**Individual inspection**
-
-```text
-Task:
-=> Inspect individually:
-  - [Draft]
-  - [Baseline]
-```
-
-Placing `individually` in the parent requires a separate inspection of each document.
+The numbers establish sequence. The [aliases](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Inline_Aliasing.md) distinguish the extracted names from the sorted names. Step 3 returns the result of step 2.
 
 ---
 
 <a id="ag-shared-qualifier-extraction"></a>
-## Shared Qualifier Extraction
+## Shared and Local Scope
 
-**Shared qualifier extraction** moves wording common to several elements into their nearest shared parent. An operation, target, modifier, standard, or condition can be shared.
+Put a requirement in the narrowest parent that governs every intended target. If it applies to only some siblings, give those siblings a parent of their own.
 
-Three documents share one validation standard, `[Schema]`.
+<a id="ag-shared-standard"></a>
+### Shared Standard
 
-**Original representation**
-
-```text
-Task:
-=> Validate [Draft] against [Schema]
-=> Validate [Baseline] against [Schema]
-=> Validate [Revision] against [Schema]
-```
-
-**Consolidated representation**
+The draft and baseline use the same schema. The revision has its own.
 
 ```text
+Scope:
+- Supplied document set
+
+[Draft]: draft.json
+
+[Baseline]: baseline.json
+
+[Revision]: revision.json
+
+[Schema]: standard.schema.json
+
+[AlternativeSchema]: revision.schema.json
+
 Task:
-=> Validate against [Schema] ↳
+=> Validate each document against [Schema] ↳
   - [Draft]
   - [Baseline]
-  - [Revision]
+=> Validate [Revision] against [AlternativeSchema]
 ```
 
-The parent supplies `Validate` and `against [Schema]`. Each child supplies a document. [Explicit block binding](../Syntax/Block_Binding.md) attaches the documents to the whole operation, keeping `[Schema]` in its role as the standard.
-
-**Reconstruction test** — Read each child with its parent. The second child must recover `Validate [Baseline] against [Schema]`. For a collective operation, read the children together and verify their relationship.
+[Explicit block binding](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Block_Binding.md) attaches `[Draft]` and `[Baseline]` to the entire validation operation. `[Schema]` supplies their shared standard. The second operation names `[Revision]` and its own standard inline.
 
 <a id="ag-partial-sharing"></a>
-### Partial Sharing and Recursive Decomposition
-
-When only some elements share a qualifier, group those elements under their own parent.
-
-**Original representation**
+### Nested Scope
 
 ```text
 Scope:
 - Supplied implementation
 
 Task:
-=> Inspect implementation for naming inconsistencies
-=> Inspect implementation for redundant logic
-=> Inspect implementation for missing validation in request handlers
-=> Inspect implementation for missing validation in import routines
-```
-
-**Decomposed representation**
-
-```text
-Scope:
-- Supplied implementation
-
-Task:
-=> Inspect implementation for:
+=> Inspect the implementation for:
   - Naming inconsistencies
   - Redundant logic
   - Missing validation in:
@@ -179,139 +150,118 @@ Task:
     - Import routines
 ```
 
-The naming and redundancy checks cover the entire implementation. Only the checks for missing validation are limited to request handlers and import routines. Moving those locations to the outer parent would narrow all four checks.
+The naming and redundancy checks cover the entire implementation. Only the missing validation check is limited to request handlers and import routines. A redundant calculation in a rendering function is in scope.
 
-Repeat within each group as needed. Stop when another level adds no useful distinction or obscures a relationship.
+Use ordinary `:` grouping when ownership is clear. Use ` ↳` when a trailing symbolic reference could appear to own the children.
 
 ---
 
 <a id="ag-inline-and-grouped-operands"></a>
 ## Inline and Grouped Operands
 
-**Identify roles before counting references.** Up to three symbolic references may stay inline when they form a simple collection and their roles are clear. Group even two targets if a shared qualifier could be misread.
+**Identify roles before counting references.** Two document references can name peers, a source and a destination, or a target and a standard.
 
-| Operands under one instruction | Representation |
+| Operands | Authoring convention |
 | --- | --- |
-| One target with a clear role | May stay inline, including any standard or destination |
-| Two or three symbolic references expressing simple membership | May stay inline or be grouped |
-| Multiple targets sharing a standard or baseline | Keep the standard or baseline in the parent and group the targets beneath it |
-| Four or more symbolic references in one collection | Group all references as children |
-| Other collections of distinct members, including mixed sets | Group all members as children |
+| One target with a clear relationship to a standard or destination | Name both inline with a word such as `against` or `into`. |
+| Two or three symbolic references forming a simple collection | Keep them inline when their roles are clear, or group them for readability. |
+| Several targets governed by the same standard or baseline | Name the standard or baseline in the parent and group the targets beneath it. |
+| Four or more symbolic references in one collection | Group all members as children. |
+| A collection of other distinct values, including a mix of references and literal filenames | Give each member its own child entry. |
 
-**Simple membership**
+The three-reference guideline applies to simple collections. Group even two targets when they share a standard.
 
-A comma can replace `and` between members of a simple collection. The grouping rules stay the same. Here, all three documents have the same role.
+<a id="ag-membership-and-direction"></a>
+### Membership and Direction
 
-```text
-Task:
-=> List [Draft], [Baseline], [Revision]
-```
+In `=> List [Draft], [Baseline], [Revision]`, all three references have the same role. A comma or `and` can express that membership.
 
-**Shared standard**
-
-The draft and baseline share a schema. The revision uses a different one. In `Validate [Draft], [Baseline] individually against [Schema]`, `individually` specifies separate checks but leaves the scope of `against [Schema]` open. Put the shared standard in the parent.
+In `=> Merge [Draft] into [Baseline]`, `into` identifies the destination. When the participants need their own lines, label their roles explicitly.
 
 ```text
-Task:
-=> Validate against [Schema] ↳
-  - [Draft]
-  - [Baseline]
-=> Validate [Revision] against [AlternativeSchema]
-```
+Scope:
+- In-memory document copies
 
-The first operation groups two targets under one standard. In the second, `against` distinguishes the single target from its standard.
+[Draft]: Proposed additions
 
-**Multiple instructions**
+[Baseline]: Current text
 
-`Read [Source], validate [Records]` contains two operations. Give each operation its own line.
-
-```text
-Task:
-=> Read [Source]
-=> Validate [Records]
-```
-
-Operations run in sequence. Each inherits the context established by earlier operations and governs its own children.
-
-**Directional relationships**
-
-Both forms preserve merge direction.
-
-```text
-Task:
-=> Merge [Draft] into [Baseline]
-```
-
-```text
 Task:
 => Merge:
   - Source: [Draft]
   - Destination: [Baseline]
 ```
 
-`into` identifies the destination inline. The grouped form names both roles. A comma alone loses direction.
+<a id="ag-pairwise-comparison"></a>
+### Pairwise Comparison
 
----
+For a comparison of every distinct pair, put the pairing rule and the criterion in the parent. Give every document the same role.
 
-<a id="ag-recognizing-structure"></a>
-## Decomposition Mechanisms
+```text
+Scope:
+- Supplied documents
 
-Inspect each list item, section value, and operation for distinct requirements. Commas, semicolons, repeated verbs, and conjunctions can reveal them even in a correctly nested list.
+Task:
+=> Compare every distinct pair by word count:
+  - draft.md
+  - baseline.md
+  - revision.md
+  - proof.md
+```
 
-| Mechanism | Original expression | Structural representation | Necessary condition |
-| --- | --- | --- | --- |
-| Individual verification | `Verify structure, coverage, and semantics` | Criteria beneath the shared operation | Each criterion can be verified independently |
-| Pairwise comparison | `Compare every distinct pair of documents by word count` | Documents beneath the shared comparison | The parent preserves both the pairing rule and the criterion |
-| Independent constraints | `Preserve headings; retain citations` | Unordered list | Both requirements apply throughout the same scope |
-| Dependent operations | `Extract names; sort them; return the sorted names` | Ordered list | Each dependent step receives its prerequisite result |
-| Conditional grouping | `If validation fails, report the rule and source line` | Grouped context beneath governing condition | The condition governs both fields |
-| Selection | `Return exactly one of CSV, JSON, or XML` | Eligible elements beneath selection criteria | The selection count continues to govern the whole set |
-| Precedence | `Prefer fewer transfers, then shorter duration` | Priority list | The second criterion breaks a tie on the first |
+Four documents yield six comparisons. Each document participates in three pairs.
 
-A semicolon can separate independent constraints or dependent steps. In `Extract names; sort them`, `them` refers to the extracted names. That dependency calls for an ordered list.
+<a id="ag-comparison-against-a-baseline"></a>
+### Comparison Against a Baseline
+
+For a common reference point, name the baseline in the parent. List only the documents to compare against it.
+
+```text
+Scope:
+- Supplied documents
+
+[Baseline]: baseline.md
+
+Task:
+=> Compare each document by word count against [Baseline] ↳
+  - draft.md
+  - revision.md
+  - proof.md
+```
+
+The same four documents yield three comparisons. Every pair includes `[Baseline]`.
 
 ---
 
 <a id="ag-decomposition-boundary"></a>
-## Semantic Preservation Boundary
+## What Belongs Together
 
-**Stop decomposing when another split would change the meaning or leave a required relationship implicit.**
+**Give an element its own line when the distinction affects what the agent must do.** Keep a value, relationship, or familiar procedure together when it serves one purpose.
 
-`Summarize each chapter` names a familiar procedure and its unit of work. Specify individual steps only when the task constrains them. Keep `each` to require a separate summary per chapter.
+| Unit | Example | What the author specifies |
+| --- | --- | --- |
+| Exact text | `"Portland, Oregon"` | One value, including the comma |
+| Interval | `Between 10 and 20 inclusive` | One range with both endpoints included |
+| Procedure | `Summarize each chapter` | One summary per chapter. Specify internal steps only if the task requires them. |
+| Direction | `Merge [Draft] into [Baseline]` | The source and destination of one operation |
+| Standard | `Validate [Draft] against [Schema]` | The document being checked and the standard that governs it |
+| Selection | `Select exactly one format` | One choice from the entire set |
 
-| Information | Preservation requirement |
-| --- | --- |
-| Shared and local scope | Keep a qualifier in the parent only if it applies to every child |
-| Participant roles | Preserve the source, destination, subject, and standard of an operation |
-| Quantification | Keep `each`, `all`, `only`, and `exactly one` attached to the sets they govern |
-| Logical relationships | Preserve conjunction, alternatives, negation, exceptions, and conditions |
-| Modality | Distinguish requirements, recommendations, and permissions |
-| Symbolic identity | Declare symbols before use and keep each `AS [Alias]` bound to its intended source |
-| Exact representation | Preserve quoted values, identifiers, paths, code fragments, and literal blocks |
+Keep conditions, negation, and permissions with the actions they govern. `Do not publish unless validation passes` makes successful validation a prerequisite. `If validation passes, publish` directs publication on success. Choose the wording that expresses the intended authority.
 
-`Do not publish unless validation passes` requires successful validation before publication. `If validation passes, publish` requires publication once validation succeeds. Only the second instruction tells the agent to publish on success.
+A group also communicates a decision about scope. When scope is uncertain, state the open question explicitly. For example, `Should the link check include archived pages?`
 
-Keep `"Portland, Oregon"` intact as one textual value. Likewise, `between 10 and 20 inclusive` defines one interval.
-
-Preserve ambiguous scope until the governing context resolves it. In `Check titles and captions in archived pages`, `in archived pages` could restrict both targets or just the captions. Grouping both under `Archived pages:` silently chooses the first reading.
+Keep exact identifiers, quoted values, paths, and literal blocks intact. [Declare symbolic references](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Symbolic_Referencing.md) before use. Bind each `AS [Alias]` to the expression that produces its value.
 
 ---
 
 <a id="ag-arcgrav-applications"></a>
 ## ArcGrav Applications
 
-The original instructions are excerpts. The complete examples include scope and symbol declarations.
-
 <a id="ag-membership-and-sequence"></a>
 ### Membership Within a Sequence
 
-**Original instruction**
-
-```text
-=> Inspect each page for broken links, duplicate headings, and empty sections; then return one report listing every defect by page
-```
-
-**Decomposed representation**
+Each page needs three checks. The reader needs one report covering all pages.
 
 ```text
 Scope:
@@ -325,12 +275,12 @@ Task:
 => After inspecting all pages, return one report listing every defect by page
 ```
 
-The unordered list lets the three checks run in any order. The report must wait until all pages have been inspected.
-
-Only inspection falls within the scope of `each`. Nesting the reporting step there could produce one report per page.
+The children identify independent checks. Align the reporting step with the inspection step to keep it outside the scope of `each page`. The words `After inspecting all pages` and `one report` specify timing and quantity.
 
 <a id="ag-independent-constraints"></a>
 ### Independent Constraints
+
+Give constraints separate entries when each applies throughout the task.
 
 ```text
 Scope:
@@ -345,18 +295,12 @@ Task:
 => Shorten the article
 ```
 
-All three constraints apply throughout the rewrite.
+The `Constraint` section supplies the shared scope. All three requirements apply even when a passage contains a citation.
 
 <a id="ag-conditional-scope"></a>
 ### Conditional Scope
 
-**Original instruction**
-
-```text
-=> Leave the draft unchanged and, if [ValidationResults] contains failures, report the rule identifier and source line for each failure
-```
-
-**Decomposed representation**
+The draft must stay unchanged in every case. Only failures require a report.
 
 ```text
 Scope:
@@ -375,18 +319,12 @@ Task:
     - Source line
 ```
 
-The draft must stay unchanged whether validation passes or fails. `[ValidationResults]` names the outcome without assuming success. The ` ↳` binds both fields to the reporting operation. The list supplies the field names, and `each` keeps every rule identifier paired with its source line.
+The constraint sits outside the condition. Inside the condition, `each` makes one failure the unit of reporting. Its rule identifier and source line belong together.
 
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
 
-**Original instruction**
-
-```text
-=> Choose one route from [Routes] with the fewest transfers, breaking ties by shortest duration and remaining ties by lowest fare
-```
-
-**Decomposed representation**
+State how many items to choose in the operation. Rank the criteria beneath it.
 
 ```text
 Scope:
@@ -403,44 +341,38 @@ Task:
   P2. Lowest fare
 ```
 
-The parent requires one route. Duration breaks ties on transfers. Fare breaks remaining ties. If all three criteria tie, the choice remains open. Adding another criterion would change the requirement.
+Duration breaks ties on transfers. Fare breaks remaining ties. If all three criteria tie, the choice among the tied routes remains open. Specify another criterion when the task requires a unique winner.
 
 ---
 
 <a id="ag-verifying-representation-decomposition"></a>
-## Evaluation and Limitations
+## Checking Scope and Relationships
 
-Check **structural correctness** and **semantic equivalence** separately. A correctly indented list can still give a qualifier the wrong scope.
+Read each child with its parent. For a collective operation, read the children together. Check the intended behavior with a case where the placement of a qualifier or the choice of list would affect the result.
 
-Test both forms on identical inputs. Choose cases that would expose a change in meaning.
-
-| Application | Evaluation case | Expected behavior |
+| Authoring question | Test case | Expected behavior |
 | --- | --- | --- |
-| Shared qualification | Only the revision uses a different schema | Group the draft and baseline under their shared schema. Validate the revision against its own schema. |
-| Partial sharing | Redundant logic occurs outside request handlers and import routines | The redundancy check still covers the entire implementation. |
-| Simple membership | Add a fourth document to three listed inline | Three references may stay inline. Group all four. |
-| Mixed membership | Replace one of two symbolic targets with a literal filename | Group both targets and preserve the exact filename. |
-| Comparison | Compare the same four documents by word count using both pairing rules | Expect six distinct pairs or three comparisons against one baseline. |
-| Membership within a sequence | Two pages contain different defects | Apply all three checks to both pages. Return one report listing every defect by page. |
-| Independent constraints | A long quotation contains a citation | Shorten the surrounding prose while preserving the passage, citation, and heading order. |
-| Conditional scope | Validation succeeds | Leave the draft unchanged. The failure report does not apply. |
-| Conditional scope | Two rules fail on different lines | Each rule identifier remains associated with its own source line. |
-| Selection and precedence | Two routes tie on transfers but differ in duration | The route with the shorter duration wins even if the other costs less. |
-
-Preserve meaning first. Once the structure is clear, remove redundant wording. Measure any token savings separately. A shorter instruction that loses a required distinction fails the equivalence test.
+| Which children inherit the qualifier? | Both a heading and a caption are unchanged | With `Only modified captions` as a child, check the heading alone. With the restriction in the parent, skip both. |
+| Which standard governs each target? | The revision satisfies its own schema but fails the shared schema | Validate the revision only against its own schema. |
+| How far does a nested qualifier extend? | A rendering function contains redundant logic | Include it in the redundancy check. |
+| Which step supplies the result? | The attendance sheet lists Bea before Ada | Return Ada before Bea. |
+| Which pairs participate? | Four documents share the same word count | Compare six distinct pairs for an all-pairs task or three for a baseline task, even though all counts match. |
+| How many reports are required? | Two pages contain different defects | Check both pages and return one report with defects grouped by page. |
+| Which constraints apply together? | A long quotation contains a citation | Keep the quotation, citation, and heading order intact. Shorten the surrounding prose. |
+| What applies when the condition is false? | Validation succeeds | Leave the draft unchanged. No failure report is due. |
+| Which fields belong together? | Two rules fail on different lines | Pair each rule identifier with its own source line. |
+| Which criterion takes precedence? | Two routes tie on transfers and the faster route costs more | Choose the faster route. |
 
 ---
 
 <a id="ag-relationship-to-other-principles"></a>
 ## Relationship to Other Principles
 
-- **[Lexical Representation](./Lexical_Representation.md)** gives participants precise names and expresses conventional procedures with familiar verbs.
-- **[Grammatical Reduction](./Grammatical_Reduction.md)** removes wording when the remaining context preserves its meaning.
-- **Representation Decomposition** separates distinct requirements and places shared wording in their nearest common parent.
-- **[Multi-File Composition](./Multi_File_Composition.md)** distributes related responsibilities across files through explicit references and imports.
+- **Representation Decomposition** determines which elements belong together and which need separate entries.
+- **[Lexical Representation](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Lexical_Representation.md)** gives participants precise names and uses familiar verbs for conventional procedures.
+- **[Grammatical Reduction](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Grammatical_Reduction.md)** omits wording when the remaining context supplies its meaning.
+- **[Multi-File Composition](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Principles/Multi_File_Composition.md)** distributes responsibilities across files through explicit references and imports.
 
-Use [Sectioning](../Syntax/Sectioning.md#ag-rules) for top-level context and [Context Operation](../Syntax/Context_Operation.md#ag-rules) for actions. Give each `=>` operation its own line without a list marker.
+The [Context Operation](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Context_Operation.md#ag-rules) and [Grouping](https://github.com/ArchitecturalGravity/ArchitecturalGravity/blob/main/ArcGrav/Guide/Syntax/Grouping.md#ag-rules) guides define how actions bind to their children.
 
-[Listing](../Syntax/Listing.md#ag-rules) distinguishes membership, sequence, and precedence. [Grouping](../Syntax/Grouping.md#ag-rules) binds children to their nearest parent. Use [Explicit Block Binding](../Syntax/Block_Binding.md) when ownership would otherwise be unclear.
-
-**Decomposition principle** — Express what is shared once. Represent what is distinct individually. Preserve the relationships that give the original instruction its meaning.
+**Express what is shared once. Represent what is distinct individually.**
