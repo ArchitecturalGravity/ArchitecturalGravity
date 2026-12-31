@@ -4,7 +4,7 @@
 **Representation decomposition** is the convention for expressing distinct requirements individually and placing shared context in the nearest applicable parent.
 
 - **Decomposition** separates requirements, actions, or operands that need individual treatment.
-- **Consolidation** states shared context once, where it applies to every child.
+- **Consolidation** states shared context once, whether it governs the group as a whole or each member individually.
 
 **Express what is shared once. Represent what is distinct individually.**
 
@@ -46,6 +46,8 @@ Here, the restriction applies to both children. An unchanged heading falls outsi
 ## Semantic Atomicity
 
 An element is **semantically atomic** when it expresses one responsibility at the level of detail the task requires.
+
+**Give each instruction its own line.** Never use a comma to join instructions. Put a condition on its own line and [nest the actions it governs](#ag-conditional-scope) beneath it.
 
 **Can one check pass while another fails?** A page can have working links and duplicate headings. Give the checks separate entries under the [same inspection step](#ag-membership-and-sequence).
 
@@ -99,7 +101,7 @@ The naming and redundancy checks cover the entire implementation. Only the missi
 <a id="ag-membership-and-direction"></a>
 ### Membership and Direction
 
-In `=> List [Draft], [Baseline], [Revision]`, all three references play the same role. Commas or `and` can express membership.
+In `=> List [Draft], [Baseline], [Revision]`, all three references play the same role. The commas separate operands of a single operation. The word `and` can also express membership.
 
 In `=> Merge [Draft] into [Baseline]`, `into` identifies the destination. When the participants need their own lines, label their roles explicitly.
 
@@ -151,7 +153,21 @@ The same four documents yield three comparisons. Every pair includes `[Baseline]
 | Interval | `Between 10 and 20 inclusive` | One range with both endpoints included |
 | Procedure | `Summarize each chapter` | One summary per chapter. Specify internal steps only if the task requires them. |
 
-Keep conditions, negation, and permissions with the actions they govern. `Do not publish unless validation passes` makes successful validation a prerequisite. Passing the check alone creates no obligation to publish. `If validation passes, publish` directs publication on success.
+**Preserve the difference between a prerequisite and a directive.** Keep negation and permissions attached to the actions they govern.
+
+```text
+=> If validation has not passed:
+  => Do not publish
+```
+
+This rule prohibits publication when validation fails or has yet to run. A successful check creates no obligation to publish.
+
+```text
+=> If validation passes:
+  => Publish
+```
+
+This instruction requires publication on success.
 
 If scope is unclear, [state the open question](../Patterns/resolution.md#ag-ambiguity-preservation-preserve-material-ambiguity) before grouping targets. For example, `Should the link check include archived pages?`
 
@@ -178,23 +194,26 @@ Each page receives all three checks. Keeping the report outside the per-page ins
 ### Conditional Scope
 
 ```text
-=> If validation fails, report each failure with:
-  - Rule identifier
-  - Source line
+=> If validation fails:
+  => Report each failure with:
+    - Rule identifier
+    - Source line
 ```
 
-The condition in the parent governs both fields. Each failure produces one entry. Successful validation requires no failure report.
+The condition governs the reporting operation. Each failure produces one entry containing both fields. Successful validation requires no failure report.
 
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
 
-A selection count applies to the whole set. Put it in the parent and list the eligible choices beneath it.
+Put the count and its scope in the parent. List the eligible choices beneath it.
 
 ```text
-=> Select exactly one output format:
+=> Select exactly one output format for the entire batch:
   - CSV
   - JSON
 ```
+
+Every report in the batch uses the same format. Replacing `for the entire batch` with `per report` allows different reports to use different formats. The list of choices stays the same.
 
 When a reference supplies the choices, the children can instead describe how to rank them. The count still belongs in the parent.
 
@@ -212,7 +231,7 @@ Duration breaks ties on transfers. Fare breaks remaining ties. If all three crit
 <a id="ag-verifying-representation-decomposition"></a>
 ## Checking Scope and Relationships
 
-Read each child with its parent. For a collective operation, read the children together. Compare the original and decomposed instructions on a case where a change in grouping would affect the result.
+Read each child with its parent and any inherited conditions or qualifiers. For a collective operation, read the children together. Test the original and decomposed instructions on a case where a change in wording or grouping would affect the result.
 
 | Authoring question | Test case | Expected behavior |
 | --- | --- | --- |
@@ -222,9 +241,10 @@ Read each child with its parent. For a collective operation, read the children t
 | Which roles must survive a split? | A merge uses separate lines for its operands | Keep `[Draft]` as the source and `[Baseline]` as the destination. |
 | Which pairs participate? | Four documents share the same word count | Compare six distinct pairs for an all-pairs task or three for a baseline task, even though all counts match. |
 | How many reports are required? | Two pages contain different defects | Check both pages and return one report with defects grouped by page. |
-| What does the count govern? | Both CSV and JSON are available | Select exactly one format across the two choices. |
+| What does the count govern? | Two reports in one batch use different formats | One format per report allows this. One format for the entire batch rules it out. |
+| Does success require action? | Validation passes | The prerequisite alone creates no obligation to publish. The directive requires publication. |
 | What applies when the condition is false? | Validation succeeds | No failure report is due. |
-| Which fields belong together? | Two rules fail on different lines | Pair each rule identifier with its own source line. |
+| What defines one failure entry? | The same rule fails on two different lines | Return two entries, each pairing the rule identifier with the corresponding source line. |
 | Which criterion takes precedence? | Two routes tie on transfers and the faster route costs more | Choose the faster route. |
 
 ---
