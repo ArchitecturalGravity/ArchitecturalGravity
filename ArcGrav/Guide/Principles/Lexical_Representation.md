@@ -14,7 +14,10 @@ These strategies are utilized in **two distinct ways**:
 
 **Note:** This is design guidance, not a new ArcGrav syntax primitive, a set of reserved words, an execution rule, or a guarantee of improved model performance. Structural notation and explicit contracts take precedence over lexical associations.
 
-**Related principle:** [Grammatical Reduction](./Grammatical_Reduction.md) addresses contextual omission and grammatical simplification, independently of lexical naming and procedural compression.
+**Related principles**
+
+- [Grammatical Reduction](./Grammatical_Reduction.md) addresses contextual omission and grammatical simplification, independently of lexical naming and procedural compression.
+- [Representation Decomposition](./Representation_Decomposition.md) shows when a compact instruction contains distinct requirements that deserve separate lines.
 
 ---
 

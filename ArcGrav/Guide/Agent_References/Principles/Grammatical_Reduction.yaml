@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Grammatical_Reduction.md
   url: ../../Principles/Grammatical_Reduction.md
-  fingerprint: fnv1a32-49a465c8
+  fingerprint: fnv1a32-d1ee275f
 sections:
   ag-grammatical-reduction: |-
     Omit or simplify grammar only when remaining words, explicit references, or governing context recover its contribution. Aim for the shortest sufficiently unambiguous instruction, not stop-word deletion. No new syntax, reserved words, or performance guarantee. Honor notation, exact values, and contracts.
@@ -38,4 +38,4 @@ sections:
   ag-evaluation-and-limitations: |-
     Assess meaning separately from token cost. Compare original and reduced instructions on normal, ambiguous, and failed cases for selected outputs, permissions, conditions, effects, and failure reporting. Material regressions outweigh savings. Results vary with model, language, domain, context, and examples.
   ag-relationship-to-other-principles: |-
-    [Lexical Representation](../../Principles/Lexical_Representation.md) increases meaning carried by familiar terms. Reduction omits recoverable grammar. [Symbolic Referencing](../../Syntax/Symbolic_Referencing.md) avoids repeated context; [Sectioning](../../Syntax/Sectioning.md) and [Context Operation](../../Syntax/Context_Operation.md) express roles and actions. None replaces required information.
+    [Lexical Representation](../../Principles/Lexical_Representation.md) increases meaning carried by familiar terms. Reduction omits recoverable grammar. [Representation Decomposition](../../Principles/Representation_Decomposition.md) groups distinct requirements under shared wording. [Symbolic Referencing](../../Syntax/Symbolic_Referencing.md) avoids repeated context; [Sectioning](../../Syntax/Sectioning.md) and [Context Operation](../../Syntax/Context_Operation.md) express roles and actions. None replaces required information.

@@ -4,10 +4,10 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Lexical_Representation.md
   url: ../../Principles/Lexical_Representation.md
-  fingerprint: fnv1a32-d5ea6382
+  fingerprint: fnv1a32-6bd1bed1
 sections:
   ag-lexical-representation: |-
-    Use familiar, specific words to name elements and abbreviate conventional procedures. Naming conveys role or state; instruction compression expresses routine action tersely. Neither creates syntax, reserved words, executable rules, or guaranteed model gains. Explicit notation and contracts govern. See [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) for grammar omission.
+    Use familiar, specific words to name elements and abbreviate conventional procedures. Naming conveys role or state; instruction compression expresses routine action tersely. Neither creates syntax, reserved words, executable rules, or guaranteed model gains. Explicit notation and contracts govern. See [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) for grammar omission. Use [Representation Decomposition](../../Principles/Representation_Decomposition.md) to expose distinct requirements within a compact instruction.
   ag-lexical-naming: |-
     Name sections, symbols, responsibilities, roles, and results descriptively. A name does not replace an operation.
   ag-purpose: |-
