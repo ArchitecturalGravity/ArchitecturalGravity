@@ -4,12 +4,12 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-c81d05b3
+  fingerprint: fnv1a32-2adb3c0b
 sections:
   ag-representation-decomposition: |-
     Separate requirements, actions, or operands that need individual treatment. State shared context once in the nearest parent where it applies to every child.
   ag-purpose: |-
-    Show which requirements apply to which targets. Combine [Atomic Ideas](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules). Examples are individual blocks with symbols declared in the surrounding prompt.
+    Show which requirements apply to which targets. Combine [Atomic Ideas](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
   ag-linguistic-basis: |-
     Coordinated targets share an operation. Keep a local qualifier with its target. In the spelling example, limiting only captions to modified content leaves all headings in scope. Moving the restriction to the parent excludes unchanged headings too.
   ag-semantic-atomicity: |-
@@ -17,7 +17,7 @@ sections:
   ag-shared-qualifier-extraction: |-
     Give siblings that share a requirement their own parent when the requirement excludes other siblings. See [Narrowest Valid Scope](../../Principles/README.md#ag-place-information-at-the-narrowest-valid-scope).
   ag-shared-standard: |-
-    Group [Draft] and [Baseline] under validation against [Schema]. A revision governed by another schema belongs in a separate block. See [Explicit Block Binding](../../Syntax/Block_Binding.md#ag-rules).
+    Group [Draft] and [Baseline] under validation against [Schema]. A revision governed by another schema belongs in a separate block.
   ag-partial-sharing: |-
     Nest locations only under the check they restrict. Request handlers and import routines limit the missing-validation check. Naming and redundancy checks still cover the entire implementation.
   ag-inline-and-grouped-operands: |-

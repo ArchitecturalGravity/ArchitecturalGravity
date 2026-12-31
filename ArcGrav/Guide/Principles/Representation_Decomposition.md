@@ -11,7 +11,7 @@
 <a id="ag-purpose"></a>
 ## Purpose
 
-Use the structure of an instruction to show which requirements apply to which targets. Each example shows one block and assumes the surrounding prompt declares any symbols it uses.
+Use the structure of an instruction to show which requirements apply to which targets.
 
 Consider the instruction “Check spelling in all headings and only modified captions.”
 
@@ -65,7 +65,7 @@ If a requirement applies to only some siblings, group those siblings under their
   - [Baseline]
 ```
 
-The draft and baseline share `[Schema]` as their validation standard. A revision that uses a different schema belongs in a separate block. See [Explicit Block Binding](../Syntax/Block_Binding.md#ag-rules) for `↳`.
+The draft and baseline share `[Schema]` as their validation standard. A revision that uses a different schema belongs in a separate block.
 
 <a id="ag-partial-sharing"></a>
 ### Nested Scope
