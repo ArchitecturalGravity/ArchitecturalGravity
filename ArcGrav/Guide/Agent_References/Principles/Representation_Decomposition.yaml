@@ -4,19 +4,22 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-8e39aba8
+  fingerprint: fnv1a32-d3ca4d85
 sections:
   ag-representation-decomposition: |-
-    Apply Atomic Ideas from [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules). Represent distinct requirements individually under shared context. Preserve meaning through the original scope, membership, sequence, and precedence.
+    Separate distinct elements and consolidate wording shared by all affected elements in the nearest applicable parent. Preserve the original meaning. Apply Atomic Ideas in [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
   ag-purpose: |-
     Inspect the contents of a single list item for multiple requirements. Express shared context once at the narrowest applicable scope. Distinguish independent values from dependent operations and competing priorities.
   ag-linguistic-basis: |-
     Coordinated elements may share a verb. Read each child with its parent to recover the intended expression. In “Check all headings and only the modified links,” share Check and keep each qualification with its own target.
   ag-semantic-atomicity: |-
-    Keep one responsibility per element at the required level of detail. The parent determines how the operation applies to its children.
-    - Use `Compare [Draft], [Baseline]` for a compact comparison. For more operands, list them under `Compare:` as unordered children in one comparison. State any required criterion in the parent or governing context.
-    - Keep `individually` in the parent `Inspect individually:`. List [Draft] and [Baseline] as separate children for independent inspections.
-    Within `Task:`, prefix the operation with `=>` and indent children by two spaces. Preserve direction in `Merge [Draft] into [Baseline]`. Expand conventional procedures only when the task requires their internal steps.
+    An atomic operation may take multiple operands. Keep the operation and any shared criterion or modifier in the parent. A comparison by word count relates the documents collectively. Keep `individually` with `Inspect` to apply it to each child.
+  ag-shared-qualifier-extraction: |-
+    Promote all wording that applies identically, including the operation, target, modifier, standard, or condition. Gather shared words even when they occur on opposite sides of the target. For separate validations, use `=> Validate individually against [Schema] ↳` with one document per child. Reconstruct each validation from its parent and target. For collective operations, verify the full relationship across the set.
+  ag-partial-sharing: |-
+    Group qualifications that apply to a subset beneath the parent specific to that subset. If handler and import locations limit only a missing-validation check, keep naming and redundancy checks outside that subgroup. Recurse at the agent’s discretion until further nesting adds no useful distinction or impairs interpretation.
+  ag-inline-and-grouped-operands: |-
+    For one instruction, a single operand or up to three symbolic references may remain inline. Group four or more references. Group any other collection of multiple distinct operands, including mixed sets. A comma may replace “and” between atomic elements or references for simple membership. Preserve grouping requirements. Separate distinct actions even when each takes one reference. Preserve merge direction through “into” or grouped Source and Destination roles.
   ag-recognizing-structure: |-
     Inspect list items, section values, and operations for inline series, repeated verbs, and conjunctions even in correctly indented prompts. Commas and semicolons suggest possible boundaries. Determine structure from meaning:
     - Independent criteria or constraints use unordered peers.
@@ -27,9 +30,9 @@ sections:
   ag-decomposition-boundary: |-
     Stop before losing or changing a relationship. Preserve roles, quantifiers, alternatives, negation, exceptions, modality, and conditions. A prerequisite creates no obligation to act. Preserve exact text, paths, identifiers, code, literal blocks, and intervals. Keep declarations before use and aliases bound to their intended source. Leave ambiguous scope unresolved until the governing context settles it.
   ag-arcgrav-applications: |-
-    Determine each level independently. The same instruction can require several list types.
+    Read the original compound forms as examples under review. Use the decomposed forms for authoring.
   ag-membership-and-sequence: |-
-    Nest independent defect types beneath the per-page inspection. Place the single report after all inspections as the next ordered step, outside the scope of each page.
+    Nest independent defect types beneath the per-page inspection. Return one report in a separate operation after all pages have been inspected.
   ag-independent-constraints: |-
     Reuse Constraint as the parent for simultaneous requirements. Keep quote preservation, citation retention, and heading order as peers.
   ag-conditional-scope: |-
@@ -37,8 +40,8 @@ sections:
   ag-selection-and-precedence: |-
     Select one route. Rank by fewest transfers, then shortest duration, then lowest fare. Leave complete ties open when the original instruction supplies no further criterion.
   ag-revising-existing-arcgrav: |-
-    Identify the contract, locate distinct elements, extract shared context, and select the relationship at each level. Indent two spaces per level. Use a colon for ordinary grouping or ↳ to disambiguate a trailing reference. Reconstruct each instruction with its ancestors. Repeat only while the added structure carries meaning.
+    Identify the contract and distinct elements. Extract shared qualifiers. Preserve local conditions, membership, sequence, and precedence. Indent two spaces per level. Use a colon for ordinary grouping or ↳ for ambiguous ownership after a reference. Reconstruct each instruction. Follow [Sectioning](../../Syntax/Sectioning.md#ag-rules) at the top level and [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for actions. Use one => operation per line, separate from list markers.
   ag-verifying-representation-decomposition: |-
-    Check structure separately from semantic equivalence. Compare forms on the same inputs, including multiple pages with one report, simultaneous constraints, success and failure paths, per-failure field associations, and tie-breaking. Line count alone cannot establish clarity or token savings.
+    Check structure and semantic equivalence separately. Test partial sharing, a different schema, a fourth reference, multiple pages with one output, simultaneous constraints, inactive conditions, per-failure field associations, and competing preferences. Preserve meaning and operational relationships, express the structure, then remove redundancy. Treat token efficiency as a consequence.
   ag-relationship-to-other-principles: |-
     [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and procedural compression. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. Decomposition preserves relationships within an instruction. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Follow [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for operational scope.
