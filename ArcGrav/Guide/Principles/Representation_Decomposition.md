@@ -73,32 +73,37 @@ An element is **semantically atomic** when it expresses one responsibility at th
 
 In the `Task:` excerpts below, all symbolic references are assumed to have been declared in the enclosing prompt.
 
-**Collective comparison**
+**Comparison**
+
+With two documents, there is only one pair to compare.
 
 ```text
 Task:
 => Compare [Draft], [Baseline] by word count
 ```
 
-The same operation can take three references inline.
+With more documents, `by word count` identifies the criterion but leaves the choice of pairs open. When the task requires every distinct pair, state that relationship in the parent.
 
 ```text
 Task:
-=> Compare [Draft], [Baseline], [Revision] by word count
-```
-
-With a fourth reference, group the documents beneath the shared comparison criterion.
-
-```text
-Task:
-=> Compare by word count:
+=> Compare every distinct pair of documents by word count:
   - [Draft]
   - [Baseline]
   - [Revision]
   - [Proof]
 ```
 
-All four documents participate in one comparison. The parent specifies the criterion. The children identify the documents.
+The four documents yield six distinct pairs. If the task instead calls for comparison against a common baseline, keep that reference in the parent.
+
+```text
+Task:
+=> Compare each document by word count against [Baseline] ↳
+  - [Draft]
+  - [Revision]
+  - [Proof]
+```
+
+The same four documents now yield three comparisons, each involving `[Baseline]`. Grouping identifies the participants. The parent specifies how they relate. If the original instruction leaves the relationship open, preserve that uncertainty during decomposition.
 
 **Individual inspection**
 
@@ -133,13 +138,13 @@ Task:
 
 ```text
 Task:
-=> Validate individually against [Schema] ↳
+=> Validate against [Schema] ↳
   - [Draft]
   - [Baseline]
   - [Revision]
 ```
 
-The shared wording occurs on both sides of each target. The parent retains `Validate` and `against [Schema]`. The modifier `individually` preserves the separate validations expressed by the original three operations. The [explicit block binding](../Syntax/Block_Binding.md) attaches the targets to the complete operation.
+The shared wording occurs on both sides of each target. The parent retains `Validate` and `against [Schema]`. Each child supplies one document to validate against that standard. [Explicit block binding](../Syntax/Block_Binding.md) attaches the targets to the complete operation and keeps `[Schema]` in its role as the standard.
 
 **Reconstruction test** — Read each child with its parent. The second child must recover `Validate [Baseline] against [Schema]`. For a collective operation, read the children together and confirm that they still participate in the same relationship.
 
@@ -185,18 +190,38 @@ Apply decomposition and consolidation recursively at the agent’s discretion. S
 <a id="ag-inline-and-grouped-operands"></a>
 ## Inline and Grouped Operands
 
-Apply the following guidance to a collection of operands governed by one instruction. Preserve the roles of any other participants. For example, in `Validate [Draft] against [Schema]`, one reference identifies the target and the other supplies the standard.
+**Identify participant roles before counting references.** Up to three symbolic references may appear inline when they form a simple collection and their relationship is clear. Group even a short collection when inline wording obscures which elements a qualification governs.
 
 | Operands under one instruction | Representation |
 | --- | --- |
-| One operand | May remain inline |
-| Two or three symbolic references | May remain inline or be grouped |
-| Four or more symbolic references | Group the references as children |
-| Multiple distinct operands of any other kind, including mixed sets | Group the operands as children |
+| One target with a clear role | May remain inline, including its relationship to a standard or destination |
+| Two or three symbolic references expressing simple membership | May remain inline or be grouped |
+| Multiple targets governed by a shared standard or baseline | Retain the standard or baseline in the parent and group the targets as children |
+| Four or more symbolic references in one collection | Group the references as children |
+| Multiple distinct members of any other kind, including mixed sets | Group the members as children |
 
-Grouping remains appropriate for a shorter list when it clarifies shared or local qualifications. For example, `=> Inspect individually:` keeps the modifier visible even with only two targets.
+**Simple membership**
 
-When `and` expresses simple membership between atomic elements or symbolic references, a comma can carry that meaning. For example, `Compare [Draft], [Baseline]` is the compact form of `Compare [Draft] and [Baseline]`. Comma substitution preserves the grouping requirements above.
+When `and` expresses simple membership between atomic elements or symbolic references, a comma can carry that meaning. The same grouping rules apply with either separator. All three documents below have the same role.
+
+```text
+Task:
+=> List [Draft], [Baseline], [Revision]
+```
+
+**Shared standard**
+
+Suppose the draft and baseline use the same schema and the revision uses a different one. Avoid `Validate [Draft], [Baseline] individually against [Schema]`. The modifier `individually` describes how to validate the documents but leaves the scope of `against [Schema]` to inference. Put the shared standard in the parent so both targets inherit it.
+
+```text
+Task:
+=> Validate against [Schema] ↳
+  - [Draft]
+  - [Baseline]
+=> Validate [Revision] against [AlternativeSchema]
+```
+
+The first operation groups two targets even though the instruction contains only three references. The second operation has one target and one standard. The word `against` makes both roles clear inline.
 
 **Multiple instructions**
 
@@ -207,6 +232,8 @@ Task:
 => Read [Source]
 => Validate [Records]
 ```
+
+Context operations run in sequence. Each operation receives the context established by preceding operations and governs its own children.
 
 **Directional relationships**
 
@@ -235,7 +262,8 @@ Inspect the contents of each list item, section value, and operation when revisi
 
 | Mechanism | Original expression | Structural representation | Necessary condition |
 | --- | --- | --- | --- |
-| Shared operation | `Verify structure, coverage, and semantics` | Grouped operands beneath shared operation | Each criterion can be verified independently |
+| Individual verification | `Verify structure, coverage, and semantics` | Criteria beneath the shared operation | Each criterion can be verified independently |
+| Pairwise comparison | `Compare every distinct pair of documents by word count` | Documents beneath the shared comparison | The parent preserves both the pairing rule and the criterion |
 | Independent constraints | `Preserve headings; retain citations` | Unordered list | Both requirements apply throughout the same scope |
 | Dependent operations | `Extract names; sort them; return the sorted names` | Ordered list | Each dependent step receives its prerequisite result |
 | Conditional grouping | `If validation fails, report the rule and source line` | Grouped context beneath governing condition | The condition governs both fields |
@@ -387,7 +415,7 @@ The parent establishes the selection count. The priority list ranks the criteria
 1. **Identify the existing contract.** Establish the operation, participants, governing conditions, and required output
 2. **Locate distinct elements.** Examine the content within each line for independent requirements, dependent actions, and alternatives
 3. **Extract shared qualifiers.** Place common wording in the narrowest parent that governs all affected children. Keep local qualifications with the children they govern
-4. **Select the representation.** Apply the inline allowance to symbolic operands. Use membership, sequence, or precedence according to the relationship at each level
+4. **Select the representation.** Group targets that share a standard or baseline. Apply the inline allowance only to simple collections of up to three symbolic references. Use membership, sequence, or precedence according to the relationship at each level
 5. **Preserve binding.** Indent children by two spaces per level. Use `:` for ordinary grouping and ` ↳` when a trailing reference makes ownership ambiguous
 6. **Reconstruct the instruction.** Read each element with its governing context and verify that the original relationships remain recoverable
 
@@ -406,7 +434,9 @@ Compare the original and decomposed forms on the same inputs. Choose cases where
 | --- | --- | --- |
 | Shared qualification | Only the revision uses a different schema | Group the draft and baseline under the common schema. Keep the revision under its own schema. |
 | Partial sharing | Redundant logic occurs outside the request handlers and import routines | The redundancy check still covers the entire implementation. |
-| Inline operands | Add a fourth document to a three-document comparison | Group all four operands. Preserve the comparison criterion. |
+| Simple membership | Add a fourth reference to a list of three documents | Three references may remain inline. With four, group the entire list. |
+| Mixed membership | Replace one of two symbolic targets with a literal filename | Group both targets and preserve the exact filename. |
+| Comparison | Use the same four documents for pairwise and baseline comparisons by word count | Comparing every distinct pair yields six pairs. Comparing each of the other documents with one designated baseline yields three. |
 | Membership within a sequence | Two pages contain different defects | All three checks apply to both pages. One report identifies the defects by page. |
 | Independent constraints | A long quotation contains a citation | Shorten the surrounding prose while preserving the passage, citation, and heading order. |
 | Conditional scope | Validation succeeds | The draft remains unchanged and the failure report is inapplicable. |
