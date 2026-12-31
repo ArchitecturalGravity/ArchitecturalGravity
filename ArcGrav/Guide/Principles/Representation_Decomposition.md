@@ -13,11 +13,9 @@
 
 Use the structure of an instruction to show what the agent should do, which elements participate, and how far each requirement applies.
 
-```text
-Scope:
-- Supplied guide
+Each example shows one block. Input symbols such as `[Draft]` are declared earlier in the enclosing prompt.
 
-Task:
+```text
 => Check spelling in:
   - All headings
   - Only modified captions
@@ -37,10 +35,6 @@ This convention combines the *Atomic Ideas* rule in [Listing](../Syntax/Listing.
 **Scope** determines which elements a qualifier governs. Place `only modified` on the caption line when it applies to captions alone. If both targets must be restricted to modified content, place that restriction in the parent.
 
 ```text
-Scope:
-- Supplied guide
-
-Task:
 => Check spelling in modified elements only:
   - Headings
   - Captions
@@ -56,16 +50,12 @@ An element is **semantically atomic** when it expresses one responsibility at th
 **Can one check pass while another fails?** A page can have working links and duplicate headings. Give the checks separate entries.
 
 ```text
-Scope:
-- Supplied page
-
-Task:
 => Inspect the page for:
   - Broken links
   - Duplicate headings
 ```
 
-One operation can still govern several operands. In a comparison, the documents participate together. State the pairing rule and the criterion in the parent.
+Both checks share the same action and target. Each child names one defect the agent can identify independently.
 
 ---
 
@@ -88,16 +78,13 @@ Use one list type for each purpose. Keep `=>` separate from list markers. Align 
 ### Dependent Steps
 
 ```text
-Scope:
-- Supplied attendance sheet
-
-Task:
-1. Extract participant names AS [Names]
-2. Sort [Names] alphabetically AS [SortedNames]
-3. Return [SortedNames]
+=> Prepare the attendance list:
+  1. Extract participant names AS [Names]
+  2. Sort [Names] alphabetically AS [SortedNames]
+  3. Return [SortedNames]
 ```
 
-The numbers establish sequence. The [aliases](../Syntax/Inline_Aliasing.md) distinguish the extracted names from the sorted names. Step 3 returns the result of step 2.
+The parent names the task. The numbers order its steps, and the [aliases](../Syntax/Inline_Aliasing.md) show how the result of one step feeds the next.
 
 ---
 
@@ -109,39 +96,20 @@ Put a requirement in the narrowest parent that governs every intended target. If
 <a id="ag-shared-standard"></a>
 ### Shared Standard
 
-The draft and baseline use the same schema. The revision has its own.
+The draft and baseline share one validation standard. Name it once in the parent.
 
 ```text
-Scope:
-- Supplied document set
-
-[Draft]: draft.json
-
-[Baseline]: baseline.json
-
-[Revision]: revision.json
-
-[Schema]: standard.schema.json
-
-[AlternativeSchema]: revision.schema.json
-
-Task:
 => Validate each document against [Schema] ↳
   - [Draft]
   - [Baseline]
-=> Validate [Revision] against [AlternativeSchema]
 ```
 
-[Explicit block binding](../Syntax/Block_Binding.md) attaches `[Draft]` and `[Baseline]` to the entire validation operation. `[Schema]` supplies their shared standard. The second operation names `[Revision]` and its own standard inline.
+[Explicit block binding](../Syntax/Block_Binding.md) attaches both documents to the validation operation. `[Schema]` supplies the standard. A revision that uses another schema belongs in a separate block.
 
 <a id="ag-partial-sharing"></a>
 ### Nested Scope
 
 ```text
-Scope:
-- Supplied implementation
-
-Task:
 => Inspect the implementation for:
   - Naming inconsistencies
   - Redundant logic
@@ -179,14 +147,6 @@ In `=> List [Draft], [Baseline], [Revision]`, all three references have the same
 In `=> Merge [Draft] into [Baseline]`, `into` identifies the destination. When the participants need their own lines, label their roles explicitly.
 
 ```text
-Scope:
-- In-memory document copies
-
-[Draft]: Proposed additions
-
-[Baseline]: Current text
-
-Task:
 => Merge:
   - Source: [Draft]
   - Destination: [Baseline]
@@ -195,38 +155,28 @@ Task:
 <a id="ag-pairwise-comparison"></a>
 ### Pairwise Comparison
 
-For a comparison of every distinct pair, put the pairing rule and the criterion in the parent. Give every document the same role.
+Put the pairing rule and the criterion in the parent. List all four documents as peers.
 
 ```text
-Scope:
-- Supplied documents
-
-Task:
 => Compare every distinct pair by word count:
-  - draft.md
-  - baseline.md
-  - revision.md
-  - proof.md
+  - [Draft]
+  - [Baseline]
+  - [Revision]
+  - [Proof]
 ```
 
-Four documents yield six comparisons. Each document participates in three pairs.
+Four documents yield six distinct pairs. Each document participates in three comparisons.
 
 <a id="ag-comparison-against-a-baseline"></a>
 ### Comparison Against a Baseline
 
-For a common reference point, name the baseline in the parent. List only the documents to compare against it.
+Name the baseline in the parent. List only the documents to compare against it.
 
 ```text
-Scope:
-- Supplied documents
-
-[Baseline]: baseline.md
-
-Task:
 => Compare each document by word count against [Baseline] ↳
-  - draft.md
-  - revision.md
-  - proof.md
+  - [Draft]
+  - [Revision]
+  - [Proof]
 ```
 
 The same four documents yield three comparisons. Every pair includes `[Baseline]`.
@@ -261,65 +211,45 @@ Keep exact identifiers, quoted values, paths, and literal blocks intact. [Declar
 <a id="ag-membership-and-sequence"></a>
 ### Membership Within a Sequence
 
-Each page needs three checks. The reader needs one report covering all pages.
+Group independent checks under the step that performs them.
 
 ```text
-Scope:
-- Supplied guide pages
-
-Task:
-=> Inspect each page for:
-  - Broken links
-  - Duplicate headings
-  - Empty sections
-=> After inspecting all pages, return one report listing every defect by page
+=> Review the guide:
+  1. Inspect each page for:
+    - Broken links
+    - Duplicate headings
+    - Empty sections
+  2. Return one report listing every defect by page
 ```
 
-The children identify independent checks. Align the reporting step with the inspection step to keep it outside the scope of `each page`. The words `After inspecting all pages` and `one report` specify timing and quantity.
+The three checks belong to step 1 and apply to each page. Step 2 aligns with step 1, so the agent returns one report after inspecting all pages.
 
 <a id="ag-independent-constraints"></a>
 ### Independent Constraints
 
-Give constraints separate entries when each applies throughout the task.
+When shortening an article, give each independent constraint its own entry.
 
 ```text
-Scope:
-- Supplied article
-
 Constraint:
 - Preserve quoted passages
 - Retain all citations
 - Keep the original heading order
-
-Task:
-=> Shorten the article
 ```
 
-The `Constraint` section supplies the shared scope. All three requirements apply even when a passage contains a citation.
+All three constraints apply throughout the task. Their order carries no priority.
 
 <a id="ag-conditional-scope"></a>
 ### Conditional Scope
 
-The draft must stay unchanged in every case. Only failures require a report.
+Place the condition in the parent when it governs every field in a report.
 
 ```text
-Scope:
-- Supplied draft
-
-[ValidationResults]:
-- Validation results for the draft
-
-Constraint:
-- Leave the draft unchanged
-
-Task:
-=> If [ValidationResults] contains failures:
-  => Report each failure in [ValidationResults] ↳
-    - Rule identifier
-    - Source line
+=> If validation fails, report each failure with:
+  - Rule identifier
+  - Source line
 ```
 
-The constraint sits outside the condition. Inside the condition, `each` makes one failure the unit of reporting. Its rule identifier and source line belong together.
+The condition governs both fields. For each failure, report the rule identifier together with its source line.
 
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
@@ -327,14 +257,6 @@ The constraint sits outside the condition. Inside the condition, `each` makes on
 State how many items to choose in the operation. Rank the criteria beneath it.
 
 ```text
-Scope:
-- Requested origin
-- Requested destination
-
-[Routes]:
-- Available routes between the two stops
-
-Task:
 => Select one route from [Routes] by priority:
   P0. Fewest transfers
   P1. Shortest duration
@@ -353,13 +275,13 @@ Read each child with its parent. For a collective operation, read the children t
 | Authoring question | Test case | Expected behavior |
 | --- | --- | --- |
 | Which children inherit the qualifier? | Both a heading and a caption are unchanged | With `Only modified captions` as a child, check the heading alone. With the restriction in the parent, skip both. |
-| Which standard governs each target? | The revision satisfies its own schema but fails the shared schema | Validate the revision only against its own schema. |
+| Which documents share the standard? | The revision uses a different schema | Apply `[Schema]` only to `[Draft]` and `[Baseline]`. |
 | How far does a nested qualifier extend? | A rendering function contains redundant logic | Include it in the redundancy check. |
-| Which step supplies the result? | The attendance sheet lists Bea before Ada | Return Ada before Bea. |
+| Which step supplies the result? | Bea precedes Ada in `[Names]` | Return `[SortedNames]` with Ada before Bea. |
 | Which pairs participate? | Four documents share the same word count | Compare six distinct pairs for an all-pairs task or three for a baseline task, even though all counts match. |
 | How many reports are required? | Two pages contain different defects | Check both pages and return one report with defects grouped by page. |
 | Which constraints apply together? | A long quotation contains a citation | Keep the quotation, citation, and heading order intact. Shorten the surrounding prose. |
-| What applies when the condition is false? | Validation succeeds | Leave the draft unchanged. No failure report is due. |
+| What applies when the condition is false? | Validation succeeds | No failure report is due. |
 | Which fields belong together? | Two rules fail on different lines | Pair each rule identifier with its own source line. |
 | Which criterion takes precedence? | Two routes tie on transfers and the faster route costs more | Choose the faster route. |
 
