@@ -13,7 +13,7 @@
 
 Use the structure of an instruction to show what the agent should do, which elements participate, and how far each requirement applies.
 
-Each example shows one block. Input symbols such as `[Draft]` are declared earlier in the enclosing prompt.
+Each example shows one block.
 
 ```text
 => Check spelling in:
