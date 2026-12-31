@@ -274,18 +274,14 @@ When the original scope is ambiguous, preserve the uncertainty until the governi
 <a id="ag-arcgrav-applications"></a>
 ## ArcGrav Applications
 
-Each original representation below illustrates a compound instruction under review. Use the decomposed form as the authoring example.
+Each original instruction is an excerpt under review. Use the complete examples for authoring. They include the scope and any symbolic declarations.
 
 <a id="ag-membership-and-sequence"></a>
 ### Membership Within a Sequence
 
-**Original representation**
+**Original instruction**
 
 ```text
-Scope:
-- Supplied guide pages
-
-Task:
 => Inspect each page for broken links, duplicate headings, and empty sections; then return one report listing every defect by page
 ```
 
@@ -310,21 +306,6 @@ The scope of `each` ends with the first step. Moving the second step inside that
 <a id="ag-independent-constraints"></a>
 ### Independent Constraints
 
-**Original representation**
-
-```text
-Scope:
-- Supplied article
-
-Constraint:
-- Preserve quoted passages; retain all citations; keep the original heading order
-
-Task:
-=> Shorten the article
-```
-
-**Decomposed representation**
-
 ```text
 Scope:
 - Supplied article
@@ -343,16 +324,9 @@ The existing `Constraint:` section supplies the common context. All three requir
 <a id="ag-conditional-scope"></a>
 ### Conditional Scope
 
-**Original representation**
+**Original instruction**
 
 ```text
-Scope:
-- Supplied draft
-
-[Results]:
-- Validation results for the draft
-
-Task:
 => Leave the draft unchanged and, if [Results] contains failures, report the rule identifier and source line for each failure
 ```
 
@@ -380,17 +354,9 @@ The constraint applies regardless of the validation outcome. The two fields belo
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
 
-**Original representation**
+**Original instruction**
 
 ```text
-Scope:
-- Requested origin
-- Requested destination
-
-[Routes]:
-- Available routes between the two stops
-
-Task:
 => Choose one route from [Routes] with the fewest transfers, breaking ties by shortest duration and remaining ties by lowest fare
 ```
 

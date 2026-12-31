@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-d3ca4d85
+  fingerprint: fnv1a32-ada312a1
 sections:
   ag-representation-decomposition: |-
     Separate distinct elements and consolidate wording shared by all affected elements in the nearest applicable parent. Preserve the original meaning. Apply Atomic Ideas in [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
@@ -30,7 +30,7 @@ sections:
   ag-decomposition-boundary: |-
     Stop before losing or changing a relationship. Preserve roles, quantifiers, alternatives, negation, exceptions, modality, and conditions. A prerequisite creates no obligation to act. Preserve exact text, paths, identifiers, code, literal blocks, and intervals. Keep declarations before use and aliases bound to their intended source. Leave ambiguous scope unresolved until the governing context settles it.
   ag-arcgrav-applications: |-
-    Read the original compound forms as examples under review. Use the decomposed forms for authoring.
+    Treat original instructions as excerpts under review. Use the complete examples for authoring. They supply the scope and any symbolic declarations.
   ag-membership-and-sequence: |-
     Nest independent defect types beneath the per-page inspection. Return one report in a separate operation after all pages have been inspected.
   ag-independent-constraints: |-
