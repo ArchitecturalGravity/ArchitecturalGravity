@@ -4,7 +4,7 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-d907090f
+  fingerprint: fnv1a32-8c5d33af
 sections:
   ag-representation-decomposition: |-
     Separate distinct elements and consolidate wording shared by all affected elements in the nearest applicable parent. Preserve the original meaning. Apply Atomic Ideas in [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
@@ -40,9 +40,7 @@ sections:
     Preserve the draft on every outcome. Report rule and source line together for each failure only when failures exist. Use [Explicit Block Binding](../../Syntax/Block_Binding.md) to attach fields to the full reporting operation ending in [Results].
   ag-selection-and-precedence: |-
     Select one route. Rank by fewest transfers, then shortest duration, then lowest fare. Leave complete ties open when the original instruction supplies no further criterion.
-  ag-revising-existing-arcgrav: |-
-    Identify the contract and distinct elements. Extract shared qualifiers. Group targets under shared standards or baselines before applying the inline allowance to simple collections. Preserve local conditions, membership, sequence, and precedence. Indent two spaces per level. Use a colon for ordinary grouping or ↳ for ambiguous ownership after a reference. Reconstruct each instruction. Follow [Sectioning](../../Syntax/Sectioning.md#ag-rules) at the top level and [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for actions. Use one => operation per line, separate from list markers.
   ag-verifying-representation-decomposition: |-
     Check structure and semantic equivalence separately. Test partial sharing, different schemas, a fourth reference, mixed membership, pairwise and baseline comparisons, multiple pages with one output, simultaneous constraints, inactive conditions, per-failure field associations, and competing preferences. Preserve meaning and operational relationships, express the structure, then remove redundancy. Treat token efficiency as a consequence.
   ag-relationship-to-other-principles: |-
-    [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and procedural compression. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. Decomposition preserves relationships within an instruction. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Follow [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for operational scope.
+    [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and procedural compression. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. Decomposition preserves relationships within an instruction. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Use [Sectioning](../../Syntax/Sectioning.md#ag-rules) for top-level context and [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for actions. Put each `=>` operation on its own line, separate from list markers. [Listing](../../Syntax/Listing.md#ag-rules) defines membership, sequence, and precedence. [Grouping](../../Syntax/Grouping.md#ag-rules) binds children to their nearest parent. Use [Explicit Block Binding](../../Syntax/Block_Binding.md) when ownership is ambiguous.

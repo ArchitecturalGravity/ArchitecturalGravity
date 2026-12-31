@@ -409,20 +409,6 @@ The parent establishes the selection count. The priority list ranks the criteria
 
 ---
 
-<a id="ag-revising-existing-arcgrav"></a>
-## Decomposition Guidance
-
-1. **Identify the existing contract.** Establish the operation, participants, governing conditions, and required output
-2. **Locate distinct elements.** Examine the content within each line for independent requirements, dependent actions, and alternatives
-3. **Extract shared qualifiers.** Place common wording in the narrowest parent that governs all affected children. Keep local qualifications with the children they govern
-4. **Select the representation.** Group targets that share a standard or baseline. Apply the inline allowance only to simple collections of up to three symbolic references. Use membership, sequence, or precedence according to the relationship at each level
-5. **Preserve binding.** Indent children by two spaces per level. Use `:` for ordinary grouping and ` ↳` when a trailing reference makes ownership ambiguous
-6. **Reconstruct the instruction.** Read each element with its governing context and verify that the original relationships remain recoverable
-
-Use [Sectioning](../Syntax/Sectioning.md#ag-rules) for top-level context and [Context Operation](../Syntax/Context_Operation.md#ag-rules) for actions. Under `Task:`, place each `=>` operation on its own line. Keep list markers and operation prefixes on separate lines.
-
----
-
 <a id="ag-verifying-representation-decomposition"></a>
 ## Evaluation and Limitations
 
@@ -455,6 +441,8 @@ Preserve meaning and operational relationships first. Make the structure explici
 - **Representation Decomposition** separates distinct requirements and consolidates shared operations and qualifications in their common parent.
 - **[Multi-File Composition](./Multi_File_Composition.md)** distributes related responsibilities across files through explicit references and imports.
 
-[Listing](../Syntax/Listing.md#ag-rules) establishes the meaning of the list markers. [Grouping](../Syntax/Grouping.md#ag-rules) establishes parent-child scope. [Context Operation](../Syntax/Context_Operation.md#ag-rules) and [Explicit Block Binding](../Syntax/Block_Binding.md) preserve the ownership of operational context.
+Use [Sectioning](../Syntax/Sectioning.md#ag-rules) for top-level context and [Context Operation](../Syntax/Context_Operation.md#ag-rules) for actions. Place each `=>` operation on its own line, separate from list markers.
+
+[Listing](../Syntax/Listing.md#ag-rules) defines membership, sequence, and precedence. [Grouping](../Syntax/Grouping.md#ag-rules) binds children to their nearest parent. Use [Explicit Block Binding](../Syntax/Block_Binding.md) when ordinary grouping would leave ownership unclear.
 
 **Decomposition principle** — Express what is shared once. Represent what is distinct individually. Preserve the relationships that give the original instruction its meaning.
