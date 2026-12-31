@@ -11,7 +11,9 @@
 <a id="ag-purpose"></a>
 ## Purpose
 
-Use [grouping](../Syntax/Grouping.md#ag-rules) to show which requirements apply to which targets.
+Use the structure of an instruction to show which requirements apply to which targets. Each example shows one block and assumes the surrounding prompt declares any symbols it uses.
+
+Consider the instruction “Check spelling in all headings and only modified captions.”
 
 ```text
 => Check spelling in:
@@ -19,7 +21,9 @@ Use [grouping](../Syntax/Grouping.md#ag-rules) to show which requirements apply 
   - Only modified captions
 ```
 
-An unchanged heading still receives a spelling check. An unchanged caption falls outside the task.
+Both children inherit `Check spelling in`. An unchanged heading still receives a spelling check. An unchanged caption falls outside the task.
+
+This convention combines the *Atomic Ideas* rule in [Listing](../Syntax/Listing.md#ag-rules) with the parent-child relationships defined by [Grouping](../Syntax/Grouping.md#ag-rules).
 
 ---
 
@@ -36,21 +40,21 @@ An unchanged heading still receives a spelling check. An unchanged caption falls
   - Captions
 ```
 
-The spelling check now skips both unchanged headings and unchanged captions.
+Here, the restriction applies to both children. An unchanged heading falls outside the task too.
 
 <a id="ag-semantic-atomicity"></a>
 ## Semantic Atomicity
 
 An element is **semantically atomic** when it expresses one responsibility at the level of detail the task requires.
 
-**Can one check pass while another fails?** A page can have working links and duplicate headings. Give the checks [separate entries](../Syntax/Listing.md#ag-rules) under the [same inspection step](#ag-membership-and-sequence).
+**Can one check pass while another fails?** A page can have working links and duplicate headings. Give the checks separate entries under the [same inspection step](#ag-membership-and-sequence).
 
 ---
 
 <a id="ag-shared-qualifier-extraction"></a>
 ## Shared and Local Scope
 
-If a requirement applies to only some siblings, [group those siblings under their own parent](./README.md#ag-place-information-at-the-narrowest-valid-scope).
+If a requirement applies to only some siblings, group those siblings under their own parent. This keeps the requirement at the [narrowest valid scope](./README.md#ag-place-information-at-the-narrowest-valid-scope).
 
 <a id="ag-shared-standard"></a>
 ### Shared Standard
@@ -61,7 +65,7 @@ If a requirement applies to only some siblings, [group those siblings under thei
   - [Baseline]
 ```
 
-A revision that uses a different schema belongs in a separate block.
+The draft and baseline share `[Schema]` as their validation standard. A revision that uses a different schema belongs in a separate block. See [Explicit Block Binding](../Syntax/Block_Binding.md#ag-rules) for `↳`.
 
 <a id="ag-partial-sharing"></a>
 ### Nested Scope
@@ -75,14 +79,14 @@ A revision that uses a different schema belongs in a separate block.
     - Import routines
 ```
 
-Check naming and redundancy throughout the implementation, including rendering functions. Limit the check for missing validation to request handlers and import routines.
+The naming and redundancy checks cover the entire implementation. Only the missing validation check is limited to request handlers and import routines. A redundant calculation in a rendering function is in scope.
 
 ---
 
 <a id="ag-inline-and-grouped-operands"></a>
 ## Inline and Grouped Operands
 
-**Identify roles before counting references.** Let the number of references guide grouping only when all members have the same role and need no individual qualification.
+**Identify roles before counting references.** The size guidelines below apply only to simple collections whose members have the same role and need no individual qualification.
 
 | Operands | Authoring convention |
 | --- | --- |
@@ -108,7 +112,7 @@ In `=> Merge [Draft] into [Baseline]`, `into` identifies the destination. When t
 <a id="ag-pairwise-comparison"></a>
 ### Pairwise Comparison
 
-Put the pairing rule and the criterion in the parent. List the documents as peers.
+Put the pairing rule and the criterion in the parent. List all four documents as peers.
 
 ```text
 => Compare every distinct pair by word count:
@@ -123,7 +127,7 @@ Four documents yield six distinct pairs. Each document participates in three com
 <a id="ag-comparison-against-a-baseline"></a>
 ### Comparison Against a Baseline
 
-List only the documents to compare against the baseline.
+Name the baseline in the parent. List only the documents to compare against it.
 
 ```text
 => Compare each document by word count against [Baseline] ↳
@@ -149,7 +153,7 @@ The same four documents yield three comparisons. Every pair includes `[Baseline]
 
 Keep conditions, negation, and permissions with the actions they govern. `Do not publish unless validation passes` makes successful validation a prerequisite. Passing the check alone creates no obligation to publish. `If validation passes, publish` directs publication on success.
 
-If scope is unclear, [state the open question](../Patterns/resolution.md#ag-ambiguity-preservation-preserve-material-ambiguity) before grouping targets.
+If scope is unclear, [state the open question](../Patterns/resolution.md#ag-ambiguity-preservation-preserve-material-ambiguity) before grouping targets. For example, `Should the link check include archived pages?`
 
 ---
 
@@ -168,7 +172,7 @@ If scope is unclear, [state the open question](../Patterns/resolution.md#ag-ambi
   2. Return one report listing every defect by page
 ```
 
-Keeping the report outside the per-page inspection produces one report for the whole guide.
+Each page receives all three checks. Keeping the report outside the per-page inspection produces one report for the whole guide.
 
 <a id="ag-conditional-scope"></a>
 ### Conditional Scope
@@ -179,7 +183,7 @@ Keeping the report outside the per-page inspection produces one report for the w
   - Source line
 ```
 
-Each failure produces one entry containing both fields. Successful validation requires no failure report.
+The condition in the parent governs both fields. Each failure produces one entry. Successful validation requires no failure report.
 
 <a id="ag-selection-and-precedence"></a>
 ### Selection and Precedence
@@ -192,7 +196,7 @@ A selection count applies to the whole set. Put it in the parent and list the el
   - JSON
 ```
 
-When a reference supplies the choices, the children can describe how to rank them.
+When a reference supplies the choices, the children can instead describe how to rank them. The count still belongs in the parent.
 
 ```text
 => Select one route from [Routes] by priority:
