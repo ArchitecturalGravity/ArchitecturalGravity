@@ -4,43 +4,39 @@ kind: documentation_reference
 source:
   path: ArcGrav/Guide/Principles/Representation_Decomposition.md
   url: ../../Principles/Representation_Decomposition.md
-  fingerprint: fnv1a32-8c5d33af
+  fingerprint: fnv1a32-c81d05b3
 sections:
   ag-representation-decomposition: |-
-    Separate distinct elements and consolidate wording shared by all affected elements in the nearest applicable parent. Preserve the original meaning. Apply Atomic Ideas in [Listing](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules).
+    Separate requirements, actions, or operands that need individual treatment. State shared context once in the nearest parent where it applies to every child.
   ag-purpose: |-
-    Inspect the contents of a single list item for multiple requirements. Express shared context once at the narrowest applicable scope. Distinguish independent values from dependent operations and competing priorities.
+    Show which requirements apply to which targets. Combine [Atomic Ideas](../../Syntax/Listing.md#ag-rules) with [Grouping](../../Syntax/Grouping.md#ag-rules). Examples are individual blocks with symbols declared in the surrounding prompt.
   ag-linguistic-basis: |-
-    Coordinated elements may share a verb. Read each child with its parent to recover the intended expression. In “Check all headings and only the modified links,” share Check and keep each qualification with its own target.
+    Coordinated targets share an operation. Keep a local qualifier with its target. In the spelling example, limiting only captions to modified content leaves all headings in scope. Moving the restriction to the parent excludes unchanged headings too.
   ag-semantic-atomicity: |-
-    An atomic operation may take multiple operands. Preserve the relationship and criterion in the parent. Word count alone does not specify which pairs to compare. Four documents yield six distinct pairs or three comparisons against one designated baseline. Preserve uncertainty when the task leaves pairing open. Keep `individually` with `Inspect` to apply it to each child.
+    An atomic element expresses one responsibility at the required level of detail. When one check can pass while another fails, give each its own entry under the shared inspection step.
   ag-shared-qualifier-extraction: |-
-    Promote all wording that applies identically, including the operation, target, modifier, standard, or condition. Gather shared words even when they occur on opposite sides of the target. Use `=> Validate against [Schema] ↳` with one document per child. The block binds to the whole operation. Reconstruct each validation from its parent and target. For collective operations, verify the full relationship across the set.
+    Give siblings that share a requirement their own parent when the requirement excludes other siblings. See [Narrowest Valid Scope](../../Principles/README.md#ag-place-information-at-the-narrowest-valid-scope).
+  ag-shared-standard: |-
+    Group [Draft] and [Baseline] under validation against [Schema]. A revision governed by another schema belongs in a separate block. See [Explicit Block Binding](../../Syntax/Block_Binding.md#ag-rules).
   ag-partial-sharing: |-
-    Group qualifications that apply to a subset beneath the parent specific to that subset. If handler and import locations limit only a missing-validation check, keep naming and redundancy checks outside that subgroup. Recurse at the agent’s discretion until further nesting adds no useful distinction or impairs interpretation.
+    Nest locations only under the check they restrict. Request handlers and import routines limit the missing-validation check. Naming and redundancy checks still cover the entire implementation.
   ag-inline-and-grouped-operands: |-
-    Identify roles before counting references. A single target with an explicit standard may remain inline. Allow two or three symbolic references inline for simple, unambiguous membership. Group four or more references, mixed sets, and multiple distinct non-reference members. Group multiple targets under their shared standard or baseline even with only two targets. Group whenever a qualification’s scope would be unclear. A comma may replace “and” for simple membership without relaxing grouping requirements. Separate distinct actions. Each operation receives the context established by preceding operations and governs its own children. Preserve merge direction through “into” or grouped Source and Destination roles.
-  ag-recognizing-structure: |-
-    Inspect list items, section values, and operations for inline series, repeated verbs, and conjunctions even in correctly indented prompts. Commas and semicolons suggest possible boundaries. Determine structure from meaning:
-    - Group verification criteria under the check. For pairwise comparison, preserve the pairing rule and criterion in the parent.
-    - Use an unordered list for independent constraints that share a scope.
-    - Use an ordered list for dependent operations. Preserve each prerequisite result for the step that needs it.
-    - Group context beneath the condition that governs it.
-    - List eligible elements beneath the selection criteria. Preserve any specified selection count.
-    - Use a priority list in decreasing order of precedence, starting at P0. Preserve the original tie-breaking rules.
+    Identify operand roles first. A target and its standard or destination may stay inline when clear. Group two or more targets beneath their shared standard or baseline. For simple collections of unqualified peers, two or three symbols may stay inline. Group four or more symbols. Give every member its own entry when a collection includes non-symbolic values, even in a mixed collection.
+  ag-membership-and-direction: |-
+    Commas or “and” can join simple peers. Preserve merge direction with “into” inline or explicit Source and Destination labels on separate lines.
+  ag-pairwise-comparison: |-
+    Place the pairing rule and criterion in the parent. Four peer documents yield six distinct pairs, three per document.
+  ag-comparison-against-a-baseline: |-
+    Name the baseline in the parent and list only the other documents. Four documents yield three comparisons, each involving the baseline.
   ag-decomposition-boundary: |-
-    Stop before losing or changing a relationship. Preserve roles, quantifiers, alternatives, negation, exceptions, modality, and conditions. A prerequisite creates no obligation to act. Preserve exact text, paths, identifiers, code, literal blocks, and intervals. Keep declarations before use and aliases bound to their intended source. Leave ambiguous scope unresolved until the governing context settles it.
-  ag-arcgrav-applications: |-
-    Treat original instructions as excerpts under review. Use the complete examples for authoring. They supply the scope and any symbolic declarations.
+    Separate elements when the distinction affects the work. Keep an exact value, interval, relationship, or familiar procedure together when it serves one purpose. Specify internal steps only when required. Keep conditions, negation, and permissions with their actions. Requiring validation before publication creates no obligation to publish on success. State unresolved scope before grouping targets.
   ag-membership-and-sequence: |-
-    Nest independent defect types beneath the per-page inspection. Return one report in a separate operation after all pages have been inspected.
-  ag-independent-constraints: |-
-    Reuse Constraint as the parent for simultaneous requirements. Keep quote preservation, citation retention, and heading order as peers.
+    Nest all independent checks beneath the per-page inspection. Return one report grouped by page after inspecting the whole guide.
   ag-conditional-scope: |-
-    Preserve the draft on every outcome. Report rule and source line together for each failure only when failures exist. Use [Explicit Block Binding](../../Syntax/Block_Binding.md) to attach fields to the full reporting operation ending in [Results].
+    Place the condition above both fields. On validation failure, report each rule identifier with its own source line. Success requires no failure report.
   ag-selection-and-precedence: |-
-    Select one route. Rank by fewest transfers, then shortest duration, then lowest fare. Leave complete ties open when the original instruction supplies no further criterion.
+    Put the selection count in the parent. Children may list eligible choices, such as CSV and JSON, or rank criteria for a named set. Select one route by fewest transfers, then shortest duration, then lowest fare. A complete tie leaves the choice open unless a further criterion is specified.
   ag-verifying-representation-decomposition: |-
-    Check structure and semantic equivalence separately. Test partial sharing, different schemas, a fourth reference, mixed membership, pairwise and baseline comparisons, multiple pages with one output, simultaneous constraints, inactive conditions, per-failure field associations, and competing preferences. Preserve meaning and operational relationships, express the structure, then remove redundancy. Treat token efficiency as a consequence.
+    Read each child with its parent. For collective operations, consider the full set. Compare original and rewritten instructions on cases that expose changes in scope, standards, roles, pair membership, output counts, conditions, field associations, or tie-breaking.
   ag-relationship-to-other-principles: |-
-    [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and procedural compression. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. Decomposition preserves relationships within an instruction. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities across files. Use [Sectioning](../../Syntax/Sectioning.md#ag-rules) for top-level context and [Context Operation](../../Syntax/Context_Operation.md#ag-rules) for actions. Put each `=>` operation on its own line, separate from list markers. [Listing](../../Syntax/Listing.md#ag-rules) defines membership, sequence, and precedence. [Grouping](../../Syntax/Grouping.md#ag-rules) binds children to their nearest parent. Use [Explicit Block Binding](../../Syntax/Block_Binding.md) when ownership is ambiguous.
+    Decomposition identifies units and relationships. [Lexical Representation](../../Principles/Lexical_Representation.md) guides naming and conventional verbs. [Grammatical Reduction](../../Principles/Grammatical_Reduction.md) removes recoverable wording. [Multi-File Composition](../../Principles/Multi_File_Composition.md) distributes responsibilities through references and imports.
